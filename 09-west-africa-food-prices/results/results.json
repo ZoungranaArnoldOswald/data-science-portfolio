@@ -1,0 +1,153 @@
+{
+  "observations": 105753,
+  "markets": 330,
+  "latest_month": "October 2026",
+  "millet_season_amplitude": {
+    "Burkina Faso": 0.1161033363763817,
+    "Mali": 0.08979503540356482,
+    "Niger": 0.3241470599403753,
+    "Senegal": 0.1259910983671948
+  },
+  "millet_peak_month": {
+    "Burkina Faso": 8,
+    "Mali": 9,
+    "Niger": 8,
+    "Senegal": 9
+  },
+  "millet_trough_month": {
+    "Burkina Faso": 1,
+    "Mali": 3,
+    "Niger": 11,
+    "Senegal": 4
+  },
+  "summary": {
+    "Burkina Faso | Imported rice": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 513.0,
+      "Change vs 2019": 0.2566,
+      "Year-on-year": -0.0275,
+      "Peak month": "Dec 2024",
+      "Peak price": 600.0
+    },
+    "Burkina Faso | Maize": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 196.0,
+      "Change vs 2019": 0.3366,
+      "Year-on-year": -0.0369,
+      "Peak month": "Sep 2024",
+      "Peak price": 300.0
+    },
+    "Burkina Faso | Millet": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 327.0,
+      "Change vs 2019": 0.6359,
+      "Year-on-year": 0.0721,
+      "Peak month": "Sep 2024",
+      "Peak price": 417.0
+    },
+    "Burkina Faso | Sorghum": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 237.0,
+      "Change vs 2019": 0.4536,
+      "Year-on-year": -0.0084,
+      "Peak month": "Aug 2022",
+      "Peak price": 328.0
+    },
+    "Mali | Imported rice": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 480.0,
+      "Change vs 2019": 0.2611,
+      "Year-on-year": -0.04,
+      "Peak month": "Dec 2023",
+      "Peak price": 609.165
+    },
+    "Mali | Maize": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 250.0,
+      "Change vs 2019": 0.3606,
+      "Year-on-year": 0.0309,
+      "Peak month": "Aug 2017",
+      "Peak price": 386.0
+    },
+    "Mali | Millet": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 312.5,
+      "Change vs 2019": 0.347,
+      "Year-on-year": 0.0417,
+      "Peak month": "Sep 2022",
+      "Peak price": 440.0
+    },
+    "Mali | Sorghum": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 275.0,
+      "Change vs 2019": 0.2667,
+      "Year-on-year": 0.1,
+      "Peak month": "Aug 2022",
+      "Peak price": 400.0
+    },
+    "Niger | Imported rice": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 500.0,
+      "Change vs 2019": 0.1111,
+      "Year-on-year": 0.0,
+      "Peak month": "Jul 2024",
+      "Peak price": 750.0
+    },
+    "Niger | Maize": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 201.5,
+      "Change vs 2019": 0.011,
+      "Year-on-year": 0.0025,
+      "Peak month": "Jul 2024",
+      "Peak price": 432.5
+    },
+    "Niger | Millet": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 240.0,
+      "Change vs 2019": 0.2206,
+      "Year-on-year": 0.1009,
+      "Peak month": "Jul 2024",
+      "Peak price": 455.0
+    },
+    "Niger | Sorghum": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 225.5,
+      "Change vs 2019": 0.1781,
+      "Year-on-year": 0.0637,
+      "Peak month": "Aug 2024",
+      "Peak price": 432.0
+    },
+    "Senegal | Imported rice": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 325.0,
+      "Change vs 2019": 0.1035,
+      "Year-on-year": -0.0714,
+      "Peak month": "Mar 2024",
+      "Peak price": 450.0
+    },
+    "Senegal | Maize": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 300.0,
+      "Change vs 2019": 0.3118,
+      "Year-on-year": 0.0,
+      "Peak month": "Aug 2022",
+      "Peak price": 400.0
+    },
+    "Senegal | Millet": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 328.0,
+      "Change vs 2019": 0.3262,
+      "Year-on-year": 0.0223,
+      "Peak month": "Oct 2022",
+      "Peak price": 500.0
+    },
+    "Senegal | Sorghum": {
+      "Latest month": "Oct 2026",
+      "Price (XOF/kg)": 350.0,
+      "Change vs 2019": 0.3306,
+      "Year-on-year": -0.125,
+      "Peak month": "Oct 2022",
+      "Peak price": 450.0
+    }
+  }
+}

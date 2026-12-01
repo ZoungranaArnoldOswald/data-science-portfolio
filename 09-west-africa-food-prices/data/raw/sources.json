@@ -1,0 +1,26 @@
+{
+  "BFA": {
+    "dataset": "Burkina Faso - Food Prices",
+    "url": "https://data.humdata.org/dataset/bfd82e1f-0296-48a8-ac28-c11e028be5ed/resource/0eca67d6-e297-4f5e-9132-7dc42891b749/download/wfp_food_prices_bfa.csv",
+    "last_modified": "2026-11-22T08:38:55.202485",
+    "license": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)"
+  },
+  "MLI": {
+    "dataset": "Mali - Food Prices",
+    "url": "https://data.humdata.org/dataset/d73f8595-0b0b-4b64-91b3-986b1cad5ae6/resource/e7489e71-2c7b-48d4-8ae7-f378b735dcba/download/wfp_food_prices_mli.csv",
+    "last_modified": "2026-11-22T08:59:44.783346",
+    "license": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)"
+  },
+  "NER": {
+    "dataset": "Niger - Food Prices",
+    "url": "https://data.humdata.org/dataset/9c2f8da3-c0a5-476d-9035-b9b59172b922/resource/87334563-5dae-4125-9bcc-e9418283a8c9/download/wfp_food_prices_ner.csv",
+    "last_modified": "2026-11-05T21:07:05.089443",
+    "license": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)"
+  },
+  "SEN": {
+    "dataset": "Senegal - Food Prices",
+    "url": "https://data.humdata.org/dataset/77b76bc7-1edd-43f6-a5e4-784498ff6aca/resource/04ffc070-6d05-4653-a9f6-9f3f893a229e/download/wfp_food_prices_sen.csv",
+    "last_modified": "2026-11-15T09:05:27.725311",
+    "license": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)"
+  }
+}

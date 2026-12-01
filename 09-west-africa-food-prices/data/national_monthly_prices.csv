@@ -1,0 +1,2076 @@
+country,item,month,price,markets,base_2019,index_2019
+Burkina Faso,Imported rice,2016-01-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2016-02-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2016-03-01,387.50,14,399.42,97.02
+Burkina Faso,Imported rice,2016-04-01,387.50,14,399.42,97.02
+Burkina Faso,Imported rice,2016-05-01,387.50,14,399.42,97.02
+Burkina Faso,Imported rice,2016-06-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2016-07-01,387.50,14,399.42,97.02
+Burkina Faso,Imported rice,2016-08-01,400.00,13,399.42,100.15
+Burkina Faso,Imported rice,2016-09-01,387.50,14,399.42,97.02
+Burkina Faso,Imported rice,2016-10-01,375.00,13,399.42,93.89
+Burkina Faso,Imported rice,2016-11-01,368.50,14,399.42,92.26
+Burkina Faso,Imported rice,2016-12-01,387.50,14,399.42,97.02
+Burkina Faso,Imported rice,2017-01-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2017-02-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2017-03-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2017-04-01,400.00,13,399.42,100.15
+Burkina Faso,Imported rice,2017-05-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2017-06-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2017-07-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2017-08-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2017-09-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2017-10-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2017-11-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2017-12-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2018-01-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2018-02-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2018-03-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2018-04-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2018-05-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2018-06-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2018-07-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2018-08-01,400.00,16,399.42,100.15
+Burkina Faso,Imported rice,2018-09-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2018-10-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2018-11-01,400.00,15,399.42,100.15
+Burkina Faso,Imported rice,2018-12-01,400.00,15,399.42,100.15
+Burkina Faso,Imported rice,2019-01-01,400.00,16,399.42,100.15
+Burkina Faso,Imported rice,2019-02-01,400.00,15,399.42,100.15
+Burkina Faso,Imported rice,2019-03-01,400.00,15,399.42,100.15
+Burkina Faso,Imported rice,2019-04-01,393.00,15,399.42,98.39
+Burkina Faso,Imported rice,2019-05-01,400.00,15,399.42,100.15
+Burkina Faso,Imported rice,2019-06-01,400.00,15,399.42,100.15
+Burkina Faso,Imported rice,2019-07-01,400.00,15,399.42,100.15
+Burkina Faso,Imported rice,2019-08-01,400.00,16,399.42,100.15
+Burkina Faso,Imported rice,2019-09-01,400.00,15,399.42,100.15
+Burkina Faso,Imported rice,2019-10-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2019-11-01,400.00,14,399.42,100.15
+Burkina Faso,Imported rice,2019-12-01,400.00,15,399.42,100.15
+Burkina Faso,Imported rice,2020-01-01,400.00,15,399.42,100.15
+Burkina Faso,Imported rice,2020-02-01,400.00,15,399.42,100.15
+Burkina Faso,Imported rice,2020-03-01,400.00,15,399.42,100.15
+Burkina Faso,Imported rice,2020-04-01,400.00,28,399.42,100.15
+Burkina Faso,Imported rice,2020-05-01,400.00,29,399.42,100.15
+Burkina Faso,Imported rice,2020-06-01,400.00,29,399.42,100.15
+Burkina Faso,Imported rice,2020-07-01,400.00,29,399.42,100.15
+Burkina Faso,Imported rice,2020-08-01,400.00,29,399.42,100.15
+Burkina Faso,Imported rice,2020-09-01,400.00,29,399.42,100.15
+Burkina Faso,Imported rice,2020-10-01,400.00,30,399.42,100.15
+Burkina Faso,Imported rice,2020-11-01,400.00,29,399.42,100.15
+Burkina Faso,Imported rice,2020-12-01,400.00,29,399.42,100.15
+Burkina Faso,Imported rice,2021-01-01,400.00,28,399.42,100.15
+Burkina Faso,Imported rice,2021-02-01,400.00,28,399.42,100.15
+Burkina Faso,Imported rice,2021-03-01,400.00,28,399.42,100.15
+Burkina Faso,Imported rice,2021-04-01,400.00,26,399.42,100.15
+Burkina Faso,Imported rice,2021-05-01,400.00,28,399.42,100.15
+Burkina Faso,Imported rice,2021-06-01,400.00,30,399.42,100.15
+Burkina Faso,Imported rice,2021-07-01,400.00,29,399.42,100.15
+Burkina Faso,Imported rice,2021-08-01,400.00,29,399.42,100.15
+Burkina Faso,Imported rice,2021-09-01,400.00,18,399.42,100.15
+Burkina Faso,Imported rice,2021-10-01,400.00,30,399.42,100.15
+Burkina Faso,Imported rice,2021-11-01,403.00,29,399.42,100.90
+Burkina Faso,Imported rice,2021-12-01,406.00,29,399.42,101.65
+Burkina Faso,Imported rice,2022-01-01,413.00,29,399.42,103.40
+Burkina Faso,Imported rice,2022-02-01,414.50,26,399.42,103.78
+Burkina Faso,Imported rice,2022-03-01,424.00,29,399.42,106.15
+Burkina Faso,Imported rice,2022-04-01,445.00,18,399.42,111.41
+Burkina Faso,Imported rice,2022-05-01,441.50,28,399.42,110.54
+Burkina Faso,Imported rice,2022-06-01,450.00,29,399.42,112.66
+Burkina Faso,Imported rice,2022-07-01,450.00,29,399.42,112.66
+Burkina Faso,Imported rice,2022-08-01,450.00,29,399.42,112.66
+Burkina Faso,Imported rice,2022-09-01,450.00,29,399.42,112.66
+Burkina Faso,Imported rice,2022-10-01,450.00,29,399.42,112.66
+Burkina Faso,Imported rice,2022-11-01,450.00,29,399.42,112.66
+Burkina Faso,Imported rice,2022-12-01,460.00,29,399.42,115.17
+Burkina Faso,Imported rice,2023-01-01,450.00,27,399.42,112.66
+Burkina Faso,Imported rice,2023-02-01,450.00,26,399.42,112.66
+Burkina Faso,Imported rice,2023-03-01,461.50,28,399.42,115.54
+Burkina Faso,Imported rice,2023-04-01,461.50,28,399.42,115.54
+Burkina Faso,Imported rice,2023-05-01,460.00,28,399.42,115.17
+Burkina Faso,Imported rice,2023-06-01,467.00,27,399.42,116.92
+Burkina Faso,Imported rice,2023-07-01,469.00,27,399.42,117.42
+Burkina Faso,Imported rice,2023-08-01,452.00,27,399.42,113.17
+Burkina Faso,Imported rice,2023-09-01,469.50,28,399.42,117.55
+Burkina Faso,Imported rice,2023-10-01,465.00,29,399.42,116.42
+Burkina Faso,Imported rice,2023-11-01,450.00,29,399.42,112.66
+Burkina Faso,Imported rice,2023-12-01,475.00,27,399.42,118.92
+Burkina Faso,Imported rice,2024-01-01,490.00,25,399.42,122.68
+Burkina Faso,Imported rice,2024-02-01,500.00,25,399.42,125.18
+Burkina Faso,Imported rice,2024-03-01,530.50,26,399.42,132.82
+Burkina Faso,Imported rice,2024-04-01,547.00,28,399.42,136.95
+Burkina Faso,Imported rice,2024-05-01,550.00,28,399.42,137.70
+Burkina Faso,Imported rice,2024-06-01,560.00,28,399.42,140.20
+Burkina Faso,Imported rice,2024-07-01,550.00,29,399.42,137.70
+Burkina Faso,Imported rice,2024-08-01,550.00,27,399.42,137.70
+Burkina Faso,Imported rice,2024-09-01,563.00,27,399.42,140.96
+Burkina Faso,Imported rice,2024-10-01,583.00,28,399.42,145.96
+Burkina Faso,Imported rice,2024-11-01,590.00,28,399.42,147.72
+Burkina Faso,Imported rice,2024-12-01,600.00,29,399.42,150.22
+Burkina Faso,Imported rice,2025-01-01,556.00,30,399.42,139.20
+Burkina Faso,Imported rice,2025-02-01,579.00,28,399.42,144.96
+Burkina Faso,Imported rice,2025-03-01,584.50,30,399.42,146.34
+Burkina Faso,Imported rice,2025-04-01,582.50,30,399.42,145.84
+Burkina Faso,Imported rice,2025-05-01,550.00,29,399.42,137.70
+Burkina Faso,Imported rice,2025-06-01,550.00,29,399.42,137.70
+Burkina Faso,Imported rice,2025-07-01,550.00,28,399.42,137.70
+Burkina Faso,Imported rice,2025-08-01,550.00,29,399.42,137.70
+Burkina Faso,Imported rice,2025-09-01,535.00,27,399.42,133.95
+Burkina Faso,Imported rice,2025-10-01,527.50,22,399.42,132.07
+Burkina Faso,Imported rice,2025-11-01,505.00,28,399.42,126.43
+Burkina Faso,Imported rice,2025-12-01,500.00,27,399.42,125.18
+Burkina Faso,Imported rice,2026-01-01,500.00,27,399.42,125.18
+Burkina Faso,Imported rice,2026-02-01,500.00,27,399.42,125.18
+Burkina Faso,Imported rice,2026-03-01,500.00,27,399.42,125.18
+Burkina Faso,Imported rice,2026-04-01,500.00,25,399.42,125.18
+Burkina Faso,Imported rice,2026-05-01,500.00,25,399.42,125.18
+Burkina Faso,Imported rice,2026-06-01,500.00,25,399.42,125.18
+Burkina Faso,Imported rice,2026-07-01,500.00,26,399.42,125.18
+Burkina Faso,Imported rice,2026-08-01,500.00,26,399.42,125.18
+Burkina Faso,Imported rice,2026-09-01,505.00,26,399.42,126.43
+Burkina Faso,Imported rice,2026-10-01,513.00,27,399.42,128.44
+Burkina Faso,Maize,2016-01-01,147.00,53,133.21,110.35
+Burkina Faso,Maize,2016-02-01,148.00,54,133.21,111.10
+Burkina Faso,Maize,2016-03-01,153.50,54,133.21,115.23
+Burkina Faso,Maize,2016-04-01,153.00,54,133.21,114.86
+Burkina Faso,Maize,2016-05-01,161.50,54,133.21,121.24
+Burkina Faso,Maize,2016-06-01,165.50,54,133.21,124.24
+Burkina Faso,Maize,2016-07-01,168.00,54,133.21,126.12
+Burkina Faso,Maize,2016-08-01,168.00,53,133.21,126.12
+Burkina Faso,Maize,2016-09-01,167.00,54,133.21,125.37
+Burkina Faso,Maize,2016-10-01,156.00,53,133.21,117.11
+Burkina Faso,Maize,2016-11-01,144.50,54,133.21,108.48
+Burkina Faso,Maize,2016-12-01,139.00,53,133.21,104.35
+Burkina Faso,Maize,2017-01-01,139.00,54,133.21,104.35
+Burkina Faso,Maize,2017-02-01,148.50,54,133.21,111.48
+Burkina Faso,Maize,2017-03-01,149.50,54,133.21,112.23
+Burkina Faso,Maize,2017-04-01,159.00,53,133.21,119.36
+Burkina Faso,Maize,2017-05-01,162.00,53,133.21,121.61
+Burkina Faso,Maize,2017-06-01,161.00,54,133.21,120.86
+Burkina Faso,Maize,2017-07-01,161.00,54,133.21,120.86
+Burkina Faso,Maize,2017-08-01,167.00,54,133.21,125.37
+Burkina Faso,Maize,2017-09-01,168.00,54,133.21,126.12
+Burkina Faso,Maize,2017-10-01,154.00,54,133.21,115.61
+Burkina Faso,Maize,2017-11-01,148.50,54,133.21,111.48
+Burkina Faso,Maize,2017-12-01,152.00,54,133.21,114.11
+Burkina Faso,Maize,2018-01-01,160.00,54,133.21,120.11
+Burkina Faso,Maize,2018-02-01,168.50,54,133.21,126.49
+Burkina Faso,Maize,2018-03-01,173.50,54,133.21,130.25
+Burkina Faso,Maize,2018-04-01,173.00,54,133.21,129.87
+Burkina Faso,Maize,2018-05-01,177.50,54,133.21,133.25
+Burkina Faso,Maize,2018-06-01,181.00,54,133.21,135.88
+Burkina Faso,Maize,2018-07-01,183.00,54,133.21,137.38
+Burkina Faso,Maize,2018-08-01,181.00,54,133.21,135.88
+Burkina Faso,Maize,2018-09-01,180.50,54,133.21,135.50
+Burkina Faso,Maize,2018-10-01,166.00,54,133.21,124.62
+Burkina Faso,Maize,2018-11-01,140.50,54,133.21,105.47
+Burkina Faso,Maize,2018-12-01,138.50,54,133.21,103.97
+Burkina Faso,Maize,2019-01-01,140.00,54,133.21,105.10
+Burkina Faso,Maize,2019-02-01,142.50,54,133.21,106.98
+Burkina Faso,Maize,2019-03-01,142.50,54,133.21,106.98
+Burkina Faso,Maize,2019-04-01,142.50,54,133.21,106.98
+Burkina Faso,Maize,2019-05-01,141.00,54,133.21,105.85
+Burkina Faso,Maize,2019-06-01,138.00,54,133.21,103.60
+Burkina Faso,Maize,2019-07-01,130.00,54,133.21,97.59
+Burkina Faso,Maize,2019-08-01,131.50,54,133.21,98.72
+Burkina Faso,Maize,2019-09-01,123.50,54,133.21,92.71
+Burkina Faso,Maize,2019-10-01,121.00,54,133.21,90.84
+Burkina Faso,Maize,2019-11-01,124.50,54,133.21,93.46
+Burkina Faso,Maize,2019-12-01,121.50,54,133.21,91.21
+Burkina Faso,Maize,2020-01-01,122.00,53,133.21,91.59
+Burkina Faso,Maize,2020-02-01,128.00,53,133.21,96.09
+Burkina Faso,Maize,2020-03-01,126.50,54,133.21,94.96
+Burkina Faso,Maize,2020-04-01,135.50,50,133.21,101.72
+Burkina Faso,Maize,2020-05-01,135.50,54,133.21,101.72
+Burkina Faso,Maize,2020-06-01,135.50,54,133.21,101.72
+Burkina Faso,Maize,2020-07-01,137.50,54,133.21,103.22
+Burkina Faso,Maize,2020-08-01,158.00,54,133.21,118.61
+Burkina Faso,Maize,2020-09-01,161.00,55,133.21,120.86
+Burkina Faso,Maize,2020-10-01,160.50,54,133.21,120.49
+Burkina Faso,Maize,2020-11-01,150.50,54,133.21,112.98
+Burkina Faso,Maize,2020-12-01,151.00,54,133.21,113.36
+Burkina Faso,Maize,2021-01-01,157.50,54,133.21,118.24
+Burkina Faso,Maize,2021-02-01,162.50,54,133.21,121.99
+Burkina Faso,Maize,2021-03-01,168.50,54,133.21,126.49
+Burkina Faso,Maize,2021-04-01,177.50,54,133.21,133.25
+Burkina Faso,Maize,2021-05-01,194.00,54,133.21,145.64
+Burkina Faso,Maize,2021-06-01,199.00,54,133.21,149.39
+Burkina Faso,Maize,2021-07-01,202.50,54,133.21,152.02
+Burkina Faso,Maize,2021-08-01,206.00,53,133.21,154.64
+Burkina Faso,Maize,2021-09-01,213.00,54,133.21,159.90
+Burkina Faso,Maize,2021-10-01,210.50,54,133.21,158.02
+Burkina Faso,Maize,2021-11-01,204.00,54,133.21,153.14
+Burkina Faso,Maize,2021-12-01,212.50,54,133.21,159.52
+Burkina Faso,Maize,2022-01-01,224.50,54,133.21,168.53
+Burkina Faso,Maize,2022-02-01,226.00,54,133.21,169.66
+Burkina Faso,Maize,2022-03-01,244.00,53,133.21,183.17
+Burkina Faso,Maize,2022-04-01,280.00,55,133.21,210.20
+Burkina Faso,Maize,2022-05-01,281.00,53,133.21,210.95
+Burkina Faso,Maize,2022-06-01,285.50,54,133.21,214.33
+Burkina Faso,Maize,2022-07-01,283.00,54,133.21,212.45
+Burkina Faso,Maize,2022-08-01,282.50,54,133.21,212.07
+Burkina Faso,Maize,2022-09-01,279.00,54,133.21,209.45
+Burkina Faso,Maize,2022-10-01,255.50,54,133.21,191.80
+Burkina Faso,Maize,2022-11-01,226.00,54,133.21,169.66
+Burkina Faso,Maize,2022-12-01,232.50,54,133.21,174.54
+Burkina Faso,Maize,2023-01-01,242.00,53,133.21,181.67
+Burkina Faso,Maize,2023-02-01,250.00,52,133.21,187.68
+Burkina Faso,Maize,2023-03-01,251.00,53,133.21,188.43
+Burkina Faso,Maize,2023-04-01,250.00,53,133.21,187.68
+Burkina Faso,Maize,2023-05-01,241.00,53,133.21,180.92
+Burkina Faso,Maize,2023-06-01,243.00,53,133.21,182.42
+Burkina Faso,Maize,2023-07-01,243.00,53,133.21,182.42
+Burkina Faso,Maize,2023-08-01,235.00,53,133.21,176.42
+Burkina Faso,Maize,2023-09-01,236.00,53,133.21,177.17
+Burkina Faso,Maize,2023-10-01,233.00,53,133.21,174.91
+Burkina Faso,Maize,2023-11-01,218.00,53,133.21,163.65
+Burkina Faso,Maize,2023-12-01,222.50,54,133.21,167.03
+Burkina Faso,Maize,2024-01-01,220.50,52,133.21,165.53
+Burkina Faso,Maize,2024-02-01,222.50,52,133.21,167.03
+Burkina Faso,Maize,2024-03-01,228.00,54,133.21,171.16
+Burkina Faso,Maize,2024-04-01,234.00,53,133.21,175.66
+Burkina Faso,Maize,2024-05-01,238.00,53,133.21,178.67
+Burkina Faso,Maize,2024-06-01,240.00,52,133.21,180.17
+Burkina Faso,Maize,2024-07-01,275.00,52,133.21,206.44
+Burkina Faso,Maize,2024-08-01,292.00,51,133.21,219.21
+Burkina Faso,Maize,2024-09-01,300.00,52,133.21,225.21
+Burkina Faso,Maize,2024-10-01,289.50,52,133.21,217.33
+Burkina Faso,Maize,2024-11-01,257.50,54,133.21,193.31
+Burkina Faso,Maize,2024-12-01,242.00,53,133.21,181.67
+Burkina Faso,Maize,2025-01-01,253.00,54,133.21,189.93
+Burkina Faso,Maize,2025-02-01,264.50,54,133.21,198.56
+Burkina Faso,Maize,2025-03-01,270.50,54,133.21,203.07
+Burkina Faso,Maize,2025-04-01,273.00,53,133.21,204.94
+Burkina Faso,Maize,2025-05-01,266.00,51,133.21,199.69
+Burkina Faso,Maize,2025-06-01,270.00,53,133.21,202.69
+Burkina Faso,Maize,2025-07-01,261.00,53,133.21,195.93
+Burkina Faso,Maize,2025-08-01,248.00,53,133.21,186.17
+Burkina Faso,Maize,2025-09-01,224.50,52,133.21,168.53
+Burkina Faso,Maize,2025-10-01,203.50,52,133.21,152.77
+Burkina Faso,Maize,2025-11-01,190.00,52,133.21,142.63
+Burkina Faso,Maize,2025-12-01,179.00,53,133.21,134.38
+Burkina Faso,Maize,2026-01-01,175.00,53,133.21,131.37
+Burkina Faso,Maize,2026-02-01,172.00,53,133.21,129.12
+Burkina Faso,Maize,2026-03-01,174.50,52,133.21,131.00
+Burkina Faso,Maize,2026-04-01,174.00,51,133.21,130.62
+Burkina Faso,Maize,2026-05-01,176.50,52,133.21,132.50
+Burkina Faso,Maize,2026-06-01,177.00,53,133.21,132.87
+Burkina Faso,Maize,2026-07-01,173.50,54,133.21,130.25
+Burkina Faso,Maize,2026-08-01,172.00,54,133.21,129.12
+Burkina Faso,Maize,2026-09-01,177.00,54,133.21,132.87
+Burkina Faso,Maize,2026-10-01,196.00,54,133.21,147.14
+Burkina Faso,Millet,2016-01-01,177.00,59,173.62,101.94
+Burkina Faso,Millet,2016-02-01,178.50,60,173.62,102.81
+Burkina Faso,Millet,2016-03-01,181.50,60,173.62,104.54
+Burkina Faso,Millet,2016-04-01,189.50,60,173.62,109.14
+Burkina Faso,Millet,2016-05-01,194.00,60,173.62,111.74
+Burkina Faso,Millet,2016-06-01,194.50,60,173.62,112.02
+Burkina Faso,Millet,2016-07-01,194.00,60,173.62,111.74
+Burkina Faso,Millet,2016-08-01,187.00,59,173.62,107.70
+Burkina Faso,Millet,2016-09-01,190.00,60,173.62,109.43
+Burkina Faso,Millet,2016-10-01,184.00,59,173.62,105.98
+Burkina Faso,Millet,2016-11-01,183.00,59,173.62,105.40
+Burkina Faso,Millet,2016-12-01,175.00,59,173.62,100.79
+Burkina Faso,Millet,2017-01-01,178.00,61,173.62,102.52
+Burkina Faso,Millet,2017-02-01,187.00,61,173.62,107.70
+Burkina Faso,Millet,2017-03-01,191.00,61,173.62,110.01
+Burkina Faso,Millet,2017-04-01,205.00,60,173.62,118.07
+Burkina Faso,Millet,2017-05-01,217.00,61,173.62,124.98
+Burkina Faso,Millet,2017-06-01,222.00,61,173.62,127.86
+Burkina Faso,Millet,2017-07-01,219.00,61,173.62,126.13
+Burkina Faso,Millet,2017-08-01,237.00,61,173.62,136.50
+Burkina Faso,Millet,2017-09-01,243.00,61,173.62,139.96
+Burkina Faso,Millet,2017-10-01,239.00,61,173.62,137.65
+Burkina Faso,Millet,2017-11-01,237.50,60,173.62,136.79
+Burkina Faso,Millet,2017-12-01,218.00,61,173.62,125.56
+Burkina Faso,Millet,2018-01-01,224.00,61,173.62,129.01
+Burkina Faso,Millet,2018-02-01,233.00,61,173.62,134.20
+Burkina Faso,Millet,2018-03-01,246.00,61,173.62,141.68
+Burkina Faso,Millet,2018-04-01,244.00,61,173.62,140.53
+Burkina Faso,Millet,2018-05-01,253.00,61,173.62,145.72
+Burkina Faso,Millet,2018-06-01,251.00,61,173.62,144.56
+Burkina Faso,Millet,2018-07-01,248.00,61,173.62,142.84
+Burkina Faso,Millet,2018-08-01,250.00,61,173.62,143.99
+Burkina Faso,Millet,2018-09-01,243.00,61,173.62,139.96
+Burkina Faso,Millet,2018-10-01,222.00,61,173.62,127.86
+Burkina Faso,Millet,2018-11-01,211.00,61,173.62,121.53
+Burkina Faso,Millet,2018-12-01,197.00,61,173.62,113.46
+Burkina Faso,Millet,2019-01-01,189.00,61,173.62,108.86
+Burkina Faso,Millet,2019-02-01,181.00,62,173.62,104.25
+Burkina Faso,Millet,2019-03-01,185.50,62,173.62,106.84
+Burkina Faso,Millet,2019-04-01,183.00,62,173.62,105.40
+Burkina Faso,Millet,2019-05-01,181.00,62,173.62,104.25
+Burkina Faso,Millet,2019-06-01,175.50,62,173.62,101.08
+Burkina Faso,Millet,2019-07-01,168.50,62,173.62,97.05
+Burkina Faso,Millet,2019-08-01,165.00,62,173.62,95.03
+Burkina Faso,Millet,2019-09-01,166.00,62,173.62,95.61
+Burkina Faso,Millet,2019-10-01,162.00,61,173.62,93.30
+Burkina Faso,Millet,2019-11-01,163.00,61,173.62,93.88
+Burkina Faso,Millet,2019-12-01,164.00,62,173.62,94.46
+Burkina Faso,Millet,2020-01-01,167.00,61,173.62,96.18
+Burkina Faso,Millet,2020-02-01,167.00,61,173.62,96.18
+Burkina Faso,Millet,2020-03-01,173.00,62,173.62,99.64
+Burkina Faso,Millet,2020-04-01,181.00,57,173.62,104.25
+Burkina Faso,Millet,2020-05-01,183.00,61,173.62,105.40
+Burkina Faso,Millet,2020-06-01,194.00,62,173.62,111.74
+Burkina Faso,Millet,2020-07-01,199.50,62,173.62,114.90
+Burkina Faso,Millet,2020-08-01,222.00,62,173.62,127.86
+Burkina Faso,Millet,2020-09-01,227.00,62,173.62,130.74
+Burkina Faso,Millet,2020-10-01,225.00,61,173.62,129.59
+Burkina Faso,Millet,2020-11-01,218.00,61,173.62,125.56
+Burkina Faso,Millet,2020-12-01,214.00,62,173.62,123.25
+Burkina Faso,Millet,2021-01-01,207.50,62,173.62,119.51
+Burkina Faso,Millet,2021-02-01,221.50,62,173.62,127.57
+Burkina Faso,Millet,2021-03-01,227.50,62,173.62,131.03
+Burkina Faso,Millet,2021-04-01,238.50,62,173.62,137.37
+Burkina Faso,Millet,2021-05-01,241.50,62,173.62,139.09
+Burkina Faso,Millet,2021-06-01,234.50,62,173.62,135.06
+Burkina Faso,Millet,2021-07-01,228.50,62,173.62,131.61
+Burkina Faso,Millet,2021-08-01,233.00,62,173.62,134.20
+Burkina Faso,Millet,2021-09-01,232.00,62,173.62,133.62
+Burkina Faso,Millet,2021-10-01,236.00,61,173.62,135.93
+Burkina Faso,Millet,2021-11-01,254.00,61,173.62,146.29
+Burkina Faso,Millet,2021-12-01,258.50,62,173.62,148.88
+Burkina Faso,Millet,2022-01-01,263.00,62,173.62,151.48
+Burkina Faso,Millet,2022-02-01,277.00,62,173.62,159.54
+Burkina Faso,Millet,2022-03-01,318.00,61,173.62,183.15
+Burkina Faso,Millet,2022-04-01,355.00,62,173.62,204.46
+Burkina Faso,Millet,2022-05-01,361.00,61,173.62,207.92
+Burkina Faso,Millet,2022-06-01,364.00,62,173.62,209.65
+Burkina Faso,Millet,2022-07-01,379.00,62,173.62,218.29
+Burkina Faso,Millet,2022-08-01,399.00,62,173.62,229.81
+Burkina Faso,Millet,2022-09-01,409.00,62,173.62,235.57
+Burkina Faso,Millet,2022-10-01,392.00,61,173.62,225.77
+Burkina Faso,Millet,2022-11-01,394.00,61,173.62,226.93
+Burkina Faso,Millet,2022-12-01,331.50,62,173.62,190.93
+Burkina Faso,Millet,2023-01-01,314.00,61,173.62,180.85
+Burkina Faso,Millet,2023-02-01,319.00,60,173.62,183.73
+Burkina Faso,Millet,2023-03-01,321.00,60,173.62,184.88
+Burkina Faso,Millet,2023-04-01,315.00,61,173.62,181.43
+Burkina Faso,Millet,2023-05-01,316.00,61,173.62,182.00
+Burkina Faso,Millet,2023-06-01,307.00,61,173.62,176.82
+Burkina Faso,Millet,2023-07-01,301.00,61,173.62,173.36
+Burkina Faso,Millet,2023-08-01,298.50,60,173.62,171.92
+Burkina Faso,Millet,2023-09-01,304.00,59,173.62,175.09
+Burkina Faso,Millet,2023-10-01,293.00,60,173.62,168.75
+Burkina Faso,Millet,2023-11-01,295.00,60,173.62,169.91
+Burkina Faso,Millet,2023-12-01,300.00,59,173.62,172.79
+Burkina Faso,Millet,2024-01-01,293.00,59,173.62,168.75
+Burkina Faso,Millet,2024-02-01,289.00,59,173.62,166.45
+Burkina Faso,Millet,2024-03-01,305.50,60,173.62,175.95
+Burkina Faso,Millet,2024-04-01,314.50,60,173.62,181.14
+Burkina Faso,Millet,2024-05-01,316.50,60,173.62,182.29
+Burkina Faso,Millet,2024-06-01,327.00,53,173.62,188.34
+Burkina Faso,Millet,2024-07-01,349.00,57,173.62,201.01
+Burkina Faso,Millet,2024-08-01,414.00,58,173.62,238.44
+Burkina Faso,Millet,2024-09-01,417.00,58,173.62,240.17
+Burkina Faso,Millet,2024-10-01,416.00,58,173.62,239.60
+Burkina Faso,Millet,2024-11-01,397.00,59,173.62,228.65
+Burkina Faso,Millet,2024-12-01,367.50,60,173.62,211.66
+Burkina Faso,Millet,2025-01-01,357.50,58,173.62,205.90
+Burkina Faso,Millet,2025-02-01,368.50,58,173.62,212.24
+Burkina Faso,Millet,2025-03-01,390.50,60,173.62,224.91
+Burkina Faso,Millet,2025-04-01,378.50,60,173.62,218.00
+Burkina Faso,Millet,2025-05-01,376.00,59,173.62,216.56
+Burkina Faso,Millet,2025-06-01,371.50,60,173.62,213.97
+Burkina Faso,Millet,2025-07-01,357.00,61,173.62,205.62
+Burkina Faso,Millet,2025-08-01,340.00,60,173.62,195.82
+Burkina Faso,Millet,2025-09-01,322.00,59,173.62,185.46
+Burkina Faso,Millet,2025-10-01,305.00,57,173.62,175.67
+Burkina Faso,Millet,2025-11-01,291.50,58,173.62,167.89
+Burkina Faso,Millet,2025-12-01,283.00,59,173.62,162.99
+Burkina Faso,Millet,2026-01-01,278.00,59,173.62,160.12
+Burkina Faso,Millet,2026-02-01,278.00,61,173.62,160.12
+Burkina Faso,Millet,2026-03-01,278.00,59,173.62,160.12
+Burkina Faso,Millet,2026-04-01,274.50,58,173.62,158.10
+Burkina Faso,Millet,2026-05-01,282.00,59,173.62,162.42
+Burkina Faso,Millet,2026-06-01,279.00,59,173.62,160.69
+Burkina Faso,Millet,2026-07-01,273.00,60,173.62,157.24
+Burkina Faso,Millet,2026-08-01,273.50,60,173.62,157.52
+Burkina Faso,Millet,2026-09-01,291.00,60,173.62,167.60
+Burkina Faso,Millet,2026-10-01,327.00,60,173.62,188.34
+Burkina Faso,Sorghum,2016-01-01,142.00,56,145.50,97.59
+Burkina Faso,Sorghum,2016-02-01,147.00,57,145.50,101.03
+Burkina Faso,Sorghum,2016-03-01,152.00,57,145.50,104.47
+Burkina Faso,Sorghum,2016-04-01,158.00,57,145.50,108.59
+Burkina Faso,Sorghum,2016-05-01,160.00,57,145.50,109.97
+Burkina Faso,Sorghum,2016-06-01,158.00,57,145.50,108.59
+Burkina Faso,Sorghum,2016-07-01,157.00,58,145.50,107.90
+Burkina Faso,Sorghum,2016-08-01,158.00,56,145.50,108.59
+Burkina Faso,Sorghum,2016-09-01,159.00,57,145.50,109.28
+Burkina Faso,Sorghum,2016-10-01,160.00,56,145.50,109.97
+Burkina Faso,Sorghum,2016-11-01,150.00,57,145.50,103.09
+Burkina Faso,Sorghum,2016-12-01,142.50,56,145.50,97.94
+Burkina Faso,Sorghum,2017-01-01,147.00,58,145.50,101.03
+Burkina Faso,Sorghum,2017-02-01,153.00,59,145.50,105.15
+Burkina Faso,Sorghum,2017-03-01,162.50,58,145.50,111.68
+Burkina Faso,Sorghum,2017-04-01,171.00,57,145.50,117.53
+Burkina Faso,Sorghum,2017-05-01,172.00,57,145.50,118.21
+Burkina Faso,Sorghum,2017-06-01,173.00,58,145.50,118.90
+Burkina Faso,Sorghum,2017-07-01,177.00,58,145.50,121.65
+Burkina Faso,Sorghum,2017-08-01,185.50,58,145.50,127.49
+Burkina Faso,Sorghum,2017-09-01,188.50,58,145.50,129.55
+Burkina Faso,Sorghum,2017-10-01,175.00,58,145.50,120.27
+Burkina Faso,Sorghum,2017-11-01,173.00,58,145.50,118.90
+Burkina Faso,Sorghum,2017-12-01,168.50,58,145.50,115.81
+Burkina Faso,Sorghum,2018-01-01,180.50,58,145.50,124.05
+Burkina Faso,Sorghum,2018-02-01,190.00,58,145.50,130.58
+Burkina Faso,Sorghum,2018-03-01,196.00,58,145.50,134.71
+Burkina Faso,Sorghum,2018-04-01,196.00,58,145.50,134.71
+Burkina Faso,Sorghum,2018-05-01,201.00,58,145.50,138.14
+Burkina Faso,Sorghum,2018-06-01,203.00,58,145.50,139.52
+Burkina Faso,Sorghum,2018-07-01,205.50,58,145.50,141.24
+Burkina Faso,Sorghum,2018-08-01,205.00,58,145.50,140.89
+Burkina Faso,Sorghum,2018-09-01,205.50,58,145.50,141.24
+Burkina Faso,Sorghum,2018-10-01,187.50,58,145.50,128.87
+Burkina Faso,Sorghum,2018-11-01,169.50,58,145.50,116.49
+Burkina Faso,Sorghum,2018-12-01,146.00,58,145.50,100.34
+Burkina Faso,Sorghum,2019-01-01,158.00,58,145.50,108.59
+Burkina Faso,Sorghum,2019-02-01,157.00,59,145.50,107.90
+Burkina Faso,Sorghum,2019-03-01,158.00,59,145.50,108.59
+Burkina Faso,Sorghum,2019-04-01,159.00,59,145.50,109.28
+Burkina Faso,Sorghum,2019-05-01,158.00,59,145.50,108.59
+Burkina Faso,Sorghum,2019-06-01,148.00,59,145.50,101.72
+Burkina Faso,Sorghum,2019-07-01,139.00,59,145.50,95.53
+Burkina Faso,Sorghum,2019-08-01,141.00,59,145.50,96.91
+Burkina Faso,Sorghum,2019-09-01,134.00,59,145.50,92.10
+Burkina Faso,Sorghum,2019-10-01,133.00,59,145.50,91.41
+Burkina Faso,Sorghum,2019-11-01,130.00,60,145.50,89.35
+Burkina Faso,Sorghum,2019-12-01,131.00,59,145.50,90.03
+Burkina Faso,Sorghum,2020-01-01,134.50,58,145.50,92.44
+Burkina Faso,Sorghum,2020-02-01,132.00,58,145.50,90.72
+Burkina Faso,Sorghum,2020-03-01,139.00,59,145.50,95.53
+Burkina Faso,Sorghum,2020-04-01,146.50,56,145.50,100.69
+Burkina Faso,Sorghum,2020-05-01,146.00,60,145.50,100.34
+Burkina Faso,Sorghum,2020-06-01,145.00,61,145.50,99.66
+Burkina Faso,Sorghum,2020-07-01,149.00,61,145.50,102.41
+Burkina Faso,Sorghum,2020-08-01,165.00,61,145.50,113.40
+Burkina Faso,Sorghum,2020-09-01,175.00,60,145.50,120.27
+Burkina Faso,Sorghum,2020-10-01,165.50,60,145.50,113.75
+Burkina Faso,Sorghum,2020-11-01,156.50,60,145.50,107.56
+Burkina Faso,Sorghum,2020-12-01,150.00,61,145.50,103.09
+Burkina Faso,Sorghum,2021-01-01,154.00,61,145.50,105.84
+Burkina Faso,Sorghum,2021-02-01,163.00,61,145.50,112.03
+Burkina Faso,Sorghum,2021-03-01,171.00,61,145.50,117.53
+Burkina Faso,Sorghum,2021-04-01,182.00,61,145.50,125.09
+Burkina Faso,Sorghum,2021-05-01,186.00,61,145.50,127.84
+Burkina Faso,Sorghum,2021-06-01,187.00,61,145.50,128.52
+Burkina Faso,Sorghum,2021-07-01,191.00,61,145.50,131.27
+Burkina Faso,Sorghum,2021-08-01,198.00,62,145.50,136.08
+Burkina Faso,Sorghum,2021-09-01,195.00,61,145.50,134.02
+Burkina Faso,Sorghum,2021-10-01,196.00,61,145.50,134.71
+Burkina Faso,Sorghum,2021-11-01,196.00,60,145.50,134.71
+Burkina Faso,Sorghum,2021-12-01,203.50,60,145.50,139.86
+Burkina Faso,Sorghum,2022-01-01,208.00,61,145.50,142.96
+Burkina Faso,Sorghum,2022-02-01,232.00,61,145.50,159.45
+Burkina Faso,Sorghum,2022-03-01,257.00,60,145.50,176.63
+Burkina Faso,Sorghum,2022-04-01,289.00,61,145.50,198.63
+Burkina Faso,Sorghum,2022-05-01,298.50,60,145.50,205.15
+Burkina Faso,Sorghum,2022-06-01,309.00,61,145.50,212.37
+Burkina Faso,Sorghum,2022-07-01,316.00,61,145.50,217.18
+Burkina Faso,Sorghum,2022-08-01,328.00,61,145.50,225.43
+Burkina Faso,Sorghum,2022-09-01,327.00,61,145.50,224.74
+Burkina Faso,Sorghum,2022-10-01,301.00,61,145.50,206.87
+Burkina Faso,Sorghum,2022-11-01,274.00,60,145.50,188.32
+Burkina Faso,Sorghum,2022-12-01,241.00,61,145.50,165.64
+Burkina Faso,Sorghum,2023-01-01,251.50,60,145.50,172.85
+Burkina Faso,Sorghum,2023-02-01,255.00,59,145.50,175.26
+Burkina Faso,Sorghum,2023-03-01,254.00,59,145.50,174.57
+Burkina Faso,Sorghum,2023-04-01,255.00,60,145.50,175.26
+Burkina Faso,Sorghum,2023-05-01,252.00,60,145.50,173.20
+Burkina Faso,Sorghum,2023-06-01,247.50,60,145.50,170.10
+Burkina Faso,Sorghum,2023-07-01,251.50,60,145.50,172.85
+Burkina Faso,Sorghum,2023-08-01,253.50,60,145.50,174.23
+Burkina Faso,Sorghum,2023-09-01,243.00,59,145.50,167.01
+Burkina Faso,Sorghum,2023-10-01,250.50,60,145.50,172.16
+Burkina Faso,Sorghum,2023-11-01,243.00,60,145.50,167.01
+Burkina Faso,Sorghum,2023-12-01,246.00,60,145.50,169.07
+Burkina Faso,Sorghum,2024-01-01,244.00,58,145.50,167.70
+Burkina Faso,Sorghum,2024-02-01,244.50,58,145.50,168.04
+Burkina Faso,Sorghum,2024-03-01,251.00,59,145.50,172.51
+Burkina Faso,Sorghum,2024-04-01,263.00,59,145.50,180.76
+Burkina Faso,Sorghum,2024-05-01,267.00,58,145.50,183.51
+Burkina Faso,Sorghum,2024-06-01,275.00,57,145.50,189.00
+Burkina Faso,Sorghum,2024-07-01,290.50,56,145.50,199.66
+Burkina Faso,Sorghum,2024-08-01,318.00,57,145.50,218.56
+Burkina Faso,Sorghum,2024-09-01,310.00,57,145.50,213.06
+Burkina Faso,Sorghum,2024-10-01,316.00,58,145.50,217.18
+Burkina Faso,Sorghum,2024-11-01,289.00,59,145.50,198.63
+Burkina Faso,Sorghum,2024-12-01,263.50,58,145.50,181.10
+Burkina Faso,Sorghum,2025-01-01,272.00,59,145.50,186.94
+Burkina Faso,Sorghum,2025-02-01,291.00,59,145.50,200.00
+Burkina Faso,Sorghum,2025-03-01,297.00,59,145.50,204.12
+Burkina Faso,Sorghum,2025-04-01,296.00,59,145.50,203.44
+Burkina Faso,Sorghum,2025-05-01,293.00,59,145.50,201.37
+Burkina Faso,Sorghum,2025-06-01,291.00,59,145.50,200.00
+Burkina Faso,Sorghum,2025-07-01,290.00,59,145.50,199.31
+Burkina Faso,Sorghum,2025-08-01,277.00,59,145.50,190.38
+Burkina Faso,Sorghum,2025-09-01,250.00,57,145.50,171.82
+Burkina Faso,Sorghum,2025-10-01,239.00,59,145.50,164.26
+Burkina Faso,Sorghum,2025-11-01,216.00,58,145.50,148.45
+Burkina Faso,Sorghum,2025-12-01,207.00,59,145.50,142.27
+Burkina Faso,Sorghum,2026-01-01,202.00,59,145.50,138.83
+Burkina Faso,Sorghum,2026-02-01,200.00,61,145.50,137.46
+Burkina Faso,Sorghum,2026-03-01,203.00,59,145.50,139.52
+Burkina Faso,Sorghum,2026-04-01,212.00,58,145.50,145.70
+Burkina Faso,Sorghum,2026-05-01,220.00,59,145.50,151.20
+Burkina Faso,Sorghum,2026-06-01,219.00,59,145.50,150.52
+Burkina Faso,Sorghum,2026-07-01,204.00,60,145.50,140.21
+Burkina Faso,Sorghum,2026-08-01,206.00,60,145.50,141.58
+Burkina Faso,Sorghum,2026-09-01,212.00,60,145.50,145.70
+Burkina Faso,Sorghum,2026-10-01,237.00,60,145.50,162.89
+Mali,Imported rice,2016-01-01,350.00,55,374.08,93.56
+Mali,Imported rice,2016-02-01,350.00,54,374.08,93.56
+Mali,Imported rice,2016-03-01,350.00,54,374.08,93.56
+Mali,Imported rice,2016-04-01,350.00,53,374.08,93.56
+Mali,Imported rice,2016-05-01,350.00,57,374.08,93.56
+Mali,Imported rice,2016-06-01,350.00,57,374.08,93.56
+Mali,Imported rice,2016-07-01,350.00,58,374.08,93.56
+Mali,Imported rice,2016-08-01,350.00,58,374.08,93.56
+Mali,Imported rice,2016-09-01,350.00,58,374.08,93.56
+Mali,Imported rice,2016-10-01,350.00,57,374.08,93.56
+Mali,Imported rice,2016-11-01,350.00,57,374.08,93.56
+Mali,Imported rice,2016-12-01,350.00,57,374.08,93.56
+Mali,Imported rice,2017-01-01,350.00,56,374.08,93.56
+Mali,Imported rice,2017-02-01,350.00,56,374.08,93.56
+Mali,Imported rice,2017-03-01,350.00,76,374.08,93.56
+Mali,Imported rice,2017-04-01,350.00,78,374.08,93.56
+Mali,Imported rice,2017-05-01,370.00,76,374.08,98.91
+Mali,Imported rice,2017-06-01,375.00,74,374.08,100.25
+Mali,Imported rice,2017-07-01,375.00,72,374.08,100.25
+Mali,Imported rice,2017-08-01,375.00,78,374.08,100.25
+Mali,Imported rice,2017-09-01,375.00,77,374.08,100.25
+Mali,Imported rice,2017-10-01,375.00,78,374.08,100.25
+Mali,Imported rice,2017-11-01,373.00,78,374.08,99.71
+Mali,Imported rice,2017-12-01,375.00,78,374.08,100.25
+Mali,Imported rice,2018-01-01,375.00,73,374.08,100.25
+Mali,Imported rice,2018-02-01,375.00,74,374.08,100.25
+Mali,Imported rice,2018-03-01,375.00,75,374.08,100.25
+Mali,Imported rice,2018-04-01,375.00,76,374.08,100.25
+Mali,Imported rice,2018-05-01,375.00,74,374.08,100.25
+Mali,Imported rice,2018-06-01,375.00,74,374.08,100.25
+Mali,Imported rice,2018-07-01,375.00,69,374.08,100.25
+Mali,Imported rice,2018-08-01,375.00,73,374.08,100.25
+Mali,Imported rice,2018-09-01,375.00,63,374.08,100.25
+Mali,Imported rice,2018-10-01,375.00,64,374.08,100.25
+Mali,Imported rice,2018-11-01,375.00,61,374.08,100.25
+Mali,Imported rice,2018-12-01,375.00,47,374.08,100.25
+Mali,Imported rice,2019-01-01,375.00,63,374.08,100.25
+Mali,Imported rice,2019-02-01,375.00,63,374.08,100.25
+Mali,Imported rice,2019-03-01,375.00,59,374.08,100.25
+Mali,Imported rice,2019-04-01,374.00,52,374.08,99.98
+Mali,Imported rice,2019-05-01,375.00,62,374.08,100.25
+Mali,Imported rice,2019-06-01,375.00,62,374.08,100.25
+Mali,Imported rice,2019-07-01,375.00,67,374.08,100.25
+Mali,Imported rice,2019-08-01,375.00,57,374.08,100.25
+Mali,Imported rice,2019-09-01,375.00,58,374.08,100.25
+Mali,Imported rice,2019-10-01,375.00,51,374.08,100.25
+Mali,Imported rice,2019-11-01,375.00,59,374.08,100.25
+Mali,Imported rice,2019-12-01,365.00,70,374.08,97.57
+Mali,Imported rice,2020-01-01,375.00,83,374.08,100.25
+Mali,Imported rice,2020-02-01,370.50,72,374.08,99.04
+Mali,Imported rice,2020-03-01,368.00,72,374.08,98.37
+Mali,Imported rice,2020-04-01,375.00,71,374.08,100.25
+Mali,Imported rice,2020-05-01,375.00,73,374.08,100.25
+Mali,Imported rice,2020-06-01,375.00,71,374.08,100.25
+Mali,Imported rice,2020-07-01,375.00,81,374.08,100.25
+Mali,Imported rice,2020-08-01,373.00,74,374.08,99.71
+Mali,Imported rice,2020-09-01,375.00,77,374.08,100.25
+Mali,Imported rice,2020-10-01,375.00,63,374.08,100.25
+Mali,Imported rice,2020-11-01,375.00,70,374.08,100.25
+Mali,Imported rice,2020-12-01,375.00,67,374.08,100.25
+Mali,Imported rice,2021-01-01,375.00,59,374.08,100.25
+Mali,Imported rice,2021-02-01,375.00,73,374.08,100.25
+Mali,Imported rice,2021-03-01,375.00,70,374.08,100.25
+Mali,Imported rice,2021-04-01,375.00,72,374.08,100.25
+Mali,Imported rice,2021-05-01,375.00,65,374.08,100.25
+Mali,Imported rice,2021-06-01,375.00,73,374.08,100.25
+Mali,Imported rice,2021-07-01,375.00,75,374.08,100.25
+Mali,Imported rice,2021-08-01,375.00,76,374.08,100.25
+Mali,Imported rice,2021-09-01,375.00,72,374.08,100.25
+Mali,Imported rice,2021-10-01,384.00,72,374.08,102.65
+Mali,Imported rice,2021-11-01,400.00,81,374.08,106.93
+Mali,Imported rice,2021-12-01,400.00,79,374.08,106.93
+Mali,Imported rice,2022-01-01,400.00,79,374.08,106.93
+Mali,Imported rice,2022-02-01,400.00,77,374.08,106.93
+Mali,Imported rice,2022-03-01,400.00,76,374.08,106.93
+Mali,Imported rice,2022-04-01,400.00,78,374.08,106.93
+Mali,Imported rice,2022-05-01,405.00,75,374.08,108.26
+Mali,Imported rice,2022-06-01,405.00,72,374.08,108.26
+Mali,Imported rice,2022-07-01,431.00,65,374.08,115.21
+Mali,Imported rice,2022-08-01,445.00,64,374.08,118.96
+Mali,Imported rice,2022-09-01,450.00,79,374.08,120.29
+Mali,Imported rice,2022-10-01,469.00,86,374.08,125.37
+Mali,Imported rice,2022-11-01,475.00,75,374.08,126.98
+Mali,Imported rice,2022-12-01,460.00,66,374.08,122.97
+Mali,Imported rice,2023-01-01,500.00,26,374.08,133.66
+Mali,Imported rice,2023-02-01,500.00,51,374.08,133.66
+Mali,Imported rice,2023-03-01,475.00,60,374.08,126.98
+Mali,Imported rice,2023-04-01,475.00,74,374.08,126.98
+Mali,Imported rice,2023-05-01,477.00,64,374.08,127.51
+Mali,Imported rice,2023-06-01,478.00,65,374.08,127.78
+Mali,Imported rice,2023-07-01,500.00,63,374.08,133.66
+Mali,Imported rice,2023-08-01,500.00,64,374.08,133.66
+Mali,Imported rice,2023-09-01,500.00,70,374.08,133.66
+Mali,Imported rice,2023-10-01,496.50,70,374.08,132.72
+Mali,Imported rice,2023-11-01,476.00,51,374.08,127.24
+Mali,Imported rice,2023-12-01,609.16,12,374.08,162.84
+Mali,Imported rice,2024-01-01,483.00,51,374.08,129.12
+Mali,Imported rice,2024-02-01,540.00,23,374.08,144.35
+Mali,Imported rice,2024-03-01,500.00,63,374.08,133.66
+Mali,Imported rice,2024-04-01,500.00,66,374.08,133.66
+Mali,Imported rice,2024-05-01,500.00,61,374.08,133.66
+Mali,Imported rice,2024-06-01,510.00,45,374.08,136.33
+Mali,Imported rice,2024-07-01,508.00,52,374.08,135.80
+Mali,Imported rice,2024-08-01,525.00,53,374.08,140.34
+Mali,Imported rice,2024-09-01,550.00,73,374.08,147.03
+Mali,Imported rice,2024-10-01,550.00,71,374.08,147.03
+Mali,Imported rice,2024-11-01,500.00,48,374.08,133.66
+Mali,Imported rice,2024-12-01,525.00,76,374.08,140.34
+Mali,Imported rice,2025-01-01,525.00,69,374.08,140.34
+Mali,Imported rice,2025-02-01,500.00,56,374.08,133.66
+Mali,Imported rice,2025-03-01,525.00,63,374.08,140.34
+Mali,Imported rice,2025-04-01,500.00,73,374.08,133.66
+Mali,Imported rice,2025-05-01,500.00,67,374.08,133.66
+Mali,Imported rice,2025-06-01,500.00,50,374.08,133.66
+Mali,Imported rice,2025-07-01,500.00,54,374.08,133.66
+Mali,Imported rice,2025-08-01,500.00,65,374.08,133.66
+Mali,Imported rice,2025-09-01,500.00,71,374.08,133.66
+Mali,Imported rice,2025-10-01,500.00,69,374.08,133.66
+Mali,Imported rice,2025-12-01,500.00,69,374.08,133.66
+Mali,Imported rice,2026-01-01,450.00,43,374.08,120.29
+Mali,Imported rice,2026-02-01,490.75,60,374.08,131.19
+Mali,Imported rice,2026-03-01,450.00,62,374.08,120.29
+Mali,Imported rice,2026-04-01,450.00,67,374.08,120.29
+Mali,Imported rice,2026-05-01,455.00,67,374.08,121.63
+Mali,Imported rice,2026-06-01,500.00,72,374.08,133.66
+Mali,Imported rice,2026-07-01,475.00,71,374.08,126.98
+Mali,Imported rice,2026-08-01,488.50,74,374.08,130.59
+Mali,Imported rice,2026-09-01,450.00,59,374.08,120.29
+Mali,Imported rice,2026-10-01,480.00,60,374.08,128.31
+Mali,Maize,2016-01-01,150.00,59,166.75,89.96
+Mali,Maize,2016-02-01,160.00,59,166.75,95.95
+Mali,Maize,2016-03-01,156.00,59,166.75,93.55
+Mali,Maize,2016-04-01,150.00,59,166.75,89.96
+Mali,Maize,2016-05-01,175.00,59,166.75,104.95
+Mali,Maize,2016-06-01,175.00,59,166.75,104.95
+Mali,Maize,2016-07-01,175.00,59,166.75,104.95
+Mali,Maize,2016-08-01,175.00,59,166.75,104.95
+Mali,Maize,2016-09-01,175.00,57,166.75,104.95
+Mali,Maize,2016-10-01,175.00,59,166.75,104.95
+Mali,Maize,2016-11-01,170.00,59,166.75,101.95
+Mali,Maize,2016-12-01,156.00,59,166.75,93.55
+Mali,Maize,2017-01-01,160.00,59,166.75,95.95
+Mali,Maize,2017-02-01,175.00,59,166.75,104.95
+Mali,Maize,2017-03-01,175.00,62,166.75,104.95
+Mali,Maize,2017-04-01,175.00,63,166.75,104.95
+Mali,Maize,2017-05-01,175.00,60,166.75,104.95
+Mali,Maize,2017-06-01,175.00,62,166.75,104.95
+Mali,Maize,2017-07-01,175.00,64,166.75,104.95
+Mali,Maize,2017-08-01,386.00,68,166.75,231.48
+Mali,Maize,2017-09-01,198.00,64,166.75,118.74
+Mali,Maize,2017-10-01,193.00,64,166.75,115.74
+Mali,Maize,2017-11-01,175.00,61,166.75,104.95
+Mali,Maize,2017-12-01,175.00,60,166.75,104.95
+Mali,Maize,2018-01-01,175.00,59,166.75,104.95
+Mali,Maize,2018-02-01,175.00,59,166.75,104.95
+Mali,Maize,2018-03-01,175.00,60,166.75,104.95
+Mali,Maize,2018-04-01,197.50,60,166.75,118.44
+Mali,Maize,2018-05-01,200.00,61,166.75,119.94
+Mali,Maize,2018-06-01,200.00,61,166.75,119.94
+Mali,Maize,2018-07-01,200.00,59,166.75,119.94
+Mali,Maize,2018-08-01,211.00,59,166.75,126.54
+Mali,Maize,2018-09-01,225.00,52,166.75,134.93
+Mali,Maize,2018-10-01,225.00,52,166.75,134.93
+Mali,Maize,2018-11-01,175.00,47,166.75,104.95
+Mali,Maize,2018-12-01,175.00,38,166.75,104.95
+Mali,Maize,2019-01-01,175.00,47,166.75,104.95
+Mali,Maize,2019-02-01,162.00,49,166.75,97.15
+Mali,Maize,2019-03-01,162.00,46,166.75,97.15
+Mali,Maize,2019-04-01,175.00,43,166.75,104.95
+Mali,Maize,2019-05-01,159.00,48,166.75,95.35
+Mali,Maize,2019-06-01,173.00,49,166.75,103.75
+Mali,Maize,2019-07-01,175.00,47,166.75,104.95
+Mali,Maize,2019-08-01,175.00,43,166.75,104.95
+Mali,Maize,2019-09-01,175.00,43,166.75,104.95
+Mali,Maize,2019-10-01,170.00,41,166.75,101.95
+Mali,Maize,2019-11-01,150.00,50,166.75,89.96
+Mali,Maize,2019-12-01,150.00,59,166.75,89.96
+Mali,Maize,2020-01-01,150.00,64,166.75,89.96
+Mali,Maize,2020-02-01,150.00,64,166.75,89.96
+Mali,Maize,2020-03-01,152.00,63,166.75,91.15
+Mali,Maize,2020-04-01,170.00,64,166.75,101.95
+Mali,Maize,2020-05-01,170.00,62,166.75,101.95
+Mali,Maize,2020-06-01,157.50,66,166.75,94.45
+Mali,Maize,2020-07-01,163.00,69,166.75,97.75
+Mali,Maize,2020-08-01,168.50,62,166.75,101.05
+Mali,Maize,2020-09-01,175.00,64,166.75,104.95
+Mali,Maize,2020-10-01,175.00,60,166.75,104.95
+Mali,Maize,2020-11-01,169.00,61,166.75,101.35
+Mali,Maize,2020-12-01,169.00,59,166.75,101.35
+Mali,Maize,2021-01-01,175.00,63,166.75,104.95
+Mali,Maize,2021-02-01,175.00,73,166.75,104.95
+Mali,Maize,2021-03-01,200.00,70,166.75,119.94
+Mali,Maize,2021-04-01,200.00,66,166.75,119.94
+Mali,Maize,2021-05-01,200.00,66,166.75,119.94
+Mali,Maize,2021-06-01,200.00,63,166.75,119.94
+Mali,Maize,2021-07-01,211.00,65,166.75,126.54
+Mali,Maize,2021-08-01,223.50,64,166.75,134.03
+Mali,Maize,2021-09-01,226.50,66,166.75,135.83
+Mali,Maize,2021-10-01,235.00,61,166.75,140.93
+Mali,Maize,2021-11-01,225.00,65,166.75,134.93
+Mali,Maize,2021-12-01,243.00,67,166.75,145.73
+Mali,Maize,2022-01-01,250.00,65,166.75,149.93
+Mali,Maize,2022-02-01,250.00,66,166.75,149.93
+Mali,Maize,2022-03-01,274.00,65,166.75,164.32
+Mali,Maize,2022-04-01,300.00,64,166.75,179.91
+Mali,Maize,2022-05-01,325.00,65,166.75,194.90
+Mali,Maize,2022-06-01,347.00,62,166.75,208.10
+Mali,Maize,2022-07-01,350.00,60,166.75,209.90
+Mali,Maize,2022-08-01,350.00,61,166.75,209.90
+Mali,Maize,2022-09-01,338.00,62,166.75,202.70
+Mali,Maize,2022-10-01,300.00,64,166.75,179.91
+Mali,Maize,2022-11-01,262.50,60,166.75,157.42
+Mali,Maize,2022-12-01,263.00,55,166.75,157.72
+Mali,Maize,2023-01-01,312.50,3,166.75,187.41
+Mali,Maize,2023-02-01,275.00,36,166.75,164.92
+Mali,Maize,2023-03-01,275.00,55,166.75,164.92
+Mali,Maize,2023-04-01,274.00,62,166.75,164.32
+Mali,Maize,2023-05-01,275.00,65,166.75,164.92
+Mali,Maize,2023-06-01,250.00,65,166.75,149.93
+Mali,Maize,2023-07-01,250.00,63,166.75,149.93
+Mali,Maize,2023-08-01,250.00,62,166.75,149.93
+Mali,Maize,2023-09-01,250.00,65,166.75,149.93
+Mali,Maize,2023-10-01,250.00,62,166.75,149.93
+Mali,Maize,2023-11-01,250.00,60,166.75,149.93
+Mali,Maize,2023-12-01,300.00,5,166.75,179.91
+Mali,Maize,2024-01-01,249.00,60,166.75,149.33
+Mali,Maize,2024-02-01,300.00,9,166.75,179.91
+Mali,Maize,2024-03-01,250.00,66,166.75,149.93
+Mali,Maize,2024-04-01,250.00,69,166.75,149.93
+Mali,Maize,2024-05-01,250.00,70,166.75,149.93
+Mali,Maize,2024-06-01,250.00,60,166.75,149.93
+Mali,Maize,2024-07-01,280.00,60,166.75,167.92
+Mali,Maize,2024-08-01,300.00,60,166.75,179.91
+Mali,Maize,2024-09-01,300.00,66,166.75,179.91
+Mali,Maize,2024-10-01,320.00,69,166.75,191.90
+Mali,Maize,2024-11-01,280.00,53,166.75,167.92
+Mali,Maize,2024-12-01,270.00,67,166.75,161.92
+Mali,Maize,2025-01-01,250.00,65,166.75,149.93
+Mali,Maize,2025-02-01,250.00,59,166.75,149.93
+Mali,Maize,2025-03-01,250.00,61,166.75,149.93
+Mali,Maize,2025-04-01,275.00,66,166.75,164.92
+Mali,Maize,2025-05-01,275.00,66,166.75,164.92
+Mali,Maize,2025-06-01,250.00,54,166.75,149.93
+Mali,Maize,2025-07-01,250.00,50,166.75,149.93
+Mali,Maize,2025-08-01,250.00,65,166.75,149.93
+Mali,Maize,2025-09-01,250.00,63,166.75,149.93
+Mali,Maize,2025-10-01,242.50,62,166.75,145.43
+Mali,Maize,2025-12-01,227.50,70,166.75,136.43
+Mali,Maize,2026-01-01,225.00,59,166.75,134.93
+Mali,Maize,2026-02-01,214.38,68,166.75,128.56
+Mali,Maize,2026-03-01,215.00,71,166.75,128.94
+Mali,Maize,2026-04-01,225.00,73,166.75,134.93
+Mali,Maize,2026-05-01,225.00,68,166.75,134.93
+Mali,Maize,2026-06-01,225.00,70,166.75,134.93
+Mali,Maize,2026-07-01,225.00,41,166.75,134.93
+Mali,Maize,2026-08-01,225.00,74,166.75,134.93
+Mali,Maize,2026-09-01,238.75,68,166.75,143.18
+Mali,Maize,2026-10-01,250.00,72,166.75,149.93
+Mali,Millet,2016-01-01,175.00,68,202.25,86.53
+Mali,Millet,2016-02-01,175.00,67,202.25,86.53
+Mali,Millet,2016-03-01,176.00,68,202.25,87.02
+Mali,Millet,2016-04-01,182.00,66,202.25,89.99
+Mali,Millet,2016-05-01,192.50,68,202.25,95.18
+Mali,Millet,2016-06-01,188.00,69,202.25,92.95
+Mali,Millet,2016-07-01,196.00,70,202.25,96.91
+Mali,Millet,2016-08-01,195.00,69,202.25,96.42
+Mali,Millet,2016-09-01,188.00,69,202.25,92.95
+Mali,Millet,2016-10-01,192.00,69,202.25,94.93
+Mali,Millet,2016-11-01,200.00,69,202.25,98.89
+Mali,Millet,2016-12-01,200.00,69,202.25,98.89
+Mali,Millet,2017-01-01,192.50,70,202.25,95.18
+Mali,Millet,2017-02-01,194.00,70,202.25,95.92
+Mali,Millet,2017-03-01,200.00,94,202.25,98.89
+Mali,Millet,2017-04-01,203.00,97,202.25,100.37
+Mali,Millet,2017-05-01,223.00,95,202.25,110.26
+Mali,Millet,2017-06-01,225.00,94,202.25,111.25
+Mali,Millet,2017-07-01,226.50,86,202.25,111.99
+Mali,Millet,2017-08-01,248.00,69,202.25,122.62
+Mali,Millet,2017-09-01,250.00,95,202.25,123.61
+Mali,Millet,2017-10-01,250.00,99,202.25,123.61
+Mali,Millet,2017-11-01,249.00,97,202.25,123.11
+Mali,Millet,2017-12-01,236.00,97,202.25,116.69
+Mali,Millet,2018-01-01,230.00,95,202.25,113.72
+Mali,Millet,2018-02-01,237.00,95,202.25,117.18
+Mali,Millet,2018-03-01,250.00,96,202.25,123.61
+Mali,Millet,2018-04-01,250.00,94,202.25,123.61
+Mali,Millet,2018-05-01,250.00,98,202.25,123.61
+Mali,Millet,2018-06-01,250.00,96,202.25,123.61
+Mali,Millet,2018-07-01,250.00,85,202.25,123.61
+Mali,Millet,2018-08-01,250.00,93,202.25,123.61
+Mali,Millet,2018-09-01,250.00,84,202.25,123.61
+Mali,Millet,2018-10-01,250.00,85,202.25,123.61
+Mali,Millet,2018-11-01,229.38,80,202.25,113.41
+Mali,Millet,2018-12-01,221.50,68,202.25,109.52
+Mali,Millet,2019-01-01,229.00,84,202.25,113.23
+Mali,Millet,2019-02-01,200.00,80,202.25,98.89
+Mali,Millet,2019-03-01,200.00,83,202.25,98.89
+Mali,Millet,2019-04-01,205.00,71,202.25,101.36
+Mali,Millet,2019-05-01,200.00,86,202.25,98.89
+Mali,Millet,2019-06-01,200.00,85,202.25,98.89
+Mali,Millet,2019-07-01,200.00,89,202.25,98.89
+Mali,Millet,2019-08-01,200.00,79,202.25,98.89
+Mali,Millet,2019-09-01,200.00,81,202.25,98.89
+Mali,Millet,2019-10-01,200.00,70,202.25,98.89
+Mali,Millet,2019-11-01,200.00,84,202.25,98.89
+Mali,Millet,2019-12-01,193.00,97,202.25,95.43
+Mali,Millet,2020-01-01,200.00,97,202.25,98.89
+Mali,Millet,2020-02-01,198.00,96,202.25,97.90
+Mali,Millet,2020-03-01,200.00,98,202.25,98.89
+Mali,Millet,2020-04-01,200.00,98,202.25,98.89
+Mali,Millet,2020-05-01,200.00,94,202.25,98.89
+Mali,Millet,2020-06-01,200.00,102,202.25,98.89
+Mali,Millet,2020-07-01,200.00,108,202.25,98.89
+Mali,Millet,2020-08-01,210.50,88,202.25,104.08
+Mali,Millet,2020-09-01,225.00,101,202.25,111.25
+Mali,Millet,2020-10-01,225.00,92,202.25,111.25
+Mali,Millet,2020-11-01,225.00,106,202.25,111.25
+Mali,Millet,2020-12-01,214.00,99,202.25,105.81
+Mali,Millet,2021-01-01,200.00,78,202.25,98.89
+Mali,Millet,2021-02-01,200.00,104,202.25,98.89
+Mali,Millet,2021-03-01,200.00,105,202.25,98.89
+Mali,Millet,2021-04-01,200.00,105,202.25,98.89
+Mali,Millet,2021-05-01,200.00,97,202.25,98.89
+Mali,Millet,2021-06-01,200.00,94,202.25,98.89
+Mali,Millet,2021-07-01,201.00,95,202.25,99.38
+Mali,Millet,2021-08-01,220.00,96,202.25,108.78
+Mali,Millet,2021-09-01,225.00,91,202.25,111.25
+Mali,Millet,2021-10-01,225.00,83,202.25,111.25
+Mali,Millet,2021-11-01,250.00,96,202.25,123.61
+Mali,Millet,2021-12-01,270.00,94,202.25,133.50
+Mali,Millet,2022-01-01,278.00,94,202.25,137.45
+Mali,Millet,2022-02-01,300.00,92,202.25,148.33
+Mali,Millet,2022-03-01,320.00,92,202.25,158.22
+Mali,Millet,2022-04-01,375.00,95,202.25,185.41
+Mali,Millet,2022-05-01,395.00,94,202.25,195.30
+Mali,Millet,2022-06-01,400.00,87,202.25,197.78
+Mali,Millet,2022-07-01,400.00,86,202.25,197.78
+Mali,Millet,2022-08-01,424.50,84,202.25,209.89
+Mali,Millet,2022-09-01,440.00,90,202.25,217.55
+Mali,Millet,2022-10-01,438.00,87,202.25,216.56
+Mali,Millet,2022-11-01,398.00,87,202.25,196.79
+Mali,Millet,2022-12-01,370.00,85,202.25,182.94
+Mali,Millet,2023-01-01,387.50,31,202.25,191.59
+Mali,Millet,2023-02-01,325.00,65,202.25,160.69
+Mali,Millet,2023-03-01,325.00,83,202.25,160.69
+Mali,Millet,2023-04-01,347.00,87,202.25,171.57
+Mali,Millet,2023-05-01,325.00,86,202.25,160.69
+Mali,Millet,2023-06-01,304.00,86,202.25,150.31
+Mali,Millet,2023-07-01,313.00,85,202.25,154.76
+Mali,Millet,2023-08-01,306.00,83,202.25,151.30
+Mali,Millet,2023-09-01,325.00,89,202.25,160.69
+Mali,Millet,2023-10-01,304.00,83,202.25,150.31
+Mali,Millet,2023-11-01,300.00,62,202.25,148.33
+Mali,Millet,2023-12-01,312.50,22,202.25,154.51
+Mali,Millet,2024-01-01,277.00,65,202.25,136.96
+Mali,Millet,2024-02-01,325.00,30,202.25,160.69
+Mali,Millet,2024-03-01,294.00,78,202.25,145.36
+Mali,Millet,2024-04-01,300.00,81,202.25,148.33
+Mali,Millet,2024-05-01,300.00,85,202.25,148.33
+Mali,Millet,2024-06-01,300.00,63,202.25,148.33
+Mali,Millet,2024-07-01,375.00,63,202.25,185.41
+Mali,Millet,2024-08-01,400.00,63,202.25,197.78
+Mali,Millet,2024-09-01,400.00,81,202.25,197.78
+Mali,Millet,2024-10-01,400.00,80,202.25,197.78
+Mali,Millet,2024-11-01,375.00,50,202.25,185.41
+Mali,Millet,2024-12-01,350.00,82,202.25,173.05
+Mali,Millet,2025-01-01,331.00,70,202.25,163.66
+Mali,Millet,2025-02-01,348.00,65,202.25,172.06
+Mali,Millet,2025-03-01,325.00,65,202.25,160.69
+Mali,Millet,2025-04-01,350.00,75,202.25,173.05
+Mali,Millet,2025-05-01,338.00,71,202.25,167.12
+Mali,Millet,2025-06-01,321.50,54,202.25,158.96
+Mali,Millet,2025-07-01,320.00,54,202.25,158.22
+Mali,Millet,2025-08-01,300.00,70,202.25,148.33
+Mali,Millet,2025-09-01,300.00,72,202.25,148.33
+Mali,Millet,2025-10-01,300.00,73,202.25,148.33
+Mali,Millet,2025-12-01,300.00,87,202.25,148.33
+Mali,Millet,2026-01-01,250.00,62,202.25,123.61
+Mali,Millet,2026-02-01,265.00,77,202.25,131.03
+Mali,Millet,2026-03-01,261.25,76,202.25,129.17
+Mali,Millet,2026-04-01,260.00,84,202.25,128.55
+Mali,Millet,2026-05-01,255.00,78,202.25,126.08
+Mali,Millet,2026-06-01,258.00,81,202.25,127.56
+Mali,Millet,2026-07-01,270.00,82,202.25,133.50
+Mali,Millet,2026-08-01,275.00,87,202.25,135.97
+Mali,Millet,2026-09-01,290.00,77,202.25,143.39
+Mali,Millet,2026-10-01,312.50,78,202.25,154.51
+Mali,Sorghum,2016-01-01,158.00,65,196.50,80.41
+Mali,Sorghum,2016-02-01,165.00,65,196.50,83.97
+Mali,Sorghum,2016-03-01,165.00,65,196.50,83.97
+Mali,Sorghum,2016-04-01,156.50,64,196.50,79.64
+Mali,Sorghum,2016-05-01,172.00,65,196.50,87.53
+Mali,Sorghum,2016-06-01,175.00,65,196.50,89.06
+Mali,Sorghum,2016-07-01,175.00,66,196.50,89.06
+Mali,Sorghum,2016-08-01,175.00,66,196.50,89.06
+Mali,Sorghum,2016-09-01,175.00,66,196.50,89.06
+Mali,Sorghum,2016-10-01,175.00,66,196.50,89.06
+Mali,Sorghum,2016-11-01,175.00,66,196.50,89.06
+Mali,Sorghum,2016-12-01,172.00,66,196.50,87.53
+Mali,Sorghum,2017-01-01,169.50,66,196.50,86.26
+Mali,Sorghum,2017-02-01,171.50,66,196.50,87.28
+Mali,Sorghum,2017-03-01,180.00,79,196.50,91.60
+Mali,Sorghum,2017-04-01,200.00,63,196.50,101.78
+Mali,Sorghum,2017-05-01,192.50,76,196.50,97.96
+Mali,Sorghum,2017-06-01,200.00,76,196.50,101.78
+Mali,Sorghum,2017-07-01,200.00,73,196.50,101.78
+Mali,Sorghum,2017-08-01,210.00,79,196.50,106.87
+Mali,Sorghum,2017-09-01,225.00,80,196.50,114.50
+Mali,Sorghum,2017-10-01,225.00,79,196.50,114.50
+Mali,Sorghum,2017-11-01,212.50,74,196.50,108.14
+Mali,Sorghum,2017-12-01,206.00,75,196.50,104.83
+Mali,Sorghum,2018-01-01,205.00,77,196.50,104.33
+Mali,Sorghum,2018-02-01,218.00,75,196.50,110.94
+Mali,Sorghum,2018-03-01,225.00,76,196.50,114.50
+Mali,Sorghum,2018-04-01,225.00,74,196.50,114.50
+Mali,Sorghum,2018-05-01,235.00,71,196.50,119.59
+Mali,Sorghum,2018-06-01,243.00,71,196.50,123.66
+Mali,Sorghum,2018-07-01,248.50,68,196.50,126.46
+Mali,Sorghum,2018-08-01,250.00,68,196.50,127.23
+Mali,Sorghum,2018-09-01,250.00,60,196.50,127.23
+Mali,Sorghum,2018-10-01,242.00,63,196.50,123.16
+Mali,Sorghum,2018-11-01,201.00,60,196.50,102.29
+Mali,Sorghum,2018-12-01,200.00,51,196.50,101.78
+Mali,Sorghum,2019-01-01,201.00,64,196.50,102.29
+Mali,Sorghum,2019-02-01,197.00,59,196.50,100.25
+Mali,Sorghum,2019-03-01,198.00,61,196.50,100.76
+Mali,Sorghum,2019-04-01,204.00,51,196.50,103.82
+Mali,Sorghum,2019-05-01,199.00,62,196.50,101.27
+Mali,Sorghum,2019-06-01,200.00,64,196.50,101.78
+Mali,Sorghum,2019-07-01,200.00,63,196.50,101.78
+Mali,Sorghum,2019-08-01,200.00,60,196.50,101.78
+Mali,Sorghum,2019-09-01,200.00,57,196.50,101.78
+Mali,Sorghum,2019-10-01,199.00,44,196.50,101.27
+Mali,Sorghum,2019-11-01,175.00,63,196.50,89.06
+Mali,Sorghum,2019-12-01,185.00,77,196.50,94.15
+Mali,Sorghum,2020-01-01,175.00,77,196.50,89.06
+Mali,Sorghum,2020-02-01,169.00,76,196.50,86.01
+Mali,Sorghum,2020-03-01,175.00,74,196.50,89.06
+Mali,Sorghum,2020-04-01,189.00,76,196.50,96.18
+Mali,Sorghum,2020-05-01,200.00,75,196.50,101.78
+Mali,Sorghum,2020-06-01,193.00,77,196.50,98.22
+Mali,Sorghum,2020-07-01,195.00,82,196.50,99.24
+Mali,Sorghum,2020-08-01,198.00,71,196.50,100.76
+Mali,Sorghum,2020-09-01,200.00,76,196.50,101.78
+Mali,Sorghum,2020-10-01,200.00,67,196.50,101.78
+Mali,Sorghum,2020-11-01,200.00,81,196.50,101.78
+Mali,Sorghum,2020-12-01,190.00,69,196.50,96.69
+Mali,Sorghum,2021-01-01,175.00,67,196.50,89.06
+Mali,Sorghum,2021-02-01,181.00,83,196.50,92.11
+Mali,Sorghum,2021-03-01,200.00,49,196.50,101.78
+Mali,Sorghum,2021-04-01,200.00,79,196.50,101.78
+Mali,Sorghum,2021-05-01,200.00,76,196.50,101.78
+Mali,Sorghum,2021-06-01,200.00,71,196.50,101.78
+Mali,Sorghum,2021-07-01,200.00,77,196.50,101.78
+Mali,Sorghum,2021-08-01,200.00,75,196.50,101.78
+Mali,Sorghum,2021-09-01,200.00,75,196.50,101.78
+Mali,Sorghum,2021-10-01,202.50,66,196.50,103.05
+Mali,Sorghum,2021-11-01,225.00,74,196.50,114.50
+Mali,Sorghum,2021-12-01,250.00,76,196.50,127.23
+Mali,Sorghum,2022-01-01,250.00,75,196.50,127.23
+Mali,Sorghum,2022-02-01,279.00,74,196.50,141.98
+Mali,Sorghum,2022-03-01,300.00,75,196.50,152.67
+Mali,Sorghum,2022-04-01,335.00,75,196.50,170.48
+Mali,Sorghum,2022-05-01,363.00,74,196.50,184.73
+Mali,Sorghum,2022-06-01,372.50,70,196.50,189.57
+Mali,Sorghum,2022-07-01,381.00,67,196.50,193.89
+Mali,Sorghum,2022-08-01,400.00,71,196.50,203.56
+Mali,Sorghum,2022-09-01,400.00,70,196.50,203.56
+Mali,Sorghum,2022-10-01,400.00,68,196.50,203.56
+Mali,Sorghum,2022-11-01,338.00,67,196.50,172.01
+Mali,Sorghum,2022-12-01,315.00,65,196.50,160.31
+Mali,Sorghum,2023-01-01,317.50,10,196.50,161.58
+Mali,Sorghum,2023-02-01,250.00,47,196.50,127.23
+Mali,Sorghum,2023-03-01,300.00,62,196.50,152.67
+Mali,Sorghum,2023-04-01,300.00,70,196.50,152.67
+Mali,Sorghum,2023-05-01,300.00,68,196.50,152.67
+Mali,Sorghum,2023-06-01,288.00,69,196.50,146.56
+Mali,Sorghum,2023-07-01,295.00,69,196.50,150.13
+Mali,Sorghum,2023-08-01,300.00,70,196.50,152.67
+Mali,Sorghum,2023-09-01,300.00,68,196.50,152.67
+Mali,Sorghum,2023-10-01,300.00,69,196.50,152.67
+Mali,Sorghum,2023-11-01,295.00,61,196.50,150.13
+Mali,Sorghum,2023-12-01,270.84,8,196.50,137.83
+Mali,Sorghum,2024-01-01,250.00,61,196.50,127.23
+Mali,Sorghum,2024-02-01,290.00,13,196.50,147.58
+Mali,Sorghum,2024-03-01,269.50,68,196.50,137.15
+Mali,Sorghum,2024-04-01,275.00,69,196.50,139.95
+Mali,Sorghum,2024-05-01,275.00,68,196.50,139.95
+Mali,Sorghum,2024-06-01,297.00,61,196.50,151.15
+Mali,Sorghum,2024-07-01,336.50,60,196.50,171.25
+Mali,Sorghum,2024-08-01,350.00,59,196.50,178.12
+Mali,Sorghum,2024-09-01,350.00,70,196.50,178.12
+Mali,Sorghum,2024-10-01,352.00,71,196.50,179.13
+Mali,Sorghum,2024-11-01,338.00,53,196.50,172.01
+Mali,Sorghum,2024-12-01,300.00,74,196.50,152.67
+Mali,Sorghum,2025-01-01,278.00,67,196.50,141.48
+Mali,Sorghum,2025-02-01,297.00,64,196.50,151.15
+Mali,Sorghum,2025-03-01,293.00,65,196.50,149.11
+Mali,Sorghum,2025-04-01,300.00,71,196.50,152.67
+Mali,Sorghum,2025-05-01,293.25,70,196.50,149.24
+Mali,Sorghum,2025-06-01,267.50,54,196.50,136.13
+Mali,Sorghum,2025-07-01,250.00,51,196.50,127.23
+Mali,Sorghum,2025-08-01,260.00,67,196.50,132.32
+Mali,Sorghum,2025-09-01,250.00,68,196.50,127.23
+Mali,Sorghum,2025-10-01,250.00,67,196.50,127.23
+Mali,Sorghum,2025-12-01,250.00,76,196.50,127.23
+Mali,Sorghum,2026-01-01,213.00,60,196.50,108.40
+Mali,Sorghum,2026-02-01,250.00,73,196.50,127.23
+Mali,Sorghum,2026-03-01,250.00,74,196.50,127.23
+Mali,Sorghum,2026-04-01,250.00,77,196.50,127.23
+Mali,Sorghum,2026-05-01,250.00,70,196.50,127.23
+Mali,Sorghum,2026-06-01,250.00,75,196.50,127.23
+Mali,Sorghum,2026-07-01,250.00,76,196.50,127.23
+Mali,Sorghum,2026-08-01,250.00,78,196.50,127.23
+Mali,Sorghum,2026-09-01,250.00,73,196.50,127.23
+Mali,Sorghum,2026-10-01,275.00,78,196.50,139.95
+Niger,Imported rice,2016-01-01,484.00,65,450.00,107.56
+Niger,Imported rice,2016-02-01,488.50,64,450.00,108.56
+Niger,Imported rice,2016-03-01,482.00,34,450.00,107.11
+Niger,Imported rice,2016-04-01,476.50,30,450.00,105.89
+Niger,Imported rice,2016-05-01,450.00,64,450.00,100.00
+Niger,Imported rice,2016-06-01,462.00,64,450.00,102.67
+Niger,Imported rice,2016-07-01,463.00,63,450.00,102.89
+Niger,Imported rice,2016-08-01,473.00,64,450.00,105.11
+Niger,Imported rice,2016-09-01,450.00,62,450.00,100.00
+Niger,Imported rice,2016-10-01,450.00,62,450.00,100.00
+Niger,Imported rice,2016-11-01,450.00,63,450.00,100.00
+Niger,Imported rice,2016-12-01,450.00,4,450.00,100.00
+Niger,Imported rice,2017-01-01,450.00,62,450.00,100.00
+Niger,Imported rice,2017-02-01,450.00,58,450.00,100.00
+Niger,Imported rice,2017-03-01,450.00,57,450.00,100.00
+Niger,Imported rice,2017-04-01,450.00,57,450.00,100.00
+Niger,Imported rice,2017-05-01,450.00,55,450.00,100.00
+Niger,Imported rice,2017-06-01,450.00,55,450.00,100.00
+Niger,Imported rice,2017-07-01,450.00,55,450.00,100.00
+Niger,Imported rice,2017-08-01,450.00,54,450.00,100.00
+Niger,Imported rice,2017-09-01,450.00,58,450.00,100.00
+Niger,Imported rice,2017-10-01,450.00,57,450.00,100.00
+Niger,Imported rice,2017-11-01,450.00,53,450.00,100.00
+Niger,Imported rice,2017-12-01,450.00,54,450.00,100.00
+Niger,Imported rice,2018-01-01,450.00,62,450.00,100.00
+Niger,Imported rice,2018-02-01,450.00,63,450.00,100.00
+Niger,Imported rice,2018-03-01,450.00,59,450.00,100.00
+Niger,Imported rice,2018-04-01,450.00,54,450.00,100.00
+Niger,Imported rice,2018-05-01,450.00,56,450.00,100.00
+Niger,Imported rice,2018-06-01,450.00,44,450.00,100.00
+Niger,Imported rice,2018-07-01,450.00,59,450.00,100.00
+Niger,Imported rice,2018-08-01,450.00,63,450.00,100.00
+Niger,Imported rice,2018-09-01,450.00,60,450.00,100.00
+Niger,Imported rice,2018-10-01,450.00,62,450.00,100.00
+Niger,Imported rice,2018-11-01,450.00,58,450.00,100.00
+Niger,Imported rice,2018-12-01,450.00,58,450.00,100.00
+Niger,Imported rice,2019-01-01,450.00,61,450.00,100.00
+Niger,Imported rice,2019-02-01,450.00,61,450.00,100.00
+Niger,Imported rice,2019-03-01,450.00,63,450.00,100.00
+Niger,Imported rice,2019-04-01,450.00,58,450.00,100.00
+Niger,Imported rice,2019-05-01,450.00,62,450.00,100.00
+Niger,Imported rice,2019-06-01,450.00,63,450.00,100.00
+Niger,Imported rice,2019-07-01,450.00,65,450.00,100.00
+Niger,Imported rice,2019-08-01,450.00,65,450.00,100.00
+Niger,Imported rice,2019-09-01,450.00,65,450.00,100.00
+Niger,Imported rice,2019-10-01,450.00,66,450.00,100.00
+Niger,Imported rice,2019-11-01,450.00,65,450.00,100.00
+Niger,Imported rice,2019-12-01,450.00,65,450.00,100.00
+Niger,Imported rice,2020-01-01,450.00,61,450.00,100.00
+Niger,Imported rice,2020-02-01,450.00,61,450.00,100.00
+Niger,Imported rice,2020-03-01,450.00,59,450.00,100.00
+Niger,Imported rice,2020-04-01,462.50,43,450.00,102.78
+Niger,Imported rice,2020-05-01,490.00,57,450.00,108.89
+Niger,Imported rice,2020-06-01,500.00,53,450.00,111.11
+Niger,Imported rice,2020-07-01,500.00,55,450.00,111.11
+Niger,Imported rice,2020-08-01,500.00,55,450.00,111.11
+Niger,Imported rice,2020-09-01,500.00,55,450.00,111.11
+Niger,Imported rice,2020-10-01,500.00,58,450.00,111.11
+Niger,Imported rice,2020-11-01,481.00,55,450.00,106.89
+Niger,Imported rice,2020-12-01,481.00,55,450.00,106.89
+Niger,Imported rice,2021-01-01,500.00,54,450.00,111.11
+Niger,Imported rice,2021-02-01,489.50,54,450.00,108.78
+Niger,Imported rice,2021-03-01,500.00,47,450.00,111.11
+Niger,Imported rice,2021-04-01,500.00,53,450.00,111.11
+Niger,Imported rice,2021-05-01,500.00,53,450.00,111.11
+Niger,Imported rice,2021-06-01,500.00,53,450.00,111.11
+Niger,Imported rice,2021-07-01,500.00,52,450.00,111.11
+Niger,Imported rice,2021-08-01,500.00,53,450.00,111.11
+Niger,Imported rice,2021-09-01,500.00,53,450.00,111.11
+Niger,Imported rice,2021-10-01,500.00,53,450.00,111.11
+Niger,Imported rice,2021-11-01,500.00,53,450.00,111.11
+Niger,Imported rice,2021-12-01,500.00,51,450.00,111.11
+Niger,Imported rice,2022-01-01,500.00,51,450.00,111.11
+Niger,Imported rice,2022-02-01,500.00,46,450.00,111.11
+Niger,Imported rice,2022-03-01,500.00,51,450.00,111.11
+Niger,Imported rice,2022-04-01,500.00,52,450.00,111.11
+Niger,Imported rice,2022-05-01,500.00,45,450.00,111.11
+Niger,Imported rice,2022-06-01,500.00,52,450.00,111.11
+Niger,Imported rice,2022-07-01,500.00,52,450.00,111.11
+Niger,Imported rice,2022-08-01,500.00,51,450.00,111.11
+Niger,Imported rice,2022-09-01,500.00,50,450.00,111.11
+Niger,Imported rice,2022-10-01,500.00,53,450.00,111.11
+Niger,Imported rice,2022-11-01,500.00,51,450.00,111.11
+Niger,Imported rice,2022-12-01,500.00,50,450.00,111.11
+Niger,Imported rice,2023-01-01,500.00,50,450.00,111.11
+Niger,Imported rice,2023-02-01,500.00,52,450.00,111.11
+Niger,Imported rice,2023-03-01,500.00,46,450.00,111.11
+Niger,Imported rice,2023-04-01,500.00,50,450.00,111.11
+Niger,Imported rice,2023-05-01,500.00,50,450.00,111.11
+Niger,Imported rice,2023-06-01,500.00,48,450.00,111.11
+Niger,Imported rice,2023-07-01,500.00,46,450.00,111.11
+Niger,Imported rice,2023-08-01,600.00,50,450.00,133.33
+Niger,Imported rice,2023-09-01,600.00,49,450.00,133.33
+Niger,Imported rice,2023-10-01,650.00,51,450.00,144.44
+Niger,Imported rice,2023-11-01,675.00,51,450.00,150.00
+Niger,Imported rice,2023-12-01,650.00,52,450.00,144.44
+Niger,Imported rice,2024-01-01,650.00,53,450.00,144.44
+Niger,Imported rice,2024-02-01,663.00,53,450.00,147.33
+Niger,Imported rice,2024-03-01,650.00,53,450.00,144.44
+Niger,Imported rice,2024-04-01,655.00,52,450.00,145.56
+Niger,Imported rice,2024-05-01,670.00,53,450.00,148.89
+Niger,Imported rice,2024-06-01,700.00,53,450.00,155.56
+Niger,Imported rice,2024-07-01,750.00,53,450.00,166.67
+Niger,Imported rice,2024-08-01,727.00,53,450.00,161.56
+Niger,Imported rice,2024-09-01,700.00,53,450.00,155.56
+Niger,Imported rice,2024-10-01,700.00,53,450.00,155.56
+Niger,Imported rice,2024-11-01,688.00,53,450.00,152.89
+Niger,Imported rice,2024-12-01,676.00,53,450.00,150.22
+Niger,Imported rice,2025-01-01,682.50,52,450.00,151.67
+Niger,Imported rice,2025-02-01,650.00,53,450.00,144.44
+Niger,Imported rice,2025-03-01,630.00,53,450.00,140.00
+Niger,Imported rice,2025-04-01,625.00,53,450.00,138.89
+Niger,Imported rice,2025-05-01,600.00,52,450.00,133.33
+Niger,Imported rice,2025-06-01,563.00,53,450.00,125.11
+Niger,Imported rice,2025-07-01,550.00,52,450.00,122.22
+Niger,Imported rice,2025-08-01,550.00,53,450.00,122.22
+Niger,Imported rice,2025-09-01,550.00,53,450.00,122.22
+Niger,Imported rice,2025-10-01,500.00,53,450.00,111.11
+Niger,Imported rice,2025-11-01,500.00,53,450.00,111.11
+Niger,Imported rice,2025-12-01,500.00,53,450.00,111.11
+Niger,Imported rice,2026-01-01,500.00,53,450.00,111.11
+Niger,Imported rice,2026-02-01,500.00,53,450.00,111.11
+Niger,Imported rice,2026-03-01,500.00,53,450.00,111.11
+Niger,Imported rice,2026-04-01,500.00,53,450.00,111.11
+Niger,Imported rice,2026-05-01,500.00,53,450.00,111.11
+Niger,Imported rice,2026-06-01,500.00,53,450.00,111.11
+Niger,Imported rice,2026-07-01,500.00,53,450.00,111.11
+Niger,Imported rice,2026-08-01,500.00,53,450.00,111.11
+Niger,Imported rice,2026-09-01,500.00,53,450.00,111.11
+Niger,Imported rice,2026-10-01,500.00,53,450.00,111.11
+Niger,Maize,2016-01-01,201.00,58,193.33,103.97
+Niger,Maize,2016-02-01,200.00,58,193.33,103.45
+Niger,Maize,2016-03-01,200.00,47,193.33,103.45
+Niger,Maize,2016-04-01,204.00,47,193.33,105.52
+Niger,Maize,2016-05-01,216.00,58,193.33,111.72
+Niger,Maize,2016-06-01,220.00,59,193.33,113.79
+Niger,Maize,2016-07-01,229.00,57,193.33,118.45
+Niger,Maize,2016-08-01,239.50,58,193.33,123.88
+Niger,Maize,2016-09-01,242.00,57,193.33,125.17
+Niger,Maize,2016-10-01,217.00,55,193.33,112.24
+Niger,Maize,2016-11-01,200.00,55,193.33,103.45
+Niger,Maize,2016-12-01,200.00,1,193.33,103.45
+Niger,Maize,2017-01-01,210.00,53,193.33,108.62
+Niger,Maize,2017-02-01,222.50,54,193.33,115.09
+Niger,Maize,2017-03-01,214.00,53,193.33,110.69
+Niger,Maize,2017-04-01,246.00,54,193.33,127.24
+Niger,Maize,2017-05-01,250.00,53,193.33,129.31
+Niger,Maize,2017-06-01,250.50,52,193.33,129.57
+Niger,Maize,2017-07-01,243.00,51,193.33,125.69
+Niger,Maize,2017-08-01,250.00,52,193.33,129.31
+Niger,Maize,2017-09-01,238.00,55,193.33,123.10
+Niger,Maize,2017-10-01,208.00,51,193.33,107.59
+Niger,Maize,2017-11-01,206.00,48,193.33,106.55
+Niger,Maize,2017-12-01,204.00,50,193.33,105.52
+Niger,Maize,2018-01-01,209.00,56,193.33,108.10
+Niger,Maize,2018-02-01,203.00,58,193.33,105.00
+Niger,Maize,2018-03-01,212.00,54,193.33,109.66
+Niger,Maize,2018-04-01,213.00,49,193.33,110.17
+Niger,Maize,2018-05-01,223.00,54,193.33,115.34
+Niger,Maize,2018-06-01,224.00,39,193.33,115.86
+Niger,Maize,2018-07-01,221.00,55,193.33,114.31
+Niger,Maize,2018-08-01,220.00,59,193.33,113.79
+Niger,Maize,2018-09-01,220.00,57,193.33,113.79
+Niger,Maize,2018-10-01,200.00,53,193.33,103.45
+Niger,Maize,2018-11-01,197.00,52,193.33,101.90
+Niger,Maize,2018-12-01,192.00,53,193.33,99.31
+Niger,Maize,2019-01-01,192.00,54,193.33,99.31
+Niger,Maize,2019-02-01,192.50,56,193.33,99.57
+Niger,Maize,2019-03-01,196.00,59,193.33,101.38
+Niger,Maize,2019-04-01,195.50,56,193.33,101.12
+Niger,Maize,2019-05-01,197.00,58,193.33,101.90
+Niger,Maize,2019-06-01,195.50,58,193.33,101.12
+Niger,Maize,2019-07-01,191.50,62,193.33,99.05
+Niger,Maize,2019-08-01,189.50,58,193.33,98.02
+Niger,Maize,2019-09-01,195.50,60,193.33,101.12
+Niger,Maize,2019-10-01,190.00,61,193.33,98.28
+Niger,Maize,2019-11-01,192.00,61,193.33,99.31
+Niger,Maize,2019-12-01,193.00,61,193.33,99.83
+Niger,Maize,2020-01-01,192.00,59,193.33,99.31
+Niger,Maize,2020-02-01,196.00,59,193.33,101.38
+Niger,Maize,2020-03-01,197.00,54,193.33,101.90
+Niger,Maize,2020-04-01,209.00,40,193.33,108.10
+Niger,Maize,2020-05-01,212.00,52,193.33,109.66
+Niger,Maize,2020-06-01,217.00,50,193.33,112.24
+Niger,Maize,2020-07-01,233.00,52,193.33,120.52
+Niger,Maize,2020-08-01,245.00,51,193.33,126.72
+Niger,Maize,2020-09-01,241.00,51,193.33,124.66
+Niger,Maize,2020-10-01,230.00,53,193.33,118.97
+Niger,Maize,2020-11-01,209.50,50,193.33,108.36
+Niger,Maize,2020-12-01,216.00,49,193.33,111.72
+Niger,Maize,2021-01-01,231.00,49,193.33,119.48
+Niger,Maize,2021-02-01,244.50,50,193.33,126.47
+Niger,Maize,2021-03-01,247.50,44,193.33,128.02
+Niger,Maize,2021-04-01,253.00,49,193.33,130.86
+Niger,Maize,2021-05-01,264.00,49,193.33,136.55
+Niger,Maize,2021-06-01,263.00,50,193.33,136.03
+Niger,Maize,2021-07-01,296.00,49,193.33,153.10
+Niger,Maize,2021-08-01,309.00,48,193.33,159.83
+Niger,Maize,2021-09-01,301.50,48,193.33,155.95
+Niger,Maize,2021-10-01,257.00,49,193.33,132.93
+Niger,Maize,2021-11-01,241.00,50,193.33,124.66
+Niger,Maize,2021-12-01,255.00,48,193.33,131.90
+Niger,Maize,2022-01-01,275.00,48,193.33,142.24
+Niger,Maize,2022-02-01,288.50,44,193.33,149.22
+Niger,Maize,2022-03-01,295.00,48,193.33,152.59
+Niger,Maize,2022-04-01,300.00,49,193.33,155.17
+Niger,Maize,2022-05-01,295.00,42,193.33,152.59
+Niger,Maize,2022-06-01,299.00,49,193.33,154.66
+Niger,Maize,2022-07-01,294.00,49,193.33,152.07
+Niger,Maize,2022-08-01,292.50,48,193.33,151.29
+Niger,Maize,2022-09-01,275.00,47,193.33,142.24
+Niger,Maize,2022-10-01,258.00,51,193.33,133.45
+Niger,Maize,2022-11-01,254.50,46,193.33,131.64
+Niger,Maize,2022-12-01,263.00,46,193.33,136.03
+Niger,Maize,2023-01-01,249.00,45,193.33,128.79
+Niger,Maize,2023-02-01,257.00,47,193.33,132.93
+Niger,Maize,2023-03-01,256.00,42,193.33,132.41
+Niger,Maize,2023-04-01,260.00,47,193.33,134.48
+Niger,Maize,2023-05-01,265.00,47,193.33,137.07
+Niger,Maize,2023-06-01,288.00,45,193.33,148.97
+Niger,Maize,2023-07-01,322.00,43,193.33,166.55
+Niger,Maize,2023-08-01,362.50,48,193.33,187.50
+Niger,Maize,2023-09-01,370.50,46,193.33,191.64
+Niger,Maize,2023-10-01,310.00,48,193.33,160.34
+Niger,Maize,2023-11-01,290.50,48,193.33,150.26
+Niger,Maize,2023-12-01,288.00,49,193.33,148.97
+Niger,Maize,2024-01-01,298.00,51,193.33,154.14
+Niger,Maize,2024-02-01,307.00,51,193.33,158.79
+Niger,Maize,2024-03-01,321.50,52,193.33,166.29
+Niger,Maize,2024-04-01,347.00,51,193.33,179.48
+Niger,Maize,2024-05-01,373.50,52,193.33,193.19
+Niger,Maize,2024-06-01,404.00,52,193.33,208.97
+Niger,Maize,2024-07-01,432.50,52,193.33,223.71
+Niger,Maize,2024-08-01,415.00,52,193.33,214.66
+Niger,Maize,2024-09-01,383.00,52,193.33,198.10
+Niger,Maize,2024-10-01,294.00,51,193.33,152.07
+Niger,Maize,2024-11-01,280.50,50,193.33,145.09
+Niger,Maize,2024-12-01,296.00,51,193.33,153.10
+Niger,Maize,2025-01-01,300.00,48,193.33,155.17
+Niger,Maize,2025-02-01,304.00,51,193.33,157.24
+Niger,Maize,2025-03-01,295.00,51,193.33,152.59
+Niger,Maize,2025-04-01,294.00,51,193.33,152.07
+Niger,Maize,2025-05-01,284.00,51,193.33,146.90
+Niger,Maize,2025-06-01,283.50,52,193.33,146.64
+Niger,Maize,2025-07-01,271.00,51,193.33,140.17
+Niger,Maize,2025-08-01,250.00,52,193.33,129.31
+Niger,Maize,2025-09-01,228.00,52,193.33,117.93
+Niger,Maize,2025-10-01,201.00,52,193.33,103.97
+Niger,Maize,2025-11-01,200.00,52,193.33,103.45
+Niger,Maize,2025-12-01,196.00,52,193.33,101.38
+Niger,Maize,2026-01-01,192.00,52,193.33,99.31
+Niger,Maize,2026-02-01,184.00,53,193.33,95.17
+Niger,Maize,2026-03-01,186.00,52,193.33,96.21
+Niger,Maize,2026-04-01,186.00,52,193.33,96.21
+Niger,Maize,2026-05-01,196.00,51,193.33,101.38
+Niger,Maize,2026-06-01,205.00,52,193.33,106.03
+Niger,Maize,2026-07-01,204.50,52,193.33,105.78
+Niger,Maize,2026-08-01,197.50,52,193.33,102.16
+Niger,Maize,2026-09-01,197.00,52,193.33,101.90
+Niger,Maize,2026-10-01,201.50,52,193.33,104.22
+Niger,Millet,2016-01-01,177.00,64,195.88,90.36
+Niger,Millet,2016-02-01,190.00,64,195.88,97.00
+Niger,Millet,2016-03-01,200.00,53,195.88,102.11
+Niger,Millet,2016-04-01,195.50,46,195.88,99.81
+Niger,Millet,2016-05-01,213.00,63,195.88,108.74
+Niger,Millet,2016-06-01,222.00,64,195.88,113.34
+Niger,Millet,2016-07-01,238.00,63,195.88,121.51
+Niger,Millet,2016-08-01,249.50,64,195.88,127.38
+Niger,Millet,2016-09-01,240.00,63,195.88,122.53
+Niger,Millet,2016-10-01,180.50,62,195.88,92.15
+Niger,Millet,2016-11-01,180.00,63,195.88,91.90
+Niger,Millet,2016-12-01,200.00,1,195.88,102.11
+Niger,Millet,2017-01-01,210.50,62,195.88,107.47
+Niger,Millet,2017-02-01,228.00,59,195.88,116.40
+Niger,Millet,2017-03-01,236.00,57,195.88,120.49
+Niger,Millet,2017-04-01,266.00,57,195.88,135.80
+Niger,Millet,2017-05-01,280.00,55,195.88,142.95
+Niger,Millet,2017-06-01,290.00,55,195.88,148.05
+Niger,Millet,2017-07-01,296.00,55,195.88,151.12
+Niger,Millet,2017-08-01,295.00,54,195.88,150.61
+Niger,Millet,2017-09-01,265.50,58,195.88,135.55
+Niger,Millet,2017-10-01,217.00,57,195.88,110.78
+Niger,Millet,2017-11-01,215.00,54,195.88,109.76
+Niger,Millet,2017-12-01,220.00,54,195.88,112.32
+Niger,Millet,2018-01-01,229.00,62,195.88,116.91
+Niger,Millet,2018-02-01,235.00,63,195.88,119.97
+Niger,Millet,2018-03-01,239.00,59,195.88,122.02
+Niger,Millet,2018-04-01,232.00,52,195.88,118.44
+Niger,Millet,2018-05-01,258.50,56,195.88,131.97
+Niger,Millet,2018-06-01,272.00,43,195.88,138.86
+Niger,Millet,2018-07-01,264.00,59,195.88,134.78
+Niger,Millet,2018-08-01,260.00,63,195.88,132.74
+Niger,Millet,2018-09-01,236.50,60,195.88,120.74
+Niger,Millet,2018-10-01,196.50,62,195.88,100.32
+Niger,Millet,2018-11-01,195.00,60,195.88,99.55
+Niger,Millet,2018-12-01,191.50,58,195.88,97.77
+Niger,Millet,2019-01-01,196.00,61,195.88,100.06
+Niger,Millet,2019-02-01,190.00,61,195.88,97.00
+Niger,Millet,2019-03-01,203.00,63,195.88,103.64
+Niger,Millet,2019-04-01,204.00,59,195.88,104.15
+Niger,Millet,2019-05-01,208.00,62,195.88,106.19
+Niger,Millet,2019-06-01,197.50,64,195.88,100.83
+Niger,Millet,2019-07-01,197.00,64,195.88,100.57
+Niger,Millet,2019-08-01,193.50,52,195.88,98.79
+Niger,Millet,2019-09-01,193.00,65,195.88,98.53
+Niger,Millet,2019-10-01,186.50,66,195.88,95.21
+Niger,Millet,2019-11-01,188.00,65,195.88,95.98
+Niger,Millet,2019-12-01,194.00,65,195.88,99.04
+Niger,Millet,2020-01-01,203.00,61,195.88,103.64
+Niger,Millet,2020-02-01,216.00,61,195.88,110.27
+Niger,Millet,2020-03-01,219.00,59,195.88,111.81
+Niger,Millet,2020-04-01,235.00,43,195.88,119.97
+Niger,Millet,2020-05-01,238.00,57,195.88,121.51
+Niger,Millet,2020-06-01,247.00,53,195.88,126.10
+Niger,Millet,2020-07-01,277.50,55,195.88,141.67
+Niger,Millet,2020-08-01,299.50,55,195.88,152.90
+Niger,Millet,2020-09-01,277.00,55,195.88,141.42
+Niger,Millet,2020-10-01,230.50,58,195.88,117.68
+Niger,Millet,2020-11-01,201.00,55,195.88,102.62
+Niger,Millet,2020-12-01,220.00,55,195.88,112.32
+Niger,Millet,2021-01-01,239.00,54,195.88,122.02
+Niger,Millet,2021-02-01,252.00,54,195.88,128.65
+Niger,Millet,2021-03-01,255.00,47,195.88,130.19
+Niger,Millet,2021-04-01,267.00,53,195.88,136.31
+Niger,Millet,2021-05-01,281.00,53,195.88,143.46
+Niger,Millet,2021-06-01,281.00,53,195.88,143.46
+Niger,Millet,2021-07-01,292.00,52,195.88,149.07
+Niger,Millet,2021-08-01,303.00,53,195.88,154.69
+Niger,Millet,2021-09-01,294.00,53,195.88,150.10
+Niger,Millet,2021-10-01,245.00,53,195.88,125.08
+Niger,Millet,2021-11-01,247.00,53,195.88,126.10
+Niger,Millet,2021-12-01,265.00,51,195.88,135.29
+Niger,Millet,2022-01-01,273.00,51,195.88,139.37
+Niger,Millet,2022-02-01,296.00,47,195.88,151.12
+Niger,Millet,2022-03-01,301.00,51,195.88,153.67
+Niger,Millet,2022-04-01,308.50,52,195.88,157.50
+Niger,Millet,2022-05-01,315.00,45,195.88,160.82
+Niger,Millet,2022-06-01,308.50,52,195.88,157.50
+Niger,Millet,2022-07-01,319.00,51,195.88,162.86
+Niger,Millet,2022-08-01,323.00,51,195.88,164.90
+Niger,Millet,2022-09-01,303.00,50,195.88,154.69
+Niger,Millet,2022-10-01,249.00,53,195.88,127.12
+Niger,Millet,2022-11-01,257.50,52,195.88,131.46
+Niger,Millet,2022-12-01,258.00,50,195.88,131.72
+Niger,Millet,2023-01-01,258.50,50,195.88,131.97
+Niger,Millet,2023-02-01,260.00,52,195.88,132.74
+Niger,Millet,2023-03-01,265.50,46,195.88,135.55
+Niger,Millet,2023-04-01,280.50,50,195.88,143.20
+Niger,Millet,2023-05-01,278.00,50,195.88,141.93
+Niger,Millet,2023-06-01,285.00,48,195.88,145.50
+Niger,Millet,2023-07-01,317.00,46,195.88,161.84
+Niger,Millet,2023-08-01,340.50,50,195.88,173.84
+Niger,Millet,2023-09-01,332.00,53,195.88,169.50
+Niger,Millet,2023-10-01,285.00,53,195.88,145.50
+Niger,Millet,2023-11-01,281.00,53,195.88,143.46
+Niger,Millet,2023-12-01,283.00,53,195.88,144.48
+Niger,Millet,2024-01-01,290.00,53,195.88,148.05
+Niger,Millet,2024-02-01,301.00,53,195.88,153.67
+Niger,Millet,2024-03-01,310.00,53,195.88,158.26
+Niger,Millet,2024-04-01,340.00,52,195.88,173.58
+Niger,Millet,2024-05-01,366.00,53,195.88,186.85
+Niger,Millet,2024-06-01,398.00,53,195.88,203.19
+Niger,Millet,2024-07-01,455.00,53,195.88,232.29
+Niger,Millet,2024-08-01,451.00,53,195.88,230.25
+Niger,Millet,2024-09-01,369.00,53,195.88,188.39
+Niger,Millet,2024-10-01,293.00,53,195.88,149.59
+Niger,Millet,2024-11-01,280.00,53,195.88,142.95
+Niger,Millet,2024-12-01,283.00,53,195.88,144.48
+Niger,Millet,2025-01-01,304.50,52,195.88,155.46
+Niger,Millet,2025-02-01,303.00,53,195.88,154.69
+Niger,Millet,2025-03-01,303.00,53,195.88,154.69
+Niger,Millet,2025-04-01,301.00,53,195.88,153.67
+Niger,Millet,2025-05-01,303.50,52,195.88,154.95
+Niger,Millet,2025-06-01,308.00,53,195.88,157.24
+Niger,Millet,2025-07-01,308.00,53,195.88,157.24
+Niger,Millet,2025-08-01,282.00,53,195.88,143.97
+Niger,Millet,2025-09-01,240.00,53,195.88,122.53
+Niger,Millet,2025-10-01,218.00,53,195.88,111.30
+Niger,Millet,2025-11-01,210.00,53,195.88,107.21
+Niger,Millet,2025-12-01,215.00,53,195.88,109.76
+Niger,Millet,2026-01-01,202.00,53,195.88,103.13
+Niger,Millet,2026-02-01,213.00,53,195.88,108.74
+Niger,Millet,2026-03-01,234.00,53,195.88,119.46
+Niger,Millet,2026-04-01,238.00,53,195.88,121.51
+Niger,Millet,2026-05-01,245.00,53,195.88,125.08
+Niger,Millet,2026-06-01,263.00,53,195.88,134.27
+Niger,Millet,2026-07-01,277.00,53,195.88,141.42
+Niger,Millet,2026-08-01,272.00,53,195.88,138.86
+Niger,Millet,2026-09-01,260.00,53,195.88,132.74
+Niger,Millet,2026-10-01,240.00,53,195.88,122.53
+Niger,Sorghum,2016-01-01,170.00,61,184.38,92.20
+Niger,Sorghum,2016-02-01,173.50,62,184.38,94.10
+Niger,Sorghum,2016-03-01,187.50,50,184.38,101.69
+Niger,Sorghum,2016-04-01,170.00,48,184.38,92.20
+Niger,Sorghum,2016-05-01,187.50,62,184.38,101.69
+Niger,Sorghum,2016-06-01,201.00,62,184.38,109.02
+Niger,Sorghum,2016-07-01,214.00,61,184.38,116.07
+Niger,Sorghum,2016-08-01,239.00,62,184.38,129.63
+Niger,Sorghum,2016-09-01,235.00,58,184.38,127.46
+Niger,Sorghum,2016-10-01,220.50,50,184.38,119.59
+Niger,Sorghum,2016-11-01,197.50,56,184.38,107.12
+Niger,Sorghum,2017-01-01,199.00,54,184.38,107.93
+Niger,Sorghum,2017-02-01,219.00,53,184.38,118.78
+Niger,Sorghum,2017-03-01,224.00,54,184.38,121.49
+Niger,Sorghum,2017-04-01,245.00,55,184.38,132.88
+Niger,Sorghum,2017-05-01,258.00,49,184.38,139.93
+Niger,Sorghum,2017-06-01,264.00,51,184.38,143.19
+Niger,Sorghum,2017-07-01,275.50,52,184.38,149.42
+Niger,Sorghum,2017-08-01,280.00,49,184.38,151.86
+Niger,Sorghum,2017-09-01,276.00,50,184.38,149.69
+Niger,Sorghum,2017-10-01,240.00,42,184.38,130.17
+Niger,Sorghum,2017-11-01,223.50,44,184.38,121.22
+Niger,Sorghum,2017-12-01,211.00,48,184.38,114.44
+Niger,Sorghum,2018-01-01,211.50,56,184.38,114.71
+Niger,Sorghum,2018-02-01,219.00,59,184.38,118.78
+Niger,Sorghum,2018-03-01,220.00,58,184.38,119.32
+Niger,Sorghum,2018-04-01,219.00,49,184.38,118.78
+Niger,Sorghum,2018-05-01,237.00,52,184.38,128.54
+Niger,Sorghum,2018-06-01,244.00,41,184.38,132.34
+Niger,Sorghum,2018-07-01,239.00,56,184.38,129.63
+Niger,Sorghum,2018-08-01,236.50,58,184.38,128.27
+Niger,Sorghum,2018-09-01,234.00,55,184.38,126.92
+Niger,Sorghum,2018-10-01,200.00,53,184.38,108.47
+Niger,Sorghum,2018-11-01,195.00,51,184.38,105.76
+Niger,Sorghum,2018-12-01,179.50,54,184.38,97.36
+Niger,Sorghum,2019-01-01,186.00,57,184.38,100.88
+Niger,Sorghum,2019-02-01,179.00,57,184.38,97.08
+Niger,Sorghum,2019-03-01,192.00,59,184.38,104.14
+Niger,Sorghum,2019-04-01,192.00,53,184.38,104.14
+Niger,Sorghum,2019-05-01,189.00,61,184.38,102.51
+Niger,Sorghum,2019-06-01,185.00,63,184.38,100.34
+Niger,Sorghum,2019-07-01,183.00,64,184.38,99.25
+Niger,Sorghum,2019-08-01,180.00,46,184.38,97.63
+Niger,Sorghum,2019-09-01,181.50,62,184.38,98.44
+Niger,Sorghum,2019-10-01,181.00,61,184.38,98.17
+Niger,Sorghum,2019-11-01,182.00,59,184.38,98.71
+Niger,Sorghum,2019-12-01,182.00,60,184.38,98.71
+Niger,Sorghum,2020-01-01,185.50,56,184.38,100.61
+Niger,Sorghum,2020-02-01,191.00,56,184.38,103.59
+Niger,Sorghum,2020-03-01,195.00,57,184.38,105.76
+Niger,Sorghum,2020-04-01,206.00,43,184.38,111.73
+Niger,Sorghum,2020-05-01,206.00,56,184.38,111.73
+Niger,Sorghum,2020-06-01,227.00,52,184.38,123.12
+Niger,Sorghum,2020-07-01,255.00,52,184.38,138.31
+Niger,Sorghum,2020-08-01,276.80,52,184.38,150.13
+Niger,Sorghum,2020-09-01,272.00,53,184.38,147.53
+Niger,Sorghum,2020-10-01,247.00,47,184.38,133.97
+Niger,Sorghum,2020-11-01,206.00,47,184.38,111.73
+Niger,Sorghum,2020-12-01,198.00,49,184.38,107.39
+Niger,Sorghum,2021-01-01,216.50,50,184.38,117.42
+Niger,Sorghum,2021-02-01,241.50,50,184.38,130.98
+Niger,Sorghum,2021-03-01,240.00,43,184.38,130.17
+Niger,Sorghum,2021-04-01,248.00,51,184.38,134.51
+Niger,Sorghum,2021-05-01,258.00,50,184.38,139.93
+Niger,Sorghum,2021-06-01,258.00,50,184.38,139.93
+Niger,Sorghum,2021-07-01,285.00,48,184.38,154.58
+Niger,Sorghum,2021-08-01,298.00,50,184.38,161.63
+Niger,Sorghum,2021-09-01,294.00,50,184.38,159.46
+Niger,Sorghum,2021-10-01,260.00,45,184.38,141.02
+Niger,Sorghum,2021-11-01,244.00,45,184.38,132.34
+Niger,Sorghum,2021-12-01,243.00,48,184.38,131.80
+Niger,Sorghum,2022-01-01,255.50,48,184.38,138.58
+Niger,Sorghum,2022-02-01,282.00,44,184.38,152.95
+Niger,Sorghum,2022-03-01,289.00,48,184.38,156.75
+Niger,Sorghum,2022-04-01,293.00,49,184.38,158.92
+Niger,Sorghum,2022-05-01,288.00,42,184.38,156.20
+Niger,Sorghum,2022-06-01,296.00,49,184.38,160.54
+Niger,Sorghum,2022-07-01,304.00,49,184.38,164.88
+Niger,Sorghum,2022-08-01,305.00,48,184.38,165.42
+Niger,Sorghum,2022-09-01,282.00,47,184.38,152.95
+Niger,Sorghum,2022-10-01,254.00,51,184.38,137.76
+Niger,Sorghum,2022-11-01,243.50,48,184.38,132.07
+Niger,Sorghum,2022-12-01,235.00,49,184.38,127.46
+Niger,Sorghum,2023-01-01,240.00,49,184.38,130.17
+Niger,Sorghum,2023-02-01,240.00,51,184.38,130.17
+Niger,Sorghum,2023-03-01,247.00,45,184.38,133.97
+Niger,Sorghum,2023-04-01,249.00,49,184.38,135.05
+Niger,Sorghum,2023-05-01,264.00,48,184.38,143.19
+Niger,Sorghum,2023-06-01,280.00,46,184.38,151.86
+Niger,Sorghum,2023-07-01,302.00,44,184.38,163.80
+Niger,Sorghum,2023-08-01,340.00,46,184.38,184.41
+Niger,Sorghum,2023-09-01,346.00,43,184.38,187.66
+Niger,Sorghum,2023-10-01,303.00,37,184.38,164.34
+Niger,Sorghum,2023-11-01,280.00,43,184.38,151.86
+Niger,Sorghum,2023-12-01,280.00,49,184.38,151.86
+Niger,Sorghum,2024-01-01,286.00,51,184.38,155.12
+Niger,Sorghum,2024-02-01,292.00,51,184.38,158.37
+Niger,Sorghum,2024-03-01,313.00,49,184.38,169.76
+Niger,Sorghum,2024-04-01,326.00,49,184.38,176.81
+Niger,Sorghum,2024-05-01,355.50,50,184.38,192.81
+Niger,Sorghum,2024-06-01,393.50,50,184.38,213.42
+Niger,Sorghum,2024-07-01,431.50,50,184.38,234.03
+Niger,Sorghum,2024-08-01,432.00,49,184.38,234.31
+Niger,Sorghum,2024-09-01,393.00,49,184.38,213.15
+Niger,Sorghum,2024-10-01,325.00,43,184.38,176.27
+Niger,Sorghum,2024-11-01,278.00,47,184.38,150.78
+Niger,Sorghum,2024-12-01,267.50,50,184.38,145.08
+Niger,Sorghum,2025-01-01,277.00,49,184.38,150.24
+Niger,Sorghum,2025-02-01,288.00,49,184.38,156.20
+Niger,Sorghum,2025-03-01,287.00,49,184.38,155.66
+Niger,Sorghum,2025-04-01,287.00,49,184.38,155.66
+Niger,Sorghum,2025-05-01,280.00,49,184.38,151.86
+Niger,Sorghum,2025-06-01,290.50,50,184.38,157.56
+Niger,Sorghum,2025-07-01,288.00,49,184.38,156.20
+Niger,Sorghum,2025-08-01,262.00,50,184.38,142.10
+Niger,Sorghum,2025-09-01,234.00,51,184.38,126.92
+Niger,Sorghum,2025-10-01,212.00,51,184.38,114.98
+Niger,Sorghum,2025-11-01,200.00,51,184.38,108.47
+Niger,Sorghum,2025-12-01,203.00,50,184.38,110.10
+Niger,Sorghum,2026-01-01,195.00,51,184.38,105.76
+Niger,Sorghum,2026-02-01,200.00,51,184.38,108.47
+Niger,Sorghum,2026-03-01,211.00,51,184.38,114.44
+Niger,Sorghum,2026-04-01,211.00,51,184.38,114.44
+Niger,Sorghum,2026-05-01,219.00,51,184.38,118.78
+Niger,Sorghum,2026-06-01,233.00,51,184.38,126.37
+Niger,Sorghum,2026-07-01,237.00,51,184.38,128.54
+Niger,Sorghum,2026-08-01,237.00,51,184.38,128.54
+Niger,Sorghum,2026-09-01,235.00,51,184.38,127.46
+Niger,Sorghum,2026-10-01,225.50,50,184.38,122.31
+Senegal,Imported rice,2016-01-01,272.50,50,300.00,90.83
+Senegal,Imported rice,2016-02-01,275.00,49,300.00,91.67
+Senegal,Imported rice,2016-03-01,272.50,50,300.00,90.83
+Senegal,Imported rice,2016-04-01,270.00,41,300.00,90.00
+Senegal,Imported rice,2016-05-01,275.00,47,300.00,91.67
+Senegal,Imported rice,2016-06-01,275.00,46,300.00,91.67
+Senegal,Imported rice,2016-07-01,270.00,41,300.00,90.00
+Senegal,Imported rice,2016-08-01,270.00,42,300.00,90.00
+Senegal,Imported rice,2016-09-01,275.00,45,300.00,91.67
+Senegal,Imported rice,2016-10-01,275.00,42,300.00,91.67
+Senegal,Imported rice,2016-11-01,275.00,43,300.00,91.67
+Senegal,Imported rice,2016-12-01,275.00,48,300.00,91.67
+Senegal,Imported rice,2017-01-01,275.00,48,300.00,91.67
+Senegal,Imported rice,2017-02-01,283.00,47,300.00,94.33
+Senegal,Imported rice,2017-03-01,280.00,47,300.00,93.33
+Senegal,Imported rice,2017-04-01,279.00,44,300.00,93.00
+Senegal,Imported rice,2017-05-01,285.00,47,300.00,95.00
+Senegal,Imported rice,2017-06-01,285.00,44,300.00,95.00
+Senegal,Imported rice,2017-07-01,295.00,46,300.00,98.33
+Senegal,Imported rice,2017-08-01,280.00,49,300.00,93.33
+Senegal,Imported rice,2017-09-01,292.00,47,300.00,97.33
+Senegal,Imported rice,2017-10-01,290.00,47,300.00,96.67
+Senegal,Imported rice,2017-11-01,300.00,45,300.00,100.00
+Senegal,Imported rice,2017-12-01,300.00,45,300.00,100.00
+Senegal,Imported rice,2018-01-01,292.50,40,300.00,97.50
+Senegal,Imported rice,2018-02-01,280.50,40,300.00,93.50
+Senegal,Imported rice,2018-03-01,290.00,42,300.00,96.67
+Senegal,Imported rice,2018-04-01,288.00,45,300.00,96.00
+Senegal,Imported rice,2018-05-01,290.00,41,300.00,96.67
+Senegal,Imported rice,2018-06-01,300.00,42,300.00,100.00
+Senegal,Imported rice,2018-07-01,300.00,45,300.00,100.00
+Senegal,Imported rice,2018-08-01,300.00,42,300.00,100.00
+Senegal,Imported rice,2018-09-01,300.00,41,300.00,100.00
+Senegal,Imported rice,2018-10-01,300.00,37,300.00,100.00
+Senegal,Imported rice,2018-11-01,300.00,44,300.00,100.00
+Senegal,Imported rice,2018-12-01,300.00,43,300.00,100.00
+Senegal,Imported rice,2019-01-01,300.00,44,300.00,100.00
+Senegal,Imported rice,2019-02-01,300.00,44,300.00,100.00
+Senegal,Imported rice,2019-03-01,300.00,42,300.00,100.00
+Senegal,Imported rice,2019-04-01,300.00,45,300.00,100.00
+Senegal,Imported rice,2019-05-01,300.00,42,300.00,100.00
+Senegal,Imported rice,2019-06-01,300.00,34,300.00,100.00
+Senegal,Imported rice,2019-07-01,300.00,41,300.00,100.00
+Senegal,Imported rice,2019-08-01,300.00,44,300.00,100.00
+Senegal,Imported rice,2019-09-01,300.00,43,300.00,100.00
+Senegal,Imported rice,2019-10-01,300.00,43,300.00,100.00
+Senegal,Imported rice,2019-11-01,300.00,38,300.00,100.00
+Senegal,Imported rice,2019-12-01,300.00,47,300.00,100.00
+Senegal,Imported rice,2020-01-01,315.00,42,300.00,105.00
+Senegal,Imported rice,2020-02-01,325.00,47,300.00,108.33
+Senegal,Imported rice,2020-03-01,325.00,36,300.00,108.33
+Senegal,Imported rice,2020-04-01,301.25,30,300.00,100.42
+Senegal,Imported rice,2020-05-01,325.00,16,300.00,108.33
+Senegal,Imported rice,2020-06-01,325.00,33,300.00,108.33
+Senegal,Imported rice,2020-07-01,325.00,37,300.00,108.33
+Senegal,Imported rice,2020-08-01,319.16,40,300.00,106.39
+Senegal,Imported rice,2020-09-01,325.00,40,300.00,108.33
+Senegal,Imported rice,2020-10-01,325.00,41,300.00,108.33
+Senegal,Imported rice,2020-11-01,325.00,43,300.00,108.33
+Senegal,Imported rice,2020-12-01,325.00,45,300.00,108.33
+Senegal,Imported rice,2021-01-01,321.25,42,300.00,107.08
+Senegal,Imported rice,2021-02-01,317.50,41,300.00,105.83
+Senegal,Imported rice,2021-03-01,307.50,44,300.00,102.50
+Senegal,Imported rice,2021-04-01,317.50,42,300.00,105.83
+Senegal,Imported rice,2021-05-01,312.00,39,300.00,104.00
+Senegal,Imported rice,2021-06-01,315.00,42,300.00,105.00
+Senegal,Imported rice,2021-07-01,300.00,38,300.00,100.00
+Senegal,Imported rice,2021-08-01,325.00,37,300.00,108.33
+Senegal,Imported rice,2021-09-01,345.00,38,300.00,115.00
+Senegal,Imported rice,2021-10-01,350.00,38,300.00,116.67
+Senegal,Imported rice,2021-11-01,325.00,13,300.00,108.33
+Senegal,Imported rice,2021-12-01,325.00,12,300.00,108.33
+Senegal,Imported rice,2022-01-01,325.00,13,300.00,108.33
+Senegal,Imported rice,2022-02-01,333.00,13,300.00,111.00
+Senegal,Imported rice,2022-03-01,329.00,14,300.00,109.67
+Senegal,Imported rice,2022-04-01,325.00,14,300.00,108.33
+Senegal,Imported rice,2022-05-01,332.00,14,300.00,110.67
+Senegal,Imported rice,2022-06-01,335.50,14,300.00,111.83
+Senegal,Imported rice,2022-07-01,350.00,35,300.00,116.67
+Senegal,Imported rice,2022-08-01,350.00,39,300.00,116.67
+Senegal,Imported rice,2022-09-01,350.00,39,300.00,116.67
+Senegal,Imported rice,2022-10-01,388.00,41,300.00,129.33
+Senegal,Imported rice,2022-11-01,353.00,41,300.00,117.67
+Senegal,Imported rice,2022-12-01,350.00,41,300.00,116.67
+Senegal,Imported rice,2023-01-01,350.00,40,300.00,116.67
+Senegal,Imported rice,2023-02-01,350.00,41,300.00,116.67
+Senegal,Imported rice,2023-03-01,350.00,39,300.00,116.67
+Senegal,Imported rice,2023-04-01,350.00,42,300.00,116.67
+Senegal,Imported rice,2023-05-01,350.00,39,300.00,116.67
+Senegal,Imported rice,2023-06-01,350.00,41,300.00,116.67
+Senegal,Imported rice,2023-07-01,350.00,42,300.00,116.67
+Senegal,Imported rice,2023-08-01,350.00,41,300.00,116.67
+Senegal,Imported rice,2023-09-01,350.00,39,300.00,116.67
+Senegal,Imported rice,2023-10-01,350.00,43,300.00,116.67
+Senegal,Imported rice,2023-11-01,350.00,41,300.00,116.67
+Senegal,Imported rice,2023-12-01,350.00,43,300.00,116.67
+Senegal,Imported rice,2024-01-01,379.00,42,300.00,126.33
+Senegal,Imported rice,2024-02-01,425.00,43,300.00,141.67
+Senegal,Imported rice,2024-03-01,450.00,43,300.00,150.00
+Senegal,Imported rice,2024-04-01,450.00,40,300.00,150.00
+Senegal,Imported rice,2024-05-01,450.00,37,300.00,150.00
+Senegal,Imported rice,2024-06-01,444.00,41,300.00,148.00
+Senegal,Imported rice,2024-07-01,425.00,43,300.00,141.67
+Senegal,Imported rice,2024-08-01,425.00,43,300.00,141.67
+Senegal,Imported rice,2024-09-01,425.00,42,300.00,141.67
+Senegal,Imported rice,2024-10-01,425.00,43,300.00,141.67
+Senegal,Imported rice,2024-11-01,425.00,43,300.00,141.67
+Senegal,Imported rice,2024-12-01,425.00,43,300.00,141.67
+Senegal,Imported rice,2025-01-01,425.00,43,300.00,141.67
+Senegal,Imported rice,2025-02-01,420.00,35,300.00,140.00
+Senegal,Imported rice,2025-03-01,425.00,40,300.00,141.67
+Senegal,Imported rice,2025-04-01,425.00,39,300.00,141.67
+Senegal,Imported rice,2025-05-01,363.33,39,300.00,121.11
+Senegal,Imported rice,2025-06-01,350.00,34,300.00,116.67
+Senegal,Imported rice,2025-07-01,350.00,36,300.00,116.67
+Senegal,Imported rice,2025-08-01,360.00,44,300.00,120.00
+Senegal,Imported rice,2025-09-01,354.16,38,300.00,118.06
+Senegal,Imported rice,2025-10-01,350.00,36,300.00,116.67
+Senegal,Imported rice,2025-11-01,350.00,32,300.00,116.67
+Senegal,Imported rice,2025-12-01,350.00,26,300.00,116.67
+Senegal,Imported rice,2026-01-01,325.00,36,300.00,108.33
+Senegal,Imported rice,2026-02-01,325.00,37,300.00,108.33
+Senegal,Imported rice,2026-03-01,325.00,34,300.00,108.33
+Senegal,Imported rice,2026-04-01,325.00,36,300.00,108.33
+Senegal,Imported rice,2026-05-01,325.00,29,300.00,108.33
+Senegal,Imported rice,2026-06-01,322.50,44,300.00,107.50
+Senegal,Imported rice,2026-07-01,325.00,31,300.00,108.33
+Senegal,Imported rice,2026-08-01,350.00,34,300.00,116.67
+Senegal,Imported rice,2026-09-01,325.00,38,300.00,108.33
+Senegal,Imported rice,2026-10-01,325.00,31,300.00,108.33
+Senegal,Maize,2016-01-01,192.50,40,211.12,91.18
+Senegal,Maize,2016-02-01,193.00,43,211.12,91.42
+Senegal,Maize,2016-03-01,187.00,43,211.12,88.57
+Senegal,Maize,2016-04-01,200.00,35,211.12,94.73
+Senegal,Maize,2016-05-01,200.00,40,211.12,94.73
+Senegal,Maize,2016-06-01,200.00,37,211.12,94.73
+Senegal,Maize,2016-07-01,213.75,27,211.12,101.24
+Senegal,Maize,2016-08-01,211.00,33,211.12,99.94
+Senegal,Maize,2016-09-01,225.00,31,211.12,106.57
+Senegal,Maize,2016-10-01,231.00,29,211.12,109.41
+Senegal,Maize,2016-11-01,236.50,30,211.12,112.02
+Senegal,Maize,2016-12-01,204.00,40,211.12,96.63
+Senegal,Maize,2017-01-01,219.00,39,211.12,103.73
+Senegal,Maize,2017-02-01,200.00,38,211.12,94.73
+Senegal,Maize,2017-03-01,220.00,41,211.12,104.20
+Senegal,Maize,2017-04-01,205.00,32,211.12,97.10
+Senegal,Maize,2017-05-01,218.50,40,211.12,103.49
+Senegal,Maize,2017-06-01,225.00,36,211.12,106.57
+Senegal,Maize,2017-07-01,220.00,37,211.12,104.20
+Senegal,Maize,2017-08-01,225.00,35,211.12,106.57
+Senegal,Maize,2017-09-01,247.00,34,211.12,116.99
+Senegal,Maize,2017-10-01,243.50,34,211.12,115.33
+Senegal,Maize,2017-11-01,213.00,38,211.12,100.89
+Senegal,Maize,2017-12-01,200.00,40,211.12,94.73
+Senegal,Maize,2018-01-01,200.00,34,211.12,94.73
+Senegal,Maize,2018-02-01,200.00,32,211.12,94.73
+Senegal,Maize,2018-03-01,200.00,33,211.12,94.73
+Senegal,Maize,2018-04-01,200.00,37,211.12,94.73
+Senegal,Maize,2018-05-01,195.00,30,211.12,92.36
+Senegal,Maize,2018-06-01,222.50,36,211.12,105.39
+Senegal,Maize,2018-07-01,231.50,36,211.12,109.65
+Senegal,Maize,2018-08-01,225.00,33,211.12,106.57
+Senegal,Maize,2018-09-01,225.00,31,211.12,106.57
+Senegal,Maize,2018-10-01,225.00,27,211.12,106.57
+Senegal,Maize,2018-11-01,200.00,33,211.12,94.73
+Senegal,Maize,2018-12-01,200.00,35,211.12,94.73
+Senegal,Maize,2019-01-01,200.00,37,211.12,94.73
+Senegal,Maize,2019-02-01,200.00,37,211.12,94.73
+Senegal,Maize,2019-03-01,200.00,34,211.12,94.73
+Senegal,Maize,2019-04-01,200.00,39,211.12,94.73
+Senegal,Maize,2019-05-01,200.00,35,211.12,94.73
+Senegal,Maize,2019-06-01,225.00,28,211.12,106.57
+Senegal,Maize,2019-07-01,221.00,33,211.12,104.68
+Senegal,Maize,2019-08-01,225.00,37,211.12,106.57
+Senegal,Maize,2019-09-01,225.00,29,211.12,106.57
+Senegal,Maize,2019-10-01,225.00,34,211.12,106.57
+Senegal,Maize,2019-11-01,200.00,27,211.12,94.73
+Senegal,Maize,2019-12-01,212.50,37,211.12,100.65
+Senegal,Maize,2020-01-01,225.00,32,211.12,106.57
+Senegal,Maize,2020-02-01,215.00,32,211.12,101.84
+Senegal,Maize,2020-03-01,225.00,26,211.12,106.57
+Senegal,Maize,2020-04-01,206.25,29,211.12,97.69
+Senegal,Maize,2020-05-01,250.00,11,211.12,118.41
+Senegal,Maize,2020-06-01,227.50,23,211.12,107.76
+Senegal,Maize,2020-07-01,222.50,24,211.12,105.39
+Senegal,Maize,2020-08-01,231.25,28,211.12,109.53
+Senegal,Maize,2020-09-01,234.38,26,211.12,111.01
+Senegal,Maize,2020-10-01,212.50,29,211.12,100.65
+Senegal,Maize,2020-11-01,200.00,30,211.12,94.73
+Senegal,Maize,2020-12-01,200.00,32,211.12,94.73
+Senegal,Maize,2021-01-01,200.00,36,211.12,94.73
+Senegal,Maize,2021-02-01,200.00,35,211.12,94.73
+Senegal,Maize,2021-03-01,225.00,35,211.12,106.57
+Senegal,Maize,2021-04-01,229.38,34,211.12,108.64
+Senegal,Maize,2021-05-01,225.00,26,211.12,106.57
+Senegal,Maize,2021-06-01,226.67,28,211.12,107.36
+Senegal,Maize,2021-07-01,250.00,24,211.12,118.41
+Senegal,Maize,2021-08-01,250.00,23,211.12,118.41
+Senegal,Maize,2021-09-01,250.00,24,211.12,118.41
+Senegal,Maize,2021-10-01,275.00,24,211.12,130.25
+Senegal,Maize,2021-11-01,265.00,10,211.12,125.52
+Senegal,Maize,2021-12-01,250.00,10,211.12,118.41
+Senegal,Maize,2022-01-01,265.00,11,211.12,125.52
+Senegal,Maize,2022-02-01,275.00,9,211.12,130.25
+Senegal,Maize,2022-03-01,284.00,12,211.12,134.52
+Senegal,Maize,2022-04-01,304.00,12,211.12,143.99
+Senegal,Maize,2022-05-01,344.50,10,211.12,163.17
+Senegal,Maize,2022-06-01,387.50,10,211.12,183.54
+Senegal,Maize,2022-07-01,377.50,24,211.12,178.80
+Senegal,Maize,2022-08-01,400.00,27,211.12,189.46
+Senegal,Maize,2022-09-01,400.00,25,211.12,189.46
+Senegal,Maize,2022-10-01,400.00,21,211.12,189.46
+Senegal,Maize,2022-11-01,325.00,27,211.12,153.94
+Senegal,Maize,2022-12-01,338.00,33,211.12,160.09
+Senegal,Maize,2023-01-01,350.00,32,211.12,165.78
+Senegal,Maize,2023-02-01,350.00,35,211.12,165.78
+Senegal,Maize,2023-03-01,350.00,32,211.12,165.78
+Senegal,Maize,2023-04-01,350.00,31,211.12,165.78
+Senegal,Maize,2023-05-01,344.00,32,211.12,162.94
+Senegal,Maize,2023-06-01,350.00,32,211.12,165.78
+Senegal,Maize,2023-07-01,350.00,34,211.12,165.78
+Senegal,Maize,2023-08-01,350.00,33,211.12,165.78
+Senegal,Maize,2023-09-01,335.25,30,211.12,158.79
+Senegal,Maize,2023-10-01,335.50,32,211.12,158.91
+Senegal,Maize,2023-11-01,338.00,35,211.12,160.09
+Senegal,Maize,2023-12-01,325.00,36,211.12,153.94
+Senegal,Maize,2024-01-01,300.00,38,211.12,142.10
+Senegal,Maize,2024-02-01,300.00,41,211.12,142.10
+Senegal,Maize,2024-03-01,300.00,43,211.12,142.10
+Senegal,Maize,2024-04-01,300.00,39,211.12,142.10
+Senegal,Maize,2024-05-01,290.00,36,211.12,137.36
+Senegal,Maize,2024-06-01,300.00,38,211.12,142.10
+Senegal,Maize,2024-07-01,321.00,37,211.12,152.04
+Senegal,Maize,2024-08-01,300.00,35,211.12,142.10
+Senegal,Maize,2024-09-01,300.00,35,211.12,142.10
+Senegal,Maize,2024-10-01,300.00,37,211.12,142.10
+Senegal,Maize,2024-11-01,275.00,39,211.12,130.25
+Senegal,Maize,2024-12-01,271.00,38,211.12,128.36
+Senegal,Maize,2025-01-01,271.88,40,211.12,128.77
+Senegal,Maize,2025-02-01,300.00,33,211.12,142.10
+Senegal,Maize,2025-03-01,275.00,40,211.12,130.25
+Senegal,Maize,2025-04-01,300.00,39,211.12,142.10
+Senegal,Maize,2025-05-01,283.75,38,211.12,134.40
+Senegal,Maize,2025-06-01,275.00,33,211.12,130.25
+Senegal,Maize,2025-07-01,300.00,32,211.12,142.10
+Senegal,Maize,2025-08-01,300.00,38,211.12,142.10
+Senegal,Maize,2025-09-01,300.00,35,211.12,142.10
+Senegal,Maize,2025-10-01,300.00,34,211.12,142.10
+Senegal,Maize,2025-11-01,275.00,28,211.12,130.25
+Senegal,Maize,2025-12-01,250.00,24,211.12,118.41
+Senegal,Maize,2026-01-01,250.00,38,211.12,118.41
+Senegal,Maize,2026-02-01,250.00,33,211.12,118.41
+Senegal,Maize,2026-03-01,267.84,32,211.12,126.86
+Senegal,Maize,2026-04-01,257.50,39,211.12,121.97
+Senegal,Maize,2026-05-01,298.00,30,211.12,141.15
+Senegal,Maize,2026-06-01,275.00,44,211.12,130.25
+Senegal,Maize,2026-07-01,300.00,32,211.12,142.10
+Senegal,Maize,2026-08-01,300.00,32,211.12,142.10
+Senegal,Maize,2026-09-01,300.00,34,211.12,142.10
+Senegal,Maize,2026-10-01,300.00,28,211.12,142.10
+Senegal,Millet,2016-01-01,175.00,49,229.47,76.26
+Senegal,Millet,2016-02-01,180.00,49,229.47,78.44
+Senegal,Millet,2016-03-01,175.00,48,229.47,76.26
+Senegal,Millet,2016-04-01,185.00,41,229.47,80.62
+Senegal,Millet,2016-05-01,199.00,46,229.47,86.72
+Senegal,Millet,2016-06-01,200.00,48,229.47,87.16
+Senegal,Millet,2016-07-01,200.00,41,229.47,87.16
+Senegal,Millet,2016-08-01,200.00,41,229.47,87.16
+Senegal,Millet,2016-09-01,210.00,45,229.47,91.51
+Senegal,Millet,2016-10-01,225.00,43,229.47,98.05
+Senegal,Millet,2016-11-01,225.00,44,229.47,98.05
+Senegal,Millet,2016-12-01,205.00,51,229.47,89.34
+Senegal,Millet,2017-01-01,215.00,47,229.47,93.69
+Senegal,Millet,2017-02-01,210.00,47,229.47,91.51
+Senegal,Millet,2017-03-01,225.00,47,229.47,98.05
+Senegal,Millet,2017-04-01,225.00,45,229.47,98.05
+Senegal,Millet,2017-05-01,227.00,48,229.47,98.92
+Senegal,Millet,2017-06-01,232.50,46,229.47,101.32
+Senegal,Millet,2017-07-01,250.00,48,229.47,108.95
+Senegal,Millet,2017-08-01,250.00,50,229.47,108.95
+Senegal,Millet,2017-09-01,273.00,47,229.47,118.97
+Senegal,Millet,2017-10-01,275.00,47,229.47,119.84
+Senegal,Millet,2017-11-01,250.00,46,229.47,108.95
+Senegal,Millet,2017-12-01,225.00,47,229.47,98.05
+Senegal,Millet,2018-01-01,219.00,43,229.47,95.44
+Senegal,Millet,2018-02-01,200.00,42,229.47,87.16
+Senegal,Millet,2018-03-01,200.00,44,229.47,87.16
+Senegal,Millet,2018-04-01,200.00,47,229.47,87.16
+Senegal,Millet,2018-05-01,200.00,42,229.47,87.16
+Senegal,Millet,2018-06-01,203.00,42,229.47,88.46
+Senegal,Millet,2018-07-01,213.00,45,229.47,92.82
+Senegal,Millet,2018-08-01,225.00,43,229.47,98.05
+Senegal,Millet,2018-09-01,250.00,43,229.47,108.95
+Senegal,Millet,2018-10-01,225.00,37,229.47,98.05
+Senegal,Millet,2018-11-01,204.00,44,229.47,88.90
+Senegal,Millet,2018-12-01,210.00,42,229.47,91.51
+Senegal,Millet,2019-01-01,202.50,46,229.47,88.25
+Senegal,Millet,2019-02-01,200.00,46,229.47,87.16
+Senegal,Millet,2019-03-01,213.50,42,229.47,93.04
+Senegal,Millet,2019-04-01,225.00,45,229.47,98.05
+Senegal,Millet,2019-05-01,225.00,43,229.47,98.05
+Senegal,Millet,2019-06-01,225.00,34,229.47,98.05
+Senegal,Millet,2019-07-01,225.00,41,229.47,98.05
+Senegal,Millet,2019-08-01,246.00,44,229.47,107.20
+Senegal,Millet,2019-09-01,250.00,43,229.47,108.95
+Senegal,Millet,2019-10-01,250.00,44,229.47,108.95
+Senegal,Millet,2019-11-01,241.67,37,229.47,105.32
+Senegal,Millet,2019-12-01,250.00,47,229.47,108.95
+Senegal,Millet,2020-01-01,250.00,41,229.47,108.95
+Senegal,Millet,2020-02-01,250.00,46,229.47,108.95
+Senegal,Millet,2020-03-01,250.00,36,229.47,108.95
+Senegal,Millet,2020-04-01,231.25,29,229.47,100.77
+Senegal,Millet,2020-05-01,300.00,16,229.47,130.73
+Senegal,Millet,2020-06-01,261.25,32,229.47,113.85
+Senegal,Millet,2020-07-01,262.50,35,229.47,114.39
+Senegal,Millet,2020-08-01,278.75,38,229.47,121.47
+Senegal,Millet,2020-09-01,290.00,39,229.47,126.38
+Senegal,Millet,2020-10-01,297.50,41,229.47,129.65
+Senegal,Millet,2020-11-01,275.00,43,229.47,119.84
+Senegal,Millet,2020-12-01,275.00,45,229.47,119.84
+Senegal,Millet,2021-01-01,252.50,42,229.47,110.03
+Senegal,Millet,2021-02-01,255.00,41,229.47,111.12
+Senegal,Millet,2021-03-01,250.00,44,229.47,108.95
+Senegal,Millet,2021-04-01,250.00,42,229.47,108.95
+Senegal,Millet,2021-05-01,260.00,39,229.47,113.30
+Senegal,Millet,2021-06-01,250.00,42,229.47,108.95
+Senegal,Millet,2021-07-01,250.00,38,229.47,108.95
+Senegal,Millet,2021-08-01,250.00,37,229.47,108.95
+Senegal,Millet,2021-09-01,265.00,38,229.47,115.48
+Senegal,Millet,2021-10-01,250.00,38,229.47,108.95
+Senegal,Millet,2021-11-01,292.00,13,229.47,127.25
+Senegal,Millet,2021-12-01,270.50,12,229.47,117.88
+Senegal,Millet,2022-01-01,270.00,13,229.47,117.66
+Senegal,Millet,2022-02-01,275.00,13,229.47,119.84
+Senegal,Millet,2022-03-01,289.00,14,229.47,125.94
+Senegal,Millet,2022-04-01,298.00,14,229.47,129.86
+Senegal,Millet,2022-05-01,331.50,14,229.47,144.46
+Senegal,Millet,2022-06-01,354.00,14,229.47,154.27
+Senegal,Millet,2022-07-01,375.00,35,229.47,163.42
+Senegal,Millet,2022-08-01,400.00,39,229.47,174.31
+Senegal,Millet,2022-09-01,433.00,38,229.47,188.69
+Senegal,Millet,2022-10-01,500.00,41,229.47,217.89
+Senegal,Millet,2022-11-01,400.00,41,229.47,174.31
+Senegal,Millet,2022-12-01,417.00,41,229.47,181.72
+Senegal,Millet,2023-01-01,434.00,40,229.47,189.13
+Senegal,Millet,2023-02-01,425.00,41,229.47,185.21
+Senegal,Millet,2023-03-01,450.00,39,229.47,196.10
+Senegal,Millet,2023-04-01,425.00,42,229.47,185.21
+Senegal,Millet,2023-05-01,425.00,39,229.47,185.21
+Senegal,Millet,2023-06-01,425.00,41,229.47,185.21
+Senegal,Millet,2023-07-01,450.00,42,229.47,196.10
+Senegal,Millet,2023-08-01,450.00,41,229.47,196.10
+Senegal,Millet,2023-09-01,433.00,39,229.47,188.69
+Senegal,Millet,2023-10-01,400.00,43,229.47,174.31
+Senegal,Millet,2023-11-01,375.00,41,229.47,163.42
+Senegal,Millet,2023-12-01,350.00,43,229.47,152.52
+Senegal,Millet,2024-01-01,350.00,42,229.47,152.52
+Senegal,Millet,2024-02-01,350.00,43,229.47,152.52
+Senegal,Millet,2024-03-01,333.00,43,229.47,145.12
+Senegal,Millet,2024-04-01,325.00,40,229.47,141.63
+Senegal,Millet,2024-05-01,325.00,38,229.47,141.63
+Senegal,Millet,2024-06-01,331.00,41,229.47,144.24
+Senegal,Millet,2024-07-01,340.00,43,229.47,148.17
+Senegal,Millet,2024-08-01,325.00,43,229.47,141.63
+Senegal,Millet,2024-09-01,310.50,42,229.47,135.31
+Senegal,Millet,2024-10-01,288.00,43,229.47,125.51
+Senegal,Millet,2024-11-01,275.00,43,229.47,119.84
+Senegal,Millet,2024-12-01,292.00,43,229.47,127.25
+Senegal,Millet,2025-01-01,275.00,43,229.47,119.84
+Senegal,Millet,2025-02-01,285.00,36,229.47,124.20
+Senegal,Millet,2025-03-01,275.00,40,229.47,119.84
+Senegal,Millet,2025-04-01,275.00,39,229.47,119.84
+Senegal,Millet,2025-05-01,290.00,39,229.47,126.38
+Senegal,Millet,2025-06-01,300.00,34,229.47,130.73
+Senegal,Millet,2025-07-01,300.00,36,229.47,130.73
+Senegal,Millet,2025-08-01,300.00,44,229.47,130.73
+Senegal,Millet,2025-09-01,300.00,38,229.47,130.73
+Senegal,Millet,2025-10-01,320.84,36,229.47,139.81
+Senegal,Millet,2025-11-01,325.00,31,229.47,141.63
+Senegal,Millet,2025-12-01,300.00,25,229.47,130.73
+Senegal,Millet,2026-01-01,295.00,38,229.47,128.56
+Senegal,Millet,2026-02-01,275.00,39,229.47,119.84
+Senegal,Millet,2026-03-01,277.50,37,229.47,120.93
+Senegal,Millet,2026-04-01,290.00,37,229.47,126.38
+Senegal,Millet,2026-05-01,286.50,30,229.47,124.85
+Senegal,Millet,2026-06-01,300.00,44,229.47,130.73
+Senegal,Millet,2026-07-01,325.00,32,229.47,141.63
+Senegal,Millet,2026-08-01,325.00,35,229.47,141.63
+Senegal,Millet,2026-09-01,325.00,38,229.47,141.63
+Senegal,Millet,2026-10-01,328.00,30,229.47,142.94
+Senegal,Sorghum,2016-01-01,200.00,38,246.88,81.01
+Senegal,Sorghum,2016-02-01,211.00,38,246.88,85.47
+Senegal,Sorghum,2016-03-01,225.00,37,246.88,91.14
+Senegal,Sorghum,2016-04-01,225.00,31,246.88,91.14
+Senegal,Sorghum,2016-05-01,225.00,35,246.88,91.14
+Senegal,Sorghum,2016-06-01,225.00,32,246.88,91.14
+Senegal,Sorghum,2016-07-01,225.00,27,246.88,91.14
+Senegal,Sorghum,2016-08-01,225.00,30,246.88,91.14
+Senegal,Sorghum,2016-09-01,225.00,27,246.88,91.14
+Senegal,Sorghum,2016-10-01,225.00,27,246.88,91.14
+Senegal,Sorghum,2016-11-01,225.00,28,246.88,91.14
+Senegal,Sorghum,2016-12-01,224.00,35,246.88,90.73
+Senegal,Sorghum,2017-01-01,218.00,32,246.88,88.30
+Senegal,Sorghum,2017-02-01,223.00,29,246.88,90.33
+Senegal,Sorghum,2017-03-01,225.00,33,246.88,91.14
+Senegal,Sorghum,2017-04-01,225.00,28,246.88,91.14
+Senegal,Sorghum,2017-05-01,250.00,28,246.88,101.27
+Senegal,Sorghum,2017-06-01,250.00,26,246.88,101.27
+Senegal,Sorghum,2017-07-01,250.00,27,246.88,101.27
+Senegal,Sorghum,2017-08-01,254.00,28,246.88,102.89
+Senegal,Sorghum,2017-09-01,284.00,28,246.88,115.04
+Senegal,Sorghum,2017-10-01,289.00,28,246.88,117.06
+Senegal,Sorghum,2017-11-01,265.00,27,246.88,107.34
+Senegal,Sorghum,2017-12-01,250.00,28,246.88,101.27
+Senegal,Sorghum,2018-01-01,250.00,26,246.88,101.27
+Senegal,Sorghum,2018-02-01,232.50,28,246.88,94.18
+Senegal,Sorghum,2018-03-01,232.50,30,246.88,94.18
+Senegal,Sorghum,2018-04-01,250.00,34,246.88,101.27
+Senegal,Sorghum,2018-05-01,250.00,33,246.88,101.27
+Senegal,Sorghum,2018-06-01,251.50,30,246.88,101.87
+Senegal,Sorghum,2018-07-01,297.00,28,246.88,120.30
+Senegal,Sorghum,2018-08-01,300.00,24,246.88,121.52
+Senegal,Sorghum,2018-09-01,300.00,15,246.88,121.52
+Senegal,Sorghum,2018-10-01,300.00,16,246.88,121.52
+Senegal,Sorghum,2018-11-01,237.50,24,246.88,96.20
+Senegal,Sorghum,2018-12-01,225.00,27,246.88,91.14
+Senegal,Sorghum,2019-01-01,225.00,31,246.88,91.14
+Senegal,Sorghum,2019-02-01,225.00,31,246.88,91.14
+Senegal,Sorghum,2019-03-01,225.00,27,246.88,91.14
+Senegal,Sorghum,2019-04-01,250.00,23,246.88,101.27
+Senegal,Sorghum,2019-05-01,275.00,24,246.88,111.39
+Senegal,Sorghum,2019-06-01,300.00,21,246.88,121.52
+Senegal,Sorghum,2019-07-01,250.00,25,246.88,101.27
+Senegal,Sorghum,2019-08-01,250.00,22,246.88,101.27
+Senegal,Sorghum,2019-09-01,250.00,22,246.88,101.27
+Senegal,Sorghum,2019-10-01,250.00,21,246.88,101.27
+Senegal,Sorghum,2019-11-01,225.00,17,246.88,91.14
+Senegal,Sorghum,2019-12-01,237.50,28,246.88,96.20
+Senegal,Sorghum,2020-01-01,225.00,29,246.88,91.14
+Senegal,Sorghum,2020-02-01,250.00,23,246.88,101.27
+Senegal,Sorghum,2020-03-01,246.67,17,246.88,99.92
+Senegal,Sorghum,2020-04-01,250.00,23,246.88,101.27
+Senegal,Sorghum,2020-05-01,265.00,7,246.88,107.34
+Senegal,Sorghum,2020-06-01,283.33,19,246.88,114.77
+Senegal,Sorghum,2020-07-01,275.00,19,246.88,111.39
+Senegal,Sorghum,2020-08-01,256.25,20,246.88,103.80
+Senegal,Sorghum,2020-09-01,250.00,20,246.88,101.27
+Senegal,Sorghum,2020-10-01,300.00,19,246.88,121.52
+Senegal,Sorghum,2020-11-01,250.00,25,246.88,101.27
+Senegal,Sorghum,2020-12-01,250.00,28,246.88,101.27
+Senegal,Sorghum,2021-01-01,229.17,26,246.88,92.83
+Senegal,Sorghum,2021-02-01,229.17,26,246.88,92.83
+Senegal,Sorghum,2021-03-01,250.00,33,246.88,101.27
+Senegal,Sorghum,2021-04-01,250.00,28,246.88,101.27
+Senegal,Sorghum,2021-05-01,270.00,23,246.88,109.37
+Senegal,Sorghum,2021-06-01,275.00,25,246.88,111.39
+Senegal,Sorghum,2021-07-01,270.00,23,246.88,109.37
+Senegal,Sorghum,2021-08-01,250.00,21,246.88,101.27
+Senegal,Sorghum,2021-09-01,275.00,21,246.88,111.39
+Senegal,Sorghum,2021-10-01,275.00,21,246.88,111.39
+Senegal,Sorghum,2021-11-01,275.00,10,246.88,111.39
+Senegal,Sorghum,2021-12-01,271.00,9,246.88,109.77
+Senegal,Sorghum,2022-01-01,275.00,11,246.88,111.39
+Senegal,Sorghum,2022-02-01,300.00,9,246.88,121.52
+Senegal,Sorghum,2022-03-01,311.00,10,246.88,125.97
+Senegal,Sorghum,2022-04-01,356.50,10,246.88,144.41
+Senegal,Sorghum,2022-05-01,391.50,10,246.88,158.58
+Senegal,Sorghum,2022-06-01,407.00,10,246.88,164.86
+Senegal,Sorghum,2022-07-01,400.00,19,246.88,162.03
+Senegal,Sorghum,2022-08-01,431.50,22,246.88,174.78
+Senegal,Sorghum,2022-09-01,404.00,22,246.88,163.65
+Senegal,Sorghum,2022-10-01,450.00,22,246.88,182.28
+Senegal,Sorghum,2022-11-01,450.00,23,246.88,182.28
+Senegal,Sorghum,2022-12-01,400.00,29,246.88,162.03
+Senegal,Sorghum,2023-01-01,400.00,30,246.88,162.03
+Senegal,Sorghum,2023-02-01,412.50,32,246.88,167.09
+Senegal,Sorghum,2023-03-01,425.00,27,246.88,172.15
+Senegal,Sorghum,2023-04-01,425.00,27,246.88,172.15
+Senegal,Sorghum,2023-05-01,425.00,22,246.88,172.15
+Senegal,Sorghum,2023-06-01,400.00,24,246.88,162.03
+Senegal,Sorghum,2023-07-01,425.00,23,246.88,172.15
+Senegal,Sorghum,2023-08-01,425.00,21,246.88,172.15
+Senegal,Sorghum,2023-09-01,416.50,22,246.88,168.71
+Senegal,Sorghum,2023-10-01,375.00,25,246.88,151.90
+Senegal,Sorghum,2023-11-01,375.00,23,246.88,151.90
+Senegal,Sorghum,2023-12-01,350.00,25,246.88,141.77
+Senegal,Sorghum,2024-01-01,350.00,28,246.88,141.77
+Senegal,Sorghum,2024-02-01,350.00,36,246.88,141.77
+Senegal,Sorghum,2024-03-01,350.00,37,246.88,141.77
+Senegal,Sorghum,2024-04-01,350.00,34,246.88,141.77
+Senegal,Sorghum,2024-05-01,338.00,33,246.88,136.91
+Senegal,Sorghum,2024-06-01,350.00,35,246.88,141.77
+Senegal,Sorghum,2024-07-01,370.00,37,246.88,149.87
+Senegal,Sorghum,2024-08-01,400.00,35,246.88,162.03
+Senegal,Sorghum,2024-09-01,400.00,30,246.88,162.03
+Senegal,Sorghum,2024-10-01,400.00,26,246.88,162.03
+Senegal,Sorghum,2024-11-01,400.00,29,246.88,162.03
+Senegal,Sorghum,2024-12-01,354.00,28,246.88,143.39
+Senegal,Sorghum,2025-01-01,325.00,33,246.88,131.65
+Senegal,Sorghum,2025-02-01,313.34,28,246.88,126.92
+Senegal,Sorghum,2025-03-01,300.00,29,246.88,121.52
+Senegal,Sorghum,2025-04-01,350.00,28,246.88,141.77
+Senegal,Sorghum,2025-05-01,300.00,26,246.88,121.52
+Senegal,Sorghum,2025-06-01,350.00,21,246.88,141.77
+Senegal,Sorghum,2025-07-01,400.00,25,246.88,162.03
+Senegal,Sorghum,2025-08-01,350.00,29,246.88,141.77
+Senegal,Sorghum,2025-09-01,375.00,27,246.88,151.90
+Senegal,Sorghum,2025-10-01,400.00,22,246.88,162.03
+Senegal,Sorghum,2025-11-01,400.00,19,246.88,162.03
+Senegal,Sorghum,2025-12-01,325.00,19,246.88,131.65
+Senegal,Sorghum,2026-01-01,300.00,25,246.88,121.52
+Senegal,Sorghum,2026-02-01,300.00,28,246.88,121.52
+Senegal,Sorghum,2026-03-01,300.00,30,246.88,121.52
+Senegal,Sorghum,2026-04-01,300.00,29,246.88,121.52
+Senegal,Sorghum,2026-05-01,317.00,27,246.88,128.41
+Senegal,Sorghum,2026-06-01,300.00,35,246.88,121.52
+Senegal,Sorghum,2026-07-01,350.00,24,246.88,141.77
+Senegal,Sorghum,2026-08-01,350.00,27,246.88,141.77
+Senegal,Sorghum,2026-09-01,350.00,27,246.88,141.77
+Senegal,Sorghum,2026-10-01,350.00,22,246.88,141.77

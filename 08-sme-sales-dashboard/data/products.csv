@@ -1,0 +1,101 @@
+product,category,price,cost,avg_daily_sales_dec,stock_units
+Riz parfumé 1kg,Céréales & farines,550.0,498,3.97,124
+Riz brisé 25kg,Céréales & farines,3675.0,3360,0.9,31
+Maïs 1kg,Céréales & farines,2475.0,2253,0.42,9
+Mil 1kg,Céréales & farines,625.0,560,1.26,34
+Farine de blé 1kg,Céréales & farines,2050.0,1814,0.48,5
+Sorgho 1kg,Céréales & farines,15250.0,13770,0.61,11
+Riz local 5kg,Céréales & farines,5675.0,5121,1.03,35
+Fonio 1kg,Céréales & farines,16275.0,14682,0.48,11
+Couscous 1kg,Céréales & farines,11925.0,10552,5.68,67
+Semoule 1kg,Céréales & farines,7600.0,6978,2.26,65
+Flocons d'avoine,Céréales & farines,1675.0,1532,1.39,32
+Riz 50kg,Céréales & farines,13875.0,12593,0.68,16
+Huile 1L,Huiles & condiments,500.0,403,7.1,269
+Huile 5L,Huiles & condiments,375.0,299,3.42,106
+Huile 20L,Huiles & condiments,2450.0,1955,0.45,2
+Cube bouillon x100,Huiles & condiments,3350.0,2654,5.23,59
+Sel 1kg,Huiles & condiments,4875.0,4098,3.0,43
+Tomate concentrée,Huiles & condiments,275.0,223,5.39,30
+Piment en poudre,Huiles & condiments,5300.0,4518,0.61,6
+Soumbala,Huiles & condiments,775.0,634,5.26,72
+Moutarde,Huiles & condiments,325.0,262,3.13,90
+Mayonnaise,Huiles & condiments,1525.0,1202,0.32,5
+Vinaigre,Huiles & condiments,4900.0,4229,3.77,118
+Poivre,Huiles & condiments,1925.0,1577,0.1,1
+Ail en poudre,Huiles & condiments,3775.0,3024,0.68,4
+Beurre de karité,Huiles & condiments,675.0,588,2.71,48
+"Eau 1,5L",Boissons,375.0,269,2.26,48
+"Eau 0,5L",Boissons,425.0,323,12.97,507
+Soda 33cl,Boissons,1400.0,1029,4.81,153
+"Soda 1,5L",Boissons,675.0,496,0.68,26
+Jus bissap,Boissons,850.0,659,0.52,8
+Jus gingembre,Boissons,825.0,610,2.1,43
+Jus mangue 1L,Boissons,675.0,537,0.39,14
+Boisson énergisante,Boissons,325.0,248,6.65,255
+Thé vert,Boissons,1000.0,773,2.35,29
+Café soluble,Boissons,650.0,517,1.35,43
+Lait chocolaté,Boissons,500.0,387,4.42,60
+Sirop grenadine,Boissons,500.0,389,10.42,333
+Eau 10L,Boissons,600.0,485,2.39,90
+Malt 33cl,Boissons,1300.0,978,0.13,3
+Tonic 33cl,Boissons,1375.0,989,0.42,10
+Jus ananas,Boissons,1075.0,776,1.71,53
+Limonade,Boissons,600.0,467,1.29,33
+Eau gazeuse,Boissons,700.0,547,11.16,329
+Lait en poudre 400g,Produits laitiers,1250.0,1049,0.16,4
+Lait concentré,Produits laitiers,775.0,604,8.97,326
+Yaourt,Produits laitiers,450.0,359,1.58,61
+Lait UHT 1L,Produits laitiers,1550.0,1266,0.9,10
+Fromage portion,Produits laitiers,2950.0,2436,0.74,28
+Beurre,Produits laitiers,600.0,490,0.58,15
+Lait en poudre sachet,Produits laitiers,1125.0,851,1.61,21
+Crème,Produits laitiers,825.0,646,2.26,42
+Lait caillé,Produits laitiers,3500.0,2925,0.87,33
+"Lait en poudre 2,5kg",Produits laitiers,2625.0,2217,0.74,27
+Savon morceau,Hygiène & entretien,325.0,223,7.13,261
+Savon liquide,Hygiène & entretien,1000.0,799,4.03,82
+Lessive 1kg,Hygiène & entretien,700.0,471,0.58,19
+Eau de Javel,Hygiène & entretien,1475.0,1090,2.45,72
+Dentifrice,Hygiène & entretien,1650.0,1244,4.65,36
+Brosse à dents,Hygiène & entretien,1975.0,1433,0.68,27
+Papier toilette,Hygiène & entretien,950.0,737,1.16,5
+Couches bébé,Hygiène & entretien,2725.0,1949,13.03,111
+Serviettes hygiéniques,Hygiène & entretien,200.0,150,2.81,11
+Shampoing,Hygiène & entretien,1550.0,1110,2.61,74
+Pommade,Hygiène & entretien,2750.0,1918,0.68,25
+Insecticide,Hygiène & entretien,1075.0,753,1.03,20
+Bougies,Hygiène & entretien,1475.0,1044,2.13,8
+Allumettes,Hygiène & entretien,850.0,677,3.35,39
+Éponge,Hygiène & entretien,2600.0,1830,1.52,24
+Déodorant,Hygiène & entretien,650.0,485,5.29,41
+Spaghetti 500g,Conserves & pâtes,300.0,229,2.84,108
+Macaroni 500g,Conserves & pâtes,1675.0,1401,0.29,1
+Sardines,Conserves & pâtes,1450.0,1174,1.84,65
+Thon,Conserves & pâtes,525.0,412,1.9,33
+Corned beef,Conserves & pâtes,650.0,510,0.29,11
+Petits pois,Conserves & pâtes,250.0,192,8.48,44
+Haricots,Conserves & pâtes,600.0,476,2.81,21
+Vermicelle,Conserves & pâtes,1450.0,1202,3.0,56
+Coquillettes,Conserves & pâtes,350.0,276,2.87,100
+Maquereau,Conserves & pâtes,1425.0,1192,0.61,7
+Concentré 70g,Conserves & pâtes,575.0,448,0.39,15
+Lait de coco,Conserves & pâtes,600.0,472,1.03,29
+Pâte d'arachide,Conserves & pâtes,500.0,392,0.9,14
+Tomates pelées,Conserves & pâtes,1000.0,799,18.0,465
+Biscuits,Biscuits & confiserie,225.0,138,4.81,108
+Bonbons,Biscuits & confiserie,75.0,56,47.71,1414
+Chocolat,Biscuits & confiserie,1450.0,1036,2.03,73
+Chewing-gum,Biscuits & confiserie,100.0,66,23.13,88
+Gaufrettes,Biscuits & confiserie,825.0,593,1.68,7
+Croquettes,Biscuits & confiserie,250.0,157,6.26,127
+Arachides grillées,Biscuits & confiserie,1100.0,743,1.23,12
+Galettes,Biscuits & confiserie,325.0,234,3.42,22
+Sucre en morceaux,Biscuits & confiserie,1175.0,721,2.1,12
+Sucre 1kg,Biscuits & confiserie,475.0,333,3.84,35
+Miel,Biscuits & confiserie,75.0,47,30.81,146
+Confiture,Biscuits & confiserie,300.0,208,2.94,104
+Crédit 500,Crédit téléphone,500.0,473,3.06,76
+Crédit 1000,Crédit téléphone,1000.0,943,8.81,205
+Crédit 2000,Crédit téléphone,2000.0,1889,1.77,56
+Crédit 5000,Crédit téléphone,5000.0,4745,6.29,116

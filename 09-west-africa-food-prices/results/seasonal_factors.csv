@@ -1,0 +1,193 @@
+m,factor,country,item
+1,0.9976,Burkina Faso,Imported rice
+2,1.0016,Burkina Faso,Imported rice
+3,1.0115,Burkina Faso,Imported rice
+4,1.0152,Burkina Faso,Imported rice
+5,1.0069,Burkina Faso,Imported rice
+6,1.0098,Burkina Faso,Imported rice
+7,1.0055,Burkina Faso,Imported rice
+8,1.0021,Burkina Faso,Imported rice
+9,1.0004,Burkina Faso,Imported rice
+10,0.9964,Burkina Faso,Imported rice
+11,0.9871,Burkina Faso,Imported rice
+12,0.9988,Burkina Faso,Imported rice
+1,0.9466,Burkina Faso,Maize
+2,0.9750,Burkina Faso,Maize
+3,0.9916,Burkina Faso,Maize
+4,1.0276,Burkina Faso,Maize
+5,1.0340,Burkina Faso,Maize
+6,1.0391,Burkina Faso,Maize
+7,1.0453,Burkina Faso,Maize
+8,1.0641,Burkina Faso,Maize
+9,1.0535,Burkina Faso,Maize
+10,0.9999,Burkina Faso,Maize
+11,0.9287,Burkina Faso,Maize
+12,0.9199,Burkina Faso,Maize
+1,0.9391,Burkina Faso,Millet
+2,0.9538,Burkina Faso,Millet
+3,0.9934,Burkina Faso,Millet
+4,1.0139,Burkina Faso,Millet
+5,1.0230,Burkina Faso,Millet
+6,1.0199,Burkina Faso,Millet
+7,1.0138,Burkina Faso,Millet
+8,1.0482,Burkina Faso,Millet
+9,1.0481,Burkina Faso,Millet
+10,1.0142,Burkina Faso,Millet
+11,1.0003,Burkina Faso,Millet
+12,0.9516,Burkina Faso,Millet
+1,0.9386,Burkina Faso,Sorghum
+2,0.9662,Burkina Faso,Sorghum
+3,0.9979,Burkina Faso,Sorghum
+4,1.0312,Burkina Faso,Sorghum
+5,1.0351,Burkina Faso,Sorghum
+6,1.0308,Burkina Faso,Sorghum
+7,1.0405,Burkina Faso,Sorghum
+8,1.0667,Burkina Faso,Sorghum
+9,1.0485,Burkina Faso,Sorghum
+10,1.0141,Burkina Faso,Sorghum
+11,0.9546,Burkina Faso,Sorghum
+12,0.9084,Burkina Faso,Sorghum
+1,1.0061,Mali,Imported rice
+2,1.0084,Mali,Imported rice
+3,0.9952,Mali,Imported rice
+4,0.9883,Mali,Imported rice
+5,0.9933,Mali,Imported rice
+6,0.9939,Mali,Imported rice
+7,1.0019,Mali,Imported rice
+8,1.0051,Mali,Imported rice
+9,1.0090,Mali,Imported rice
+10,1.0124,Mali,Imported rice
+11,1.0015,Mali,Imported rice
+12,1.0252,Mali,Imported rice
+1,0.9504,Mali,Maize
+2,0.9568,Mali,Maize
+3,0.9570,Mali,Maize
+4,1.0072,Mali,Maize
+5,1.0057,Mali,Maize
+6,0.9905,Mali,Maize
+7,1.0117,Mali,Maize
+8,1.1431,Mali,Maize
+9,1.0525,Mali,Maize
+10,1.0400,Mali,Maize
+11,0.9483,Mali,Maize
+12,0.9573,Mali,Maize
+1,0.9714,Mali,Millet
+2,0.9674,Mali,Millet
+3,0.9615,Mali,Millet
+4,0.9967,Mali,Millet
+5,0.9956,Mali,Millet
+6,0.9818,Mali,Millet
+7,1.0067,Mali,Millet
+8,1.0350,Mali,Millet
+9,1.0478,Mali,Millet
+10,1.0389,Mali,Millet
+11,1.0219,Mali,Millet
+12,0.9985,Mali,Millet
+1,0.9245,Mali,Sorghum
+2,0.9375,Mali,Sorghum
+3,0.9727,Mali,Sorghum
+4,1.0102,Mali,Sorghum
+5,1.0186,Mali,Sorghum
+6,1.0169,Mali,Sorghum
+7,1.0301,Mali,Sorghum
+8,1.0497,Mali,Sorghum
+9,1.0513,Mali,Sorghum
+10,1.0454,Mali,Sorghum
+11,0.9904,Mali,Sorghum
+12,0.9644,Mali,Sorghum
+1,1.0037,Niger,Imported rice
+2,0.9965,Niger,Imported rice
+3,0.9917,Niger,Imported rice
+4,0.9929,Niger,Imported rice
+5,0.9958,Niger,Imported rice
+6,0.9950,Niger,Imported rice
+7,0.9995,Niger,Imported rice
+8,1.0153,Niger,Imported rice
+9,1.0060,Niger,Imported rice
+10,1.0051,Niger,Imported rice
+11,1.0031,Niger,Imported rice
+12,0.9965,Niger,Imported rice
+1,0.9444,Niger,Maize
+2,0.9672,Niger,Maize
+3,0.9740,Niger,Maize
+4,1.0100,Niger,Maize
+5,1.0296,Niger,Maize
+6,1.0520,Niger,Maize
+7,1.0818,Niger,Maize
+8,1.0974,Niger,Maize
+9,1.0698,Niger,Maize
+10,0.9479,Niger,Maize
+11,0.9122,Niger,Maize
+12,0.9231,Niger,Maize
+1,0.9307,Niger,Millet
+2,0.9608,Niger,Millet
+3,0.9813,Niger,Millet
+4,1.0228,Niger,Millet
+5,1.0611,Niger,Millet
+6,1.0812,Niger,Millet
+7,1.1326,Niger,Millet
+8,1.1468,Niger,Millet
+9,1.0565,Niger,Millet
+10,0.8851,Niger,Millet
+11,0.8661,Niger,Millet
+12,0.8946,Niger,Millet
+1,0.9080,Niger,Sorghum
+2,0.9453,Niger,Sorghum
+3,0.9674,Niger,Sorghum
+4,0.9926,Niger,Sorghum
+5,1.0215,Niger,Sorghum
+6,1.0626,Niger,Sorghum
+7,1.1134,Niger,Sorghum
+8,1.1388,Niger,Sorghum
+9,1.1003,Niger,Sorghum
+10,0.9825,Niger,Sorghum
+11,0.9069,Niger,Sorghum
+12,0.8843,Niger,Sorghum
+1,1.0003,Senegal,Imported rice
+2,1.0131,Senegal,Imported rice
+3,1.0164,Senegal,Imported rice
+4,1.0064,Senegal,Imported rice
+5,0.9986,Senegal,Imported rice
+6,0.9967,Senegal,Imported rice
+7,0.9929,Senegal,Imported rice
+8,0.9940,Senegal,Imported rice
+9,1.0049,Senegal,Imported rice
+10,1.0139,Senegal,Imported rice
+11,0.9982,Senegal,Imported rice
+12,0.9960,Senegal,Imported rice
+1,0.9586,Senegal,Maize
+2,0.9554,Senegal,Maize
+3,0.9737,Senegal,Maize
+4,0.9729,Senegal,Maize
+5,0.9963,Senegal,Maize
+6,1.0313,Senegal,Maize
+7,1.0526,Senegal,Maize
+8,1.0514,Senegal,Maize
+9,1.0630,Senegal,Maize
+10,1.0616,Senegal,Maize
+11,0.9769,Senegal,Maize
+12,0.9421,Senegal,Maize
+1,0.9655,Senegal,Millet
+2,0.9530,Senegal,Millet
+3,0.9641,Senegal,Millet
+4,0.9524,Senegal,Millet
+5,1.0004,Senegal,Millet
+6,0.9932,Senegal,Millet
+7,1.0199,Senegal,Millet
+8,1.0381,Senegal,Millet
+9,1.0724,Senegal,Millet
+10,1.0704,Senegal,Millet
+11,1.0156,Senegal,Millet
+12,0.9850,Senegal,Millet
+1,0.9246,Senegal,Sorghum
+2,0.9345,Senegal,Sorghum
+3,0.9412,Senegal,Sorghum
+4,0.9874,Senegal,Sorghum
+5,1.0119,Senegal,Sorghum
+6,1.0456,Senegal,Sorghum
+7,1.0585,Senegal,Sorghum
+8,1.0412,Senegal,Sorghum
+9,1.0553,Senegal,Sorghum
+10,1.0823,Senegal,Sorghum
+11,1.0166,Senegal,Sorghum
+12,0.9528,Senegal,Sorghum
