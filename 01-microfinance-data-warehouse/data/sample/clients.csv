@@ -1,0 +1,51 @@
+client_id,client_name,gender,age,sector,branch_code,onboard_date
+CL00001,Dramane Dabire,M,32,Trade,OUA3,2019-01-17
+CL00002,Moussa Ilboudo,M,45,Trade,KDG,2023-09-16
+CL00003,Kadidia Ouattara,F,27,Trade,BOB1,2024-10-15
+CL00004,Dramane Compaore,M,34,Agriculture,OUA1,2025-01-12
+CL00005,Rasmata Compaore,F,19,Trade,OUA1,2018-05-11
+CL00006,Fatimata Bationo,F,43,Trade,ZNR,2024-07-29
+CL00007,Yacouba Nikiema,M,49,Trade,FDN,2025-03-08
+CL00008,Adama Sanou,M,46,Agriculture,OHG,2025-05-27
+CL00009,Seydou Some,M,45,Food processing,OUA3,2021-01-17
+CL00010,Hamidou Ouedraogo,M,45,Agriculture,ZNR,2023-11-11
+CL00011,Salif Yameogo,M,44,Transport,DDG,2023-01-24
+CL00012,Kadidia Zoungrana,F,43,Trade,BFR,2024-02-03
+CL00013,Salimata Some,F,44,Agriculture,BOB1,2025-11-18
+CL00014,Boukary Some,M,30,Trade,OUA3,2015-04-07
+CL00015,Boukary Sanou,M,35,Crafts,OUA1,2016-11-07
+CL00016,Nafissatou Ouedraogo,F,38,Trade,FDN,2017-12-02
+CL00017,Haoua Some,F,34,Transport,BOB2,2017-09-02
+CL00018,Aminata Bationo,F,21,Food processing,OUA2,2025-04-15
+CL00019,Rasmata Zongo,F,25,Agriculture,OUA3,2023-12-28
+CL00020,Ibrahim Zoungrana,M,39,Agriculture,KDG,2015-05-18
+CL00021,Odile Ouattara,F,46,Agriculture,OUA2,2025-03-06
+CL00022,Zenabo Kinda,F,37,Trade,TKD,2021-08-04
+CL00023,Noufou Some,M,65,Services,BFR,2024-05-05
+CL00024,Bintou Nikiema,F,28,Crafts,BFR,2021-08-02
+CL00025,Mariam Dabire,F,41,Trade,BOB1,2025-06-27
+CL00026,Bintou Sawadogo,F,50,Trade,KDG,2024-07-02
+CL00027,Rasmata Ouattara,F,48,Trade,KDG,2017-08-10
+CL00028,Salimata Sanou,F,44,Crafts,OHG,2017-11-01
+CL00029,Pauline Traore,F,48,Agriculture,OUA1,2024-09-22
+CL00030,Alimata Ouattara,F,38,Food processing,BOB1,2025-07-24
+CL00031,Habibou Kabore,F,54,Trade,OUA1,2025-02-27
+CL00032,Alimata Zoungrana,F,50,Services,BOB2,2024-05-08
+CL00033,Germaine Sanou,F,28,Trade,OUA3,2016-05-23
+CL00034,Yacouba Ilboudo,M,40,Trade,OUA2,2025-11-06
+CL00035,Rasmata Kone,F,22,Services,OUA1,2024-06-14
+CL00036,Fatimata Ouedraogo,F,52,Food processing,KDG,2021-02-22
+CL00037,Inoussa Zoungrana,M,39,Agriculture,OUA2,2021-02-05
+CL00038,Safiatou Ilboudo,F,50,Services,FDN,2024-10-07
+CL00039,Rasmata Bationo,F,36,Trade,KDG,2024-10-24
+CL00040,Ibrahim Traore,M,19,Trade,BOB1,2023-08-19
+CL00041,Assita Kinda,F,63,Trade,KDG,2023-03-16
+CL00042,Aminata Some,F,38,Trade,OUA1,2018-03-04
+CL00043,Rasmane Tapsoba,M,27,Food processing,ZNR,2023-12-09
+CL00044,Seydou Kabore,M,48,Agriculture,BOB2,2025-09-26
+CL00045,Clarisse Kone,F,57,Agriculture,DDG,2020-05-26
+CL00046,Salimata Kone,F,35,Crafts,OUA1,2023-05-19
+CL00047,Mariam Compaore,F,36,Trade,BOB2,2025-03-25
+CL00048,Lassane Sanou,M,39,Trade,BOB2,2023-04-01
+CL00049,Salimata Kinda,F,26,Agriculture,FDN,2024-07-19
+CL00050,Aminata Ouattara,F,30,Crafts,KDG,2025-02-12

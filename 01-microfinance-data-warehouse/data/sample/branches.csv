@@ -1,0 +1,13 @@
+branch_code,branch_name,city,region,zone,opened_date
+OUA1,Ouagadougou Centre,Ouagadougou,Centre,Urban,2012-03-01
+OUA2,Ouagadougou Tampouy,Ouagadougou,Centre,Urban,2015-06-15
+OUA3,Ouagadougou Pissy,Ouagadougou,Centre,Urban,2019-01-10
+BOB1,Bobo-Dioulasso Marche,Bobo-Dioulasso,Hauts-Bassins,Urban,2013-09-01
+BOB2,Bobo-Dioulasso Colsama,Bobo-Dioulasso,Hauts-Bassins,Urban,2017-04-03
+KDG,Koudougou,Koudougou,Centre-Ouest,Peri-urban,2014-02-17
+OHG,Ouahigouya,Ouahigouya,Nord,Peri-urban,2016-11-07
+BFR,Banfora,Banfora,Cascades,Peri-urban,2018-05-21
+DDG,Dedougou,Dedougou,Boucle du Mouhoun,Rural,2018-10-01
+TKD,Tenkodogo,Tenkodogo,Centre-Est,Rural,2019-07-15
+FDN,Fada N'Gourma,Fada N'Gourma,Est,Rural,2020-02-03
+ZNR,Ziniare,Ziniare,Plateau-Central,Rural,2021-03-08

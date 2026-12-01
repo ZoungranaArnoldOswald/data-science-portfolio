@@ -1,13 +1,19 @@
-# Data Science Portfolio
+# Arnold Zoungrana - Data Analytics & BI Portfolio
 
-Portfolio of data analysis, statistics, business intelligence and machine learning projects.
+Data analyst and BI developer from Burkina Faso, studying for an **MSc in Big Data Analytics at the University of Ghana**. BSc in Statistics and Business Intelligence (First-Class Honours). I build data pipelines, dashboards and statistical analyses for banks, microfinance institutions and small businesses in West Africa.
 
-## About me
+**Python · SQL · Power BI · Excel · Streamlit · statistics · machine learning**
 
-Master's student in Data Science Analytics.
-
-Background in Statistics and Decision Support.
+---
 
 ## Projects
 
-Projects will be added progressively.
+| # | Project | What it shows | Stack |
+|---|---|---|---|
+| 01 | [**Microfinance data warehouse**](01-microfinance-data-warehouse) | Star schema, SCD2, monthly portfolio snapshot, PAR30 and vintage analysis, 32 data-quality tests | SQL, DuckDB, Python, pytest |
+
+Every project folder has its own README with the business question, results, charts, method and a one-command way to rerun it. Projects marked *synthetic* use generated data that is labelled as such; no client data is published here.
+
+## Contact
+
+[Fiverr](https://www.fiverr.com/zoungranaarnold) · [GitHub](https://github.com/ZoungranaArnoldOswald)

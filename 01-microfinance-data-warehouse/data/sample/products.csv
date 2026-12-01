@@ -1,0 +1,6 @@
+product_code,product_name,product_type,min_amount,max_amount,min_term,max_term,annual_rate
+GRP,Group solidarity loan,Group,50000,300000,6,12,0.24
+IND,Individual micro-enterprise loan,Individual,200000,2000000,10,18,0.22
+AGR,Agricultural campaign loan,Agriculture,100000,800000,8,10,0.2
+SME,Small business (PME) loan,SME,1500000,8000000,12,24,0.18
+SAL,Salary advance,Salary,50000,500000,3,6,0.15
