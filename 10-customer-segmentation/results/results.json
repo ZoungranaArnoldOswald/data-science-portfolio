@@ -1,0 +1,110 @@
+{
+  "cleaning": {
+    "raw_rows": 541910,
+    "after_missing_customer": 406830,
+    "after_cancellations": 397925,
+    "after_non_products": 396337,
+    "after_duplicates": 391150
+  },
+  "k_selection": {
+    "2": {
+      "inertia": 10780.537,
+      "silhouette": 0.32
+    },
+    "3": {
+      "inertia": 8263.884,
+      "silhouette": 0.307
+    },
+    "4": {
+      "inertia": 7031.091,
+      "silhouette": 0.27
+    },
+    "5": {
+      "inertia": 6067.935,
+      "silhouette": 0.271
+    },
+    "6": {
+      "inertia": 5392.229,
+      "silhouette": 0.268
+    },
+    "7": {
+      "inertia": 4956.554,
+      "silhouette": 0.245
+    },
+    "8": {
+      "inertia": 4582.445,
+      "silhouette": 0.237
+    }
+  },
+  "k": 5,
+  "customers": 3314,
+  "segments": {
+    "Champions": {
+      "customers": 463,
+      "revenue": 3113726.45,
+      "recency_days": 14.0,
+      "frequency": 8.0,
+      "monetary": 3276.62,
+      "avg_order": 396.1486,
+      "tenure_days": 264.0,
+      "next_purchase_rate": 0.933,
+      "next_revenue_per_customer": 3673.9459,
+      "customer_share": 0.1397,
+      "revenue_share": 0.6049
+    },
+    "Big-basket occasionals": {
+      "customers": 511,
+      "revenue": 825438.03,
+      "recency_days": 92.0,
+      "frequency": 2.0,
+      "monetary": 981.38,
+      "avg_order": 623.5,
+      "tenure_days": 135.0,
+      "next_purchase_rate": 0.5519,
+      "next_revenue_per_customer": 625.4023,
+      "customer_share": 0.1542,
+      "revenue_share": 0.1604
+    },
+    "Loyal regulars": {
+      "customers": 811,
+      "revenue": 799866.24,
+      "recency_days": 47.0,
+      "frequency": 3.0,
+      "monetary": 877.79,
+      "avg_order": 261.34,
+      "tenure_days": 217.0,
+      "next_purchase_rate": 0.7263,
+      "next_revenue_per_customer": 531.1055,
+      "customer_share": 0.2447,
+      "revenue_share": 0.1554
+    },
+    "Dormant": {
+      "customers": 872,
+      "revenue": 232351.09,
+      "recency_days": 187.0,
+      "frequency": 1.0,
+      "monetary": 237.41,
+      "avg_order": 191.8667,
+      "tenure_days": 209.0,
+      "next_purchase_rate": 0.3716,
+      "next_revenue_per_customer": 166.8092,
+      "customer_share": 0.2631,
+      "revenue_share": 0.0451
+    },
+    "New customers": {
+      "customers": 657,
+      "revenue": 176004.56,
+      "recency_days": 52.0,
+      "frequency": 1.0,
+      "monetary": 240.89,
+      "avg_order": 189.5,
+      "tenure_days": 71.0,
+      "next_purchase_rate": 0.4871,
+      "next_revenue_per_customer": 572.0658,
+      "customer_share": 0.1982,
+      "revenue_share": 0.0342
+    }
+  },
+  "transactions_clean": 391150,
+  "period": "01 Dec 2010 - 09 Dec 2011"
+}
