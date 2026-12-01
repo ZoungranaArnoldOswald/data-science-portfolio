@@ -45,4 +45,4 @@
 ## Work with me
 
 Dashboards (Power BI, Streamlit), Excel and reporting automation, statistical analysis, data cleaning and data warehousing.
-[Fiverr](https://www.fiverr.com/zoungranaarnold) · [GitHub](https://github.com/ZoungranaArnoldOswald)
+[Fiverr](https://www.fiverr.com/zoungranaarnold) · [LinkedIn](https://www.linkedin.com/in/arnold-oswald-zoungrana-2a3987437/) · [GitHub](https://github.com/ZoungranaArnoldOswald)
