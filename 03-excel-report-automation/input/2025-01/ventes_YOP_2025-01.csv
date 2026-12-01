@@ -1,0 +1,356 @@
+Date;Client;Canal;Article;Qté;PU;Montant
+01/01/2025;YOP-C043;Supermarche;Riz parfume 25kg;12;17 500;210 000
+01/01/2025;YOP-C056;Boutique;Eau minerale 1,5L x6;2;2 400;4 800
+01/01/2025;YOP-C020;Grossiste;Soda orange 33cl x24;8;9 600;76 800
+01/01/2025;YOP-C043;Supermarche;Soda orange 33cl x24;3;9 600;28 800
+01/01/2025;YOP-C056;Boutique;Biere blonde 65cl x12;5;7 800;39 000
+01/01/2025;YOP-C039;Boutique;Savon de menage x72;5;14 400;72 000
+02/01/2025;YOP-C028;Grossiste;Eau minerale 1,5L x6;24;2 400;57 600
+02/01/2025;YOP-C004;Boutique;Soda cola 33cl x24;3;9 600;28 800
+02/01/2025;YOP-C005;Grossiste;Soda cola 33cl x24;40;9 600;384 000
+02/01/2025;YOP-C002;Maquis;Lessive 1kg x10;4;9 500;38 000
+02/01/2025;YOP-C017;Supermarche;Eau minerale 1,5L x6;12;2 400;28 800
+02/01/2025;YOP-C010;Boutique;Soda orange 33cl x24;2;9 600;19 200
+02/01/2025;YOP-C033;Grossiste;Farine de ble 50kg;24;24 000;576 000
+03/01/2025;YOP-C047;Boutique;Spaghetti 500g x20;1;8 000;8 000
+03/01/2025;YOP-C052;Boutique;Lessive 1kg x10;2;9 500;19 000
+03/01/2025;YOP-C012;Maquis;Soda orange 33cl x24;5;9 600;48 000
+03/01/2025;YOP-C035;Boutique;Eau minerale 1,5L x6;5;2 400;12 000
+03/01/2025;YOP-C011;Supermarche;Riz parfume 25kg;15;17 500;262 500
+03/01/2025;YOP-C013;Boutique;Soda cola 33cl x24;3;9 600;28 800
+03/01/2025;YOP-C008;Grossiste;Huile vegetale 5L;24;6 900;165 600
+03/01/2025;YOP-C049;Grossiste;Lait concentre sucre x48;16;19 200;307 200
+03/01/2025;YOP-C030;Supermarche;Biere blonde 65cl x12;3;7 800;23 400
+03/01/2025;YOP-C048;Boutique;Lessive 1kg x10;1;9 500;9 500
+03/01/2025;YOP-C059;Boutique;Farine de ble 50kg;2;24 000;48 000
+03/01/2025;YOP-C008;Grossiste;Cafe soluble 200g x12;24;21 600;518 400
+03/01/2025;YOP-C039;Boutique;Savon de menage x72;5;14 400;72 000
+03/01/2025;YOP-C022;Supermarche;Cafe soluble 200g x12;15;21 600;324 000
+03/01/2025;YOP-C053;Boutique;Lait concentre sucre x48;3;19 200;57 600
+03/01/2025;YOP-C053;Boutique;Huile vegetale 5L;3;6 900;20 700
+03/01/2025;YOP-C034;Boutique;Biere blonde 65cl x12;4;7 800;31 200
+04/01/2025;YOP-C014;Boutique;Spaghetti 500g x20;5;8 000;40 000
+04/01/2025;YOP-C057;Boutique;Biere blonde 65cl x12;3;7 800;23 400
+04/01/2025;YOP-C047;Boutique;Sucre en poudre 1kg x10;5;7 000;35 000
+04/01/2025;YOP-C039;Boutique;Farine de ble 50kg;2;24 000;48 000
+04/01/2025;YOP-C044;Grossiste;Lait concentre sucre x48;32;19 200;614 400
+04/01/2025;YOP-C021;Boutique;Biere blonde 65cl x12;4;7 800;31 200
+04/01/2025;YOP-C055;Maquis;Tomate concentree 400g x24;3;12 000;36 000
+04/01/2025;YOP-C032;Boutique;Lait concentre sucre x48;3;19 200;57 600
+04/01/2025;YOP-C036;Maquis;Soda cola 33cl x24;2;9 600;19 200
+04/01/2025;YOP-C051;Maquis;Savon de menage x72;3;14 400;43 200
+04/01/2025;YOP-C028;Grossiste;Lait concentre sucre x48;24;19 200;460 800
+04/01/2025;YOP-C023;Supermarche;Jus d'ananas 1L x12;9;13 200;118 800
+04/01/2025;YOP-C058;Boutique;Huile vegetale 5L;4;6 900;27 600
+05/01/2025;YOP-C001;Supermarche;Soda cola 33cl x24;-1;9 600;-9 600
+05/01/2025;YOP-C037;Boutique;Sucre en poudre 1kg x10;1;7 000;7 000
+05/01/2025;YOP-C057;Boutique;Biere blonde 65cl x12;1;7 800;7 800
+05/01/2025;YOP-C037;Boutique;Farine de ble 50kg;2;24 000;48 000
+05/01/2025;YOP-C055;Maquis;Riz parfume 25kg;5;17 500;87 500
+05/01/2025;YOP-C024;Boutique;Eau minerale 1,5L x6;1;2 400;2 400
+05/01/2025;YOP-C015;Hotel;Biere blonde 65cl x12;4;7 800;31 200
+05/01/2025;YOP-C013;Boutique;Cafe soluble 200g x12;3;21 600;64 800
+05/01/2025;YOP-C036;Maquis;Jus d'ananas 1L x12;3;13 200;39 600
+05/01/2025;YOP-C002;Maquis;Farine de ble 50kg;5;24 000;120 000
+05/01/2025;YOP-C041;Boutique;Tomate concentree 400g x24;5;12 000;60 000
+05/01/2025;YOP-C057;Boutique;Savon de menage x72;3;14 400;43 200
+05/01/2025;YOP-C035;Boutique;Eau minerale 1,5L x6;5;2 400;12 000
+05/01/2025;YOP-C020;Grossiste;Huile vegetale 5L;8;6 900;55 200
+06/01/2025;YOP-C037;Boutique;Farine de ble 50kg;4;24 000;96 000
+06/01/2025;YOP-C016;Maquis;Lessive 1kg x10;5;9 500;47 500
+06/01/2025;YOP-C017;Supermarche;Tomate concentree 400g x24;15;12 000;180 000
+06/01/2025;YOP-C012;Maquis;Soda cola 33cl x24;5;9 600;48 000
+06/01/2025;YOP-C033;Grossiste;Malt sans alcool 33cl x24;16;10 800;172 800
+06/01/2025;YOP-C027;Hotel;Biere blonde 65cl x12;4;7 800;31 200
+06/01/2025;YOP-C000;Boutique;Riz parfume 25kg;5;17 500;87 500
+06/01/2025;YOP-C001;Supermarche;Spaghetti 500g x20;3;8 000;24 000
+06/01/2025;YOP-C001;Supermarche;Lessive 1kg x10;9;9 500;85 500
+06/01/2025;YOP-C004;Boutique;Malt sans alcool 33cl x24;4;10 800;43 200
+06/01/2025;YOP-C053;Boutique;Lait concentre sucre x48;2;19 200;38 400
+06/01/2025;YOP-C033;Grossiste;Cafe soluble 200g x12;16;21 600;345 600
+07/01/2025;YOP-C024;Boutique;Biere blonde 65cl x12;3;7 800;23 400
+07/01/2025;YOP-C034;Boutique;Cafe soluble 200g x12;5;21 600;108 000
+07/01/2025;YOP-C049;Grossiste;Spaghetti 500g x20;16;8 000;128 000
+07/01/2025;YOP-C000;Boutique;Sucre en poudre 1kg x10;1;7 000;7 000
+07/01/2025;YOP-C047;Boutique;Huile vegetale 5L;4;6 900;27 600
+07/01/2025;YOP-C010;Boutique;Farine de ble 50kg;1;24 000;24 000
+07/01/2025;YOP-C035;Boutique;Savon de menage x72;2;14 400;28 800
+07/01/2025;YOP-C018;Hotel;Farine de ble 50kg;5;24 000;120 000
+07/01/2025;YOP-C043;Supermarche;Soda orange 33cl x24;6;9 600;57 600
+07/01/2025;YOP-C017;Supermarche;Tomate concentree 400g x24;6;12 000;72 000
+07/01/2025;YOP-C031;Boutique;Malt sans alcool 33cl x24;3;10 800;32 400
+08/01/2025;YOP-C044;Grossiste;Eau minerale 1,5L x6;-12;2 400;-28 800
+08/01/2025;YOP-C035;Boutique;Lait concentre sucre x48;-1;19 200;-19 200
+08/01/2025;YOP-C032;Boutique;Soda orange 33cl x24;1;9 600;9 600
+08/01/2025;YOP-C025;Maquis;Savon de menage x72;1;14 400;14 400
+08/01/2025;YOP-C038;Grossiste;Savon de menage x72;40;14 400;576 000
+08/01/2025;YOP-C051;Maquis;Tomate concentree 400g x24;2;12 000;24 000
+08/01/2025;YOP-C045;Maquis;Huile vegetale 5L;4;6 900;27 600
+08/01/2025;YOP-C019;Supermarche;Riz parfume 25kg;12;17 500;210 000
+08/01/2025;YOP-C043;Supermarche;Riz parfume 25kg;12;17 500;210 000
+08/01/2025;YOP-C028;Grossiste;Savon de menage x72;16;14 400;230 400
+08/01/2025;YOP-C049;Grossiste;Huile vegetale 5L;8;6 900;55 200
+08/01/2025;YOP-C050;Supermarche;Tomate concentree 400g x24;12;12 000;144 000
+08/01/2025;YOP-C016;Maquis;Sucre en poudre 1kg x10;5;7 000;35 000
+08/01/2025;YOP-C030;Supermarche;Eau minerale 1,5L x6;3;2 400;7 200
+09/01/2025;YOP-C007;Boutique;Savon de menage x72;3;14 400;43 200
+09/01/2025;YOP-C038;Grossiste;Huile vegetale 5L;40;6 900;276 000
+09/01/2025;YOP-C029;Boutique;Soda orange 33cl x24;4;9 600;38 400
+09/01/2025;YOP-C002;Maquis;Soda cola 33cl x24;5;9 600;48 000
+09/01/2025;YOP-C037;Boutique;Lait concentre sucre x48;5;19 200;96 000
+09/01/2025;YOP-C003;Boutique;Biere blonde 65cl x12;1;7 800;7 800
+09/01/2025;YOP-C005;Grossiste;Cafe soluble 200g x12;24;21 600;518 400
+09/01/2025;YOP-C052;Boutique;Jus d'ananas 1L x12;1;13 200;13 200
+09/01/2025;YOP-C053;Boutique;Cafe soluble 200g x12;4;21 600;86 400
+09/01/2025;YOP-C025;Maquis;Soda cola 33cl x24;5;9 600;48 000
+09/01/2025;YOP-C034;Boutique;Biere blonde 65cl x12;4;7 800;31 200
+10/01/2025;YOP-C038;Grossiste;Jus d'ananas 1L x12;32;13 200;422 400
+10/01/2025;YOP-C052;Boutique;Lessive 1kg x10;2;9 500;19 000
+10/01/2025;YOP-C010;Boutique;Savon de menage x72;3;14 400;43 200
+10/01/2025;YOP-C042;Boutique;Riz parfume 25kg;4;17 500;70 000
+10/01/2025;YOP-C010;Boutique;Biere blonde 65cl x12;5;7 800;39 000
+10/01/2025;YOP-C039;Boutique;Farine de ble 50kg;3;24 000;72 000
+10/01/2025;YOP-C056;Boutique;Tomate concentree 400g x24;3;12 000;36 000
+10/01/2025;YOP-C013;Boutique;Eau minerale 1,5L x6;1;2 400;2 400
+10/01/2025;YOP-C053;Boutique;Malt sans alcool 33cl x24;2;10 800;21 600
+10/01/2025;YOP-C051;Maquis;Eau minerale 1,5L x6;3;2 400;7 200
+10/01/2025;YOP-C056;Boutique;Spaghetti 500g x20;2;8 000;16 000
+10/01/2025;YOP-C024;Boutique;Farine de ble 50kg;4;24 000;96 000
+10/01/2025;YOP-C053;Boutique;Sucre en poudre 1kg x10;2;7 000;14 000
+10/01/2025;YOP-C015;Hotel;Farine de ble 50kg;1;24 000;24 000
+10/01/2025;YOP-C029;Boutique;Farine de ble 50kg;2;24 000;48 000
+10/01/2025;YOP-C013;Boutique;Lessive 1kg x10;2;9 500;19 000
+11/01/2025;YOP-C015;Hotel;Sucre en poudre 1kg x10;5;7 000;35 000
+11/01/2025;YOP-C040;Boutique;Soda cola 33cl x24;4;9 600;38 400
+11/01/2025;YOP-C045;Maquis;Sucre en poudre 1kg x10;1;7 000;7 000
+11/01/2025;YOP-C045;Maquis;Sucre en poudre 1kg x10;4;7 000;28 000
+11/01/2025;YOP-C050;Supermarche;Sucre en poudre 1kg x10;15;7 000;105 000
+11/01/2025;YOP-C057;Boutique;Biere blonde 65cl x12;3;7 800;23 400
+11/01/2025;YOP-C058;Boutique;Soda cola 33cl x24;4;9 600;38 400
+11/01/2025;YOP-C033;Grossiste;Tomate concentree 400g x24;32;12 000;384 000
+12/01/2025;YOP-C008;Grossiste;Biere blonde 65cl x12;40;7 800;312 000
+12/01/2025;YOP-C002;Maquis;Lait concentre sucre x48;1;19 200;19 200
+12/01/2025;YOP-C019;Supermarche;Savon de menage x72;6;14 400;86 400
+12/01/2025;YOP-C014;Boutique;Lessive 1kg x10;1;9 500;9 500
+12/01/2025;YOP-C007;Boutique;Soda cola 33cl x24;3;9 600;28 800
+12/01/2025;YOP-C041;Boutique;Spaghetti 500g x20;5;8 000;40 000
+12/01/2025;YOP-C018;Hotel;Soda orange 33cl x24;5;9 600;48 000
+12/01/2025;YOP-C042;Boutique;Riz parfume 25kg;2;17 500;35 000
+13/01/2025;YOP-C029;Boutique;Malt sans alcool 33cl x24;4;10 800;43 200
+13/01/2025;YOP-C027;Hotel;Farine de ble 50kg;5;24 000;120 000
+13/01/2025;YOP-C036;Maquis;Jus d'ananas 1L x12;2;13 200;26 400
+13/01/2025;YOP-C001;Supermarche;Cafe soluble 200g x12;15;21 600;324 000
+13/01/2025;YOP-C010;Boutique;Farine de ble 50kg;1;24 000;24 000
+13/01/2025;YOP-C058;Boutique;Biere blonde 65cl x12;-2;7 800;-15 600
+13/01/2025;YOP-C017;Supermarche;Lait concentre sucre x48;6;19 200;115 200
+13/01/2025;YOP-C026;Boutique;Eau minerale 1,5L x6;2;2 400;4 800
+13/01/2025;YOP-C020;Grossiste;Soda cola 33cl x24;24;9 600;230 400
+13/01/2025;YOP-C043;Supermarche;Lessive 1kg x10;15;9 500;142 500
+13/01/2025;YOP-C005;Grossiste;Jus d'ananas 1L x12;24;13 200;316 800
+13/01/2025;YOP-C051;Maquis;Jus d'ananas 1L x12;3;13 200;39 600
+13/01/2025;YOP-C058;Boutique;Huile vegetale 5L;1;6 900;6 900
+13/01/2025;YOP-C003;Boutique;Eau minerale 1,5L x6;3;2 400;7 200
+14/01/2025;YOP-C002;Maquis;Spaghetti 500g x20;5;8 000;40 000
+14/01/2025;YOP-C015;Hotel;Sucre en poudre 1kg x10;1;7 000;7 000
+14/01/2025;YOP-C011;Supermarche;Jus d'ananas 1L x12;12;13 200;158 400
+14/01/2025;YOP-C038;Grossiste;Tomate concentree 400g x24;24;12 000;288 000
+14/01/2025;YOP-C034;Boutique;Savon de menage x72;5;14 400;72 000
+14/01/2025;YOP-C006;Boutique;Jus d'ananas 1L x12;1;13 200;13 200
+14/01/2025;YOP-C031;Boutique;Huile vegetale 5L;4;6 900;27 600
+14/01/2025;YOP-C006;Boutique;Savon de menage x72;3;14 400;43 200
+14/01/2025;YOP-C022;Supermarche;Biere blonde 65cl x12;6;7 800;46 800
+15/01/2025;YOP-C059;Boutique;Farine de ble 50kg;2;24 000;48 000
+15/01/2025;YOP-C006;Boutique;Lait concentre sucre x48;1;19 200;19 200
+15/01/2025;YOP-C009;Maquis;Jus d'ananas 1L x12;1;13 200;13 200
+15/01/2025;YOP-C043;Supermarche;Huile vegetale 5L;12;6 900;82 800
+15/01/2025;YOP-C054;Hotel;Spaghetti 500g x20;-2;8 000;-16 000
+15/01/2025;YOP-C001;Supermarche;Jus d'ananas 1L x12;6;13 200;79 200
+15/01/2025;YOP-C019;Supermarche;Tomate concentree 400g x24;3;12 000;36 000
+15/01/2025;YOP-C043;Supermarche;Soda orange 33cl x24;9;9 600;86 400
+15/01/2025;YOP-C019;Supermarche;Spaghetti 500g x20;3;8 000;24 000
+15/01/2025;YOP-C023;Supermarche;Cafe soluble 200g x12;15;21 600;324 000
+15/01/2025;YOP-C014;Boutique;Tomate concentree 400g x24;3;12 000;36 000
+15/01/2025;YOP-C033;Grossiste;Riz parfume 25kg;40;17 500;700 000
+15/01/2025;YOP-C017;Supermarche;Jus d'ananas 1L x12;12;13 200;158 400
+16/01/2025;YOP-C033;Grossiste;Lessive 1kg x10;8;9 500;76 000
+16/01/2025;YOP-C027;Hotel;Spaghetti 500g x20;2;8 000;16 000
+16/01/2025;YOP-C037;Boutique;Riz parfume 25kg;4;17 500;70 000
+16/01/2025;YOP-C057;Boutique;Eau minerale 1,5L x6;5;2 400;12 000
+16/01/2025;YOP-C024;Boutique;Riz parfume 25kg;1;17 500;17 500
+16/01/2025;YOP-C009;Maquis;Lait concentre sucre x48;4;19 200;76 800
+16/01/2025;YOP-C019;Supermarche;Savon de menage x72;6;14 400;86 400
+16/01/2025;YOP-C037;Boutique;Biere blonde 65cl x12;3;7 800;23 400
+17/01/2025;YOP-C025;Maquis;Riz parfume 25kg;2;17 500;35 000
+17/01/2025;YOP-C054;Hotel;Soda orange 33cl x24;3;9 600;28 800
+17/01/2025;YOP-C003;Boutique;Jus d'ananas 1L x12;4;13 200;52 800
+17/01/2025;YOP-C059;Boutique;Sucre en poudre 1kg x10;1;7 000;7 000
+17/01/2025;YOP-C013;Boutique;Soda cola 33cl x24;2;9 600;19 200
+17/01/2025;YOP-C008;Grossiste;Sucre en poudre 1kg x10;24;7 000;168 000
+17/01/2025;YOP-C059;Boutique;Eau minerale 1,5L x6;1;2 400;2 400
+17/01/2025;YOP-C003;Boutique;Lessive 1kg x10;4;9 500;38 000
+18/01/2025;YOP-C030;Supermarche;Malt sans alcool 33cl x24;9;10 800;97 200
+18/01/2025;YOP-C016;Maquis;Jus d'ananas 1L x12;2;13 200;26 400
+18/01/2025;YOP-C039;Boutique;Tomate concentree 400g x24;3;12 000;36 000
+18/01/2025;YOP-C037;Boutique;Spaghetti 500g x20;5;8 000;40 000
+18/01/2025;YOP-C016;Maquis;Lait concentre sucre x48;2;19 200;38 400
+18/01/2025;YOP-C047;Boutique;Lait concentre sucre x48;3;19 200;57 600
+18/01/2025;YOP-C005;Grossiste;Soda cola 33cl x24;-16;9 600;-153 600
+18/01/2025;YOP-C007;Boutique;Cafe soluble 200g x12;2;21 600;43 200
+19/01/2025;YOP-C059;Boutique;Tomate concentree 400g x24;4;12 000;48 000
+19/01/2025;YOP-C030;Supermarche;Farine de ble 50kg;6;24 000;144 000
+19/01/2025;YOP-C009;Maquis;Savon de menage x72;2;14 400;28 800
+19/01/2025;YOP-C033;Grossiste;Eau minerale 1,5L x6;8;2 400;19 200
+19/01/2025;YOP-C001;Supermarche;Farine de ble 50kg;12;24 000;288 000
+19/01/2025;YOP-C040;Boutique;Malt sans alcool 33cl x24;3;10 800;32 400
+19/01/2025;YOP-C054;Hotel;Biere blonde 65cl x12;1;7 800;7 800
+19/01/2025;YOP-C059;Boutique;Riz parfume 25kg;5;17 500;87 500
+19/01/2025;YOP-C038;Grossiste;Biere blonde 65cl x12;40;7 800;312 000
+19/01/2025;YOP-C038;Grossiste;Sucre en poudre 1kg x10;40;7 000;280 000
+20/01/2025;YOP-C026;Boutique;Soda orange 33cl x24;4;9 600;38 400
+20/01/2025;YOP-C051;Maquis;Malt sans alcool 33cl x24;3;10 800;32 400
+20/01/2025;YOP-C013;Boutique;Jus d'ananas 1L x12;3;13 200;39 600
+20/01/2025;YOP-C007;Boutique;Riz parfume 25kg;3;17 500;52 500
+20/01/2025;YOP-C013;Boutique;Soda cola 33cl x24;5;9 600;48 000
+20/01/2025;YOP-C042;Boutique;Lait concentre sucre x48;-1;19 200;-19 200
+20/01/2025;YOP-C012;Maquis;Huile vegetale 5L;2;6 900;13 800
+20/01/2025;YOP-C010;Boutique;Soda orange 33cl x24;2;9 600;19 200
+20/01/2025;YOP-C013;Boutique;Soda cola 33cl x24;3;9 600;28 800
+20/01/2025;YOP-C052;Boutique;Soda cola 33cl x24;3;9 600;28 800
+21/01/2025;YOP-C026;Boutique;Tomate concentree 400g x24;5;12 000;60 000
+21/01/2025;YOP-C036;Maquis;Soda cola 33cl x24;1;9 600;9 600
+21/01/2025;YOP-C026;Boutique;Eau minerale 1,5L x6;3;2 400;7 200
+21/01/2025;YOP-C035;Boutique;Cafe soluble 200g x12;2;21 600;43 200
+21/01/2025;YOP-C001;Supermarche;Farine de ble 50kg;6;24 000;144 000
+21/01/2025;YOP-C049;Grossiste;Eau minerale 1,5L x6;24;2 400;57 600
+21/01/2025;YOP-C029;Boutique;Lait concentre sucre x48;4;19 200;76 800
+21/01/2025;YOP-C030;Supermarche;Tomate concentree 400g x24;12;12 000;144 000
+21/01/2025;YOP-C047;Boutique;Spaghetti 500g x20;1;8 000;8 000
+21/01/2025;YOP-C049;Grossiste;Tomate concentree 400g x24;40;12 000;480 000
+21/01/2025;YOP-C026;Boutique;Lait concentre sucre x48;5;19 200;96 000
+21/01/2025;YOP-C028;Grossiste;Soda cola 33cl x24;40;9 600;384 000
+22/01/2025;YOP-C005;Grossiste;Spaghetti 500g x20;8;8 000;64 000
+22/01/2025;YOP-C051;Maquis;Savon de menage x72;2;14 400;28 800
+22/01/2025;YOP-C058;Boutique;Sucre en poudre 1kg x10;4;7 000;28 000
+22/01/2025;YOP-C047;Boutique;Malt sans alcool 33cl x24;5;10 800;54 000
+22/01/2025;YOP-C017;Supermarche;Biere blonde 65cl x12;15;7 800;117 000
+22/01/2025;YOP-C042;Boutique;Spaghetti 500g x20;5;8 000;40 000
+22/01/2025;YOP-C020;Grossiste;Biere blonde 65cl x12;24;7 800;187 200
+22/01/2025;YOP-C012;Maquis;Lait concentre sucre x48;4;19 200;76 800
+22/01/2025;YOP-C025;Maquis;Jus d'ananas 1L x12;3;13 200;39 600
+22/01/2025;YOP-C048;Boutique;Soda orange 33cl x24;3;9 600;28 800
+22/01/2025;YOP-C050;Supermarche;Huile vegetale 5L;15;6 900;103 500
+22/01/2025;YOP-C032;Boutique;Malt sans alcool 33cl x24;2;10 800;21 600
+22/01/2025;YOP-C037;Boutique;Savon de menage x72;1;14 400;14 400
+23/01/2025;YOP-C019;Supermarche;Riz parfume 25kg;15;17 500;262 500
+23/01/2025;YOP-C048;Boutique;Tomate concentree 400g x24;1;12 000;12 000
+23/01/2025;YOP-C031;Boutique;Lait concentre sucre x48;2;19 200;38 400
+23/01/2025;YOP-C026;Boutique;Cafe soluble 200g x12;5;21 600;108 000
+23/01/2025;YOP-C027;Hotel;Cafe soluble 200g x12;3;21 600;64 800
+23/01/2025;YOP-C007;Boutique;Malt sans alcool 33cl x24;5;10 800;54 000
+23/01/2025;YOP-C026;Boutique;Spaghetti 500g x20;4;8 000;32 000
+23/01/2025;YOP-C023;Supermarche;Spaghetti 500g x20;12;8 000;96 000
+23/01/2025;YOP-C011;Supermarche;Malt sans alcool 33cl x24;15;10 800;162 000
+23/01/2025;YOP-C051;Maquis;Huile vegetale 5L;1;6 900;6 900
+24/01/2025;YOP-C046;Boutique;Lessive 1kg x10;3;9 500;28 500
+24/01/2025;YOP-C014;Boutique;Huile vegetale 5L;3;6 900;20 700
+24/01/2025;YOP-C009;Maquis;Farine de ble 50kg;5;24 000;120 000
+24/01/2025;YOP-C038;Grossiste;Eau minerale 1,5L x6;24;2 400;57 600
+24/01/2025;YOP-C038;Grossiste;Tomate concentree 400g x24;16;12 000;192 000
+24/01/2025;YOP-C026;Boutique;Riz parfume 25kg;4;17 500;70 000
+24/01/2025;YOP-C051;Maquis;Savon de menage x72;2;14 400;28 800
+24/01/2025;YOP-C031;Boutique;Soda cola 33cl x24;1;9 600;9 600
+24/01/2025;YOP-C010;Boutique;Soda cola 33cl x24;1;9 600;9 600
+24/01/2025;YOP-C048;Boutique;Eau minerale 1,5L x6;2;2 400;4 800
+24/01/2025;YOP-C009;Maquis;Spaghetti 500g x20;4;8 000;32 000
+24/01/2025;YOP-C055;Maquis;Biere blonde 65cl x12;-2;7 800;-15 600
+24/01/2025;YOP-C033;Grossiste;Jus d'ananas 1L x12;16;13 200;211 200
+24/01/2025;YOP-C029;Boutique;Spaghetti 500g x20;2;8 000;16 000
+24/01/2025;YOP-C032;Boutique;Spaghetti 500g x20;4;8 000;32 000
+25/01/2025;YOP-C050;Supermarche;Farine de ble 50kg;9;24 000;216 000
+25/01/2025;YOP-C015;Hotel;Cafe soluble 200g x12;3;21 600;64 800
+25/01/2025;YOP-C056;Boutique;Cafe soluble 200g x12;4;21 600;86 400
+25/01/2025;YOP-C025;Maquis;Lessive 1kg x10;5;9 500;47 500
+25/01/2025;YOP-C014;Boutique;Huile vegetale 5L;1;6 900;6 900
+25/01/2025;YOP-C047;Boutique;Jus d'ananas 1L x12;2;13 200;26 400
+25/01/2025;YOP-C006;Boutique;Riz parfume 25kg;5;17 500;87 500
+25/01/2025;YOP-C030;Supermarche;Lait concentre sucre x48;12;19 200;230 400
+26/01/2025;YOP-C006;Boutique;Biere blonde 65cl x12;2;7 800;15 600
+26/01/2025;YOP-C002;Maquis;Sucre en poudre 1kg x10;3;7 000;21 000
+26/01/2025;YOP-C013;Boutique;Soda orange 33cl x24;2;9 600;19 200
+26/01/2025;YOP-C049;Grossiste;Biere blonde 65cl x12;16;7 800;124 800
+26/01/2025;YOP-C041;Boutique;Malt sans alcool 33cl x24;-1;10 800;-10 800
+26/01/2025;YOP-C007;Boutique;Farine de ble 50kg;1;24 000;24 000
+26/01/2025;YOP-C038;Grossiste;Farine de ble 50kg;40;24 000;960 000
+26/01/2025;YOP-C037;Boutique;Sucre en poudre 1kg x10;5;7 000;35 000
+26/01/2025;YOP-C000;Boutique;Jus d'ananas 1L x12;5;13 200;66 000
+26/01/2025;YOP-C000;Boutique;Savon de menage x72;1;14 400;14 400
+26/01/2025;YOP-C037;Boutique;Biere blonde 65cl x12;2;7 800;15 600
+27/01/2025;YOP-C047;Boutique;Savon de menage x72;5;14 400;72 000
+27/01/2025;YOP-C021;Boutique;Malt sans alcool 33cl x24;1;10 800;10 800
+27/01/2025;YOP-C022;Supermarche;Jus d'ananas 1L x12;6;13 200;79 200
+27/01/2025;YOP-C034;Boutique;Biere blonde 65cl x12;1;7 800;7 800
+27/01/2025;YOP-C003;Boutique;Savon de menage x72;4;14 400;57 600
+27/01/2025;YOP-C029;Boutique;Savon de menage x72;2;14 400;28 800
+27/01/2025;YOP-C001;Supermarche;Tomate concentree 400g x24;9;12 000;108 000
+27/01/2025;YOP-C005;Grossiste;Lait concentre sucre x48;40;19 200;768 000
+27/01/2025;YOP-C043;Supermarche;Malt sans alcool 33cl x24;12;10 800;129 600
+27/01/2025;YOP-C049;Grossiste;Biere blonde 65cl x12;24;7 800;187 200
+27/01/2025;YOP-C042;Boutique;Riz parfume 25kg;4;17 500;70 000
+27/01/2025;YOP-C048;Boutique;Farine de ble 50kg;5;24 000;120 000
+27/01/2025;YOP-C021;Boutique;Tomate concentree 400g x24;2;12 000;24 000
+28/01/2025;YOP-C014;Boutique;Lait concentre sucre x48;3;19 200;57 600
+28/01/2025;YOP-C027;Hotel;Malt sans alcool 33cl x24;5;10 800;54 000
+28/01/2025;YOP-C023;Supermarche;Soda orange 33cl x24;6;9 600;57 600
+28/01/2025;YOP-C009;Maquis;Biere blonde 65cl x12;5;7 800;39 000
+28/01/2025;YOP-C008;Grossiste;Sucre en poudre 1kg x10;32;7 000;224 000
+28/01/2025;YOP-C008;Grossiste;Eau minerale 1,5L x6;24;2 400;57 600
+28/01/2025;YOP-C057;Boutique;Spaghetti 500g x20;1;8 000;8 000
+28/01/2025;YOP-C030;Supermarche;Tomate concentree 400g x24;6;12 000;72 000
+28/01/2025;YOP-C037;Boutique;Savon de menage x72;1;14 400;14 400
+28/01/2025;YOP-C059;Boutique;Malt sans alcool 33cl x24;5;10 800;54 000
+28/01/2025;YOP-C028;Grossiste;Riz parfume 25kg;8;17 500;140 000
+29/01/2025;YOP-C023;Supermarche;Malt sans alcool 33cl x24;9;10 800;97 200
+29/01/2025;YOP-C004;Boutique;Jus d'ananas 1L x12;5;13 200;66 000
+29/01/2025;YOP-C050;Supermarche;Lait concentre sucre x48;15;19 200;288 000
+29/01/2025;YOP-C042;Boutique;Spaghetti 500g x20;1;8 000;8 000
+29/01/2025;YOP-C011;Supermarche;Biere blonde 65cl x12;12;7 800;93 600
+29/01/2025;YOP-C048;Boutique;Sucre en poudre 1kg x10;4;7 000;28 000
+29/01/2025;YOP-C047;Boutique;Eau minerale 1,5L x6;3;2 400;7 200
+29/01/2025;YOP-C034;Boutique;Sucre en poudre 1kg x10;2;7 000;14 000
+29/01/2025;YOP-C034;Boutique;Spaghetti 500g x20;3;8 000;24 000
+29/01/2025;YOP-C039;Boutique;Spaghetti 500g x20;4;8 000;32 000
+29/01/2025;YOP-C011;Supermarche;Riz parfume 25kg;12;17 500;210 000
+29/01/2025;YOP-C051;Maquis;Jus d'ananas 1L x12;1;13 200;13 200
+29/01/2025;YOP-C047;Boutique;Spaghetti 500g x20;1;8 000;8 000
+29/01/2025;YOP-C059;Boutique;Cafe soluble 200g x12;2;21 600;43 200
+30/01/2025;YOP-C044;Grossiste;Savon de menage x72;24;14 400;345 600
+30/01/2025;YOP-C037;Boutique;Sucre en poudre 1kg x10;3;7 000;21 000
+30/01/2025;YOP-C049;Grossiste;Cafe soluble 200g x12;8;21 600;172 800
+30/01/2025;YOP-C028;Grossiste;Farine de ble 50kg;32;24 000;768 000
+30/01/2025;YOP-C054;Hotel;Eau minerale 1,5L x6;3;2 400;7 200
+30/01/2025;YOP-C051;Maquis;Riz parfume 25kg;-1;17 500;-17 500
+30/01/2025;YOP-C026;Boutique;Riz parfume 25kg;3;17 500;52 500
+30/01/2025;YOP-C040;Boutique;Sucre en poudre 1kg x10;1;7 000;7 000
+30/01/2025;YOP-C044;Grossiste;Jus d'ananas 1L x12;-4;13 200;-52 800
+30/01/2025;YOP-C037;Boutique;Jus d'ananas 1L x12;2;13 200;26 400
+30/01/2025;YOP-C039;Boutique;Eau minerale 1,5L x6;4;2 400;9 600
+30/01/2025;YOP-C042;Boutique;Riz parfume 25kg;-1;17 500;-17 500
+30/01/2025;YOP-C020;Grossiste;Jus d'ananas 1L x12;24;13 200;316 800
+30/01/2025;YOP-C027;Hotel;Biere blonde 65cl x12;5;7 800;39 000
+31/01/2025;YOP-C009;Maquis;Farine de ble 50kg;2;24 000;48 000
+31/01/2025;YOP-C017;Supermarche;Biere blonde 65cl x12;15;7 800;117 000
+31/01/2025;YOP-C011;Supermarche;Malt sans alcool 33cl x24;15;10 800;162 000
+31/01/2025;YOP-C006;Boutique;Tomate concentree 400g x24;1;12 000;12 000
+31/01/2025;YOP-C001;Supermarche;Lessive 1kg x10;6;9 500;57 000
+31/01/2025;YOP-C047;Boutique;Farine de ble 50kg;5;24 000;120 000
+31/01/2025;YOP-C001;Supermarche;Lait concentre sucre x48;15;19 200;288 000
+31/01/2025;YOP-C025;Maquis;Lessive 1kg x10;4;9 500;38 000
+31/01/2025;YOP-C034;Boutique;Huile vegetale 5L;4;6 900;27 600
+31/01/2025;YOP-C009;Maquis;Spaghetti 500g x20;4;8 000;32 000
+31/01/2025;YOP-C001;Supermarche;Cafe soluble 200g x12;9;21 600;194 400
+31/01/2025;YOP-C025;Maquis;Tomate concentree 400g x24;4;12 000;48 000
+31/01/2025;YOP-C048;Boutique;Soda orange 33cl x24;2;9 600;19 200
+31/01/2025;YOP-C033;Grossiste;Sucre en poudre 1kg x10;8;7 000;56 000
+31/01/2025;YOP-C007;Boutique;Eau minerale 1,5L x6;5;2 400;12 000
+31/01/2025;YOP-C025;Maquis;Lait concentre sucre x48;1;19 200;19 200
+31/01/2025;YOP-C025;Maquis;Spaghetti 500g x20;3;8 000;24 000

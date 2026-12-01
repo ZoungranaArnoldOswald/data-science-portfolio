@@ -1,0 +1,45 @@
+# How to read each depot's export. Adding a depot = adding a block here, no code change.
+# columns: maps the depot's own header -> standard name.
+
+[depots.YOP]
+pattern = "ventes_YOP_*.csv"
+sep = ";"
+encoding = "utf-8"
+date_format = "%d/%m/%Y"
+columns = { "Date" = "date", "Client" = "client", "Canal" = "canal", "Article" = "produit", "Qté" = "quantite", "PU" = "prix_unitaire" }
+
+[depots.TRE]
+pattern = "VENTES TREICHVILLE *.xlsx"
+header_row = 2            # two title rows above the header (0-based)
+columns = { "DATE VENTE" = "date", "CODE CLIENT" = "client", "CANAL" = "canal", "PRODUIT" = "produit", "QUANTITE" = "quantite", "PRIX UNITAIRE" = "prix_unitaire" }
+
+[depots.BKE]
+pattern = "bke_sales_*.csv"
+sep = ","
+encoding = "utf-8"
+date_format = "%Y-%m-%d"
+columns = { "date" = "date", "client_id" = "client", "channel" = "canal", "product" = "produit", "qty" = "quantite", "unit_price" = "prix_unitaire" }
+
+[depots.YAM]
+pattern = "Yamoussoukro_*.xlsx"
+date_format = "french_text"
+columns = { "Date de vente" = "date", "Client" = "client", "Canal" = "canal", "Désignation" = "produit", "Quantité" = "quantite", "Prix" = "prix_unitaire" }
+
+[depots.SPE]
+pattern = "SPE_*.csv"
+sep = ";"
+encoding = "utf-8"
+date_format = "%d/%m/%Y"
+returns_column = "Type"   # rows marked RETOUR are returns: quantity becomes negative
+columns = { "Date" = "date", "Client" = "client", "Canal" = "canal", "Produit" = "produit", "Quantite" = "quantite", "PU" = "prix_unitaire" }
+
+[depots.KHG]
+pattern = "korhogo_*.csv"
+sep = ";"
+encoding = "latin-1"
+date_format = "%d/%m/%Y"
+columns = { "Date" = "date", "Client" = "client", "Canal" = "canal", "Désignation article" = "produit", "Quantité" = "quantite", "Prix unitaire" = "prix_unitaire" }
+
+[rules]
+product_match_cutoff = 0.85   # fuzzy-match score needed to accept a product name
+outlier_factor = 10           # flag quantities above 10x the product's median

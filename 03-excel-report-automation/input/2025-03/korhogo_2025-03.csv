@@ -1,0 +1,115 @@
+Date;Client;Canal;Désignation article;Quantité;Prix unitaire
+01/03/2025;KHG-C051;Maquis;Lessive 1kg x10;1,0;9500
+01/03/2025;KHG-C049;Boutique;Huile vegetale 5L;1,0;6900
+02/03/2025;KHG-C016;Boutique;Tomate concentree 400g x24;3,0;12000
+02/03/2025;KHG-C026;Boutique;Jus d'ananas 1L x12;1,0;13200
+02/03/2025;KHG-C054;Maquis;Soda orange 33cl x24;1,0;9600
+03/03/2025;KHG-C034;Supermarche;Huile vegetale 5L;-4,0;6900
+03/03/2025;KHG-C013;Grossiste;Jus d'ananas 1L x12;32,0;13200
+03/03/2025;KHG-C047;Boutique;Tomate concentree 400g x24;1,0;12000
+03/03/2025;KHG-C051;Maquis;Savon de menage x72;3,0;14400
+03/03/2025;KHG-C038;Boutique;Riz parfume 25kg;2,0;17500
+03/03/2025;KHG-C056;Maquis;Riz parfume 25kg;4,0;17500
+04/03/2025;KHG-C052;Boutique;Lessive 1kg x10;4,0;9500
+05/03/2025;KHG-C039;Maquis;Soda orange 33cl x24;5,0;9600
+05/03/2025;KHG-C055;Boutique;Soda orange 33cl x24;3,0;9600
+05/03/2025;KHG-C000;Boutique;Jus d'ananas 1L x12;4,0;13200
+05/03/2025;KHG-C036;Maquis;Lessive 1kg x10;3,0;9500
+05/03/2025;KHG-C044;Grossiste;Sucre en poudre 1kg x10;40,0;7000
+05/03/2025;KHG-C002;Boutique;Cafe soluble 200g x12;3,0;21600
+05/03/2025;KHG-C025;Grossiste;Malt sans alcool 33cl x24;16,0;10800
+05/03/2025;KHG-C041;Boutique;Soda cola 33cl x24;-1,0;9600
+05/03/2025;KHG-C058;Boutique;Biere blonde 65cl x12;2,0;7800
+05/03/2025;KHG-C021;Boutique;Tomate concentree 400g x24;4,0;12000
+06/03/2025;KHG-C053;Supermarche;Soda cola 33cl x24;6,0;9600
+06/03/2025;KHG-C015;Hotel;Farine de ble 50kg;2,0;24000
+06/03/2025;KHG-C055;Boutique;Soda cola 33cl x24;4,0;9600
+07/03/2025;KHG-C011;Maquis;Lait concentre sucre x48;3,0;19200
+07/03/2025;KHG-C027;Boutique;Spaghetti 500g x20;3,0;8000
+07/03/2025;KHG-C025;Grossiste;Farine de ble 50kg;40,0;24000
+08/03/2025;KHG-C039;Maquis;Biere blonde 65cl x12;5,0;7800
+08/03/2025;KHG-C032;Boutique;Spaghetti 500g x20;5,0;8000
+08/03/2025;KHG-C006;Boutique;Sucre en poudre 1kg x10;1,0;7000
+08/03/2025;KHG-C002;Boutique;Soda cola 33cl x24;1,0;9600
+09/03/2025;KHG-C007;Boutique;Sucre en poudre 1kg x10;5,0;7000
+09/03/2025;KHG-C015;Hotel;Savon de menage x72;1,0;14400
+09/03/2025;KHG-C011;Maquis;Cafe soluble 200g x12;3,0;21600
+09/03/2025;KHG-C001;Hotel;Cafe soluble 200g x12;5,0;21600
+09/03/2025;KHG-C037;Grossiste;Soda orange 33cl x24;16,0;9600
+10/03/2025;KHG-C011;Maquis;Riz parfume 25kg;3,0;17500
+10/03/2025;KHG-C009;Boutique;Savon de menage x72;2,0;14400
+11/03/2025;KHG-C011;Maquis;Savon de menage x72;1,0;14400
+11/03/2025;KHG-C046;Grossiste;Riz parfume 25kg;8,0;17500
+12/03/2025;KHG-C047;Boutique;Lait concentre sucre x48;1,0;19200
+12/03/2025;KHG-C057;Boutique;Spaghetti 500g x20;2,0;8000
+12/03/2025;KHG-C051;Maquis;Riz parfume 25kg;1,0;17500
+13/03/2025;KHG-C015;Hotel;Eau minerale 1,5L x6;4,0;2400
+13/03/2025;KHG-C010;Boutique;Lait concentre sucre x48;3,0;19200
+13/03/2025;KHG-C054;Maquis;Biere blonde 65cl x12;4,0;7800
+13/03/2025;KHG-C037;Grossiste;Malt sans alcool 33cl x24;32,0;10800
+14/03/2025;KHG-C013;Grossiste;Lait concentre sucre x48;16,0;19200
+14/03/2025;KHG-C002;Boutique;Cafe soluble 200g x12;2,0;21600
+14/03/2025;KHG-C043;Maquis;Cafe soluble 200g x12;1,0;21600
+14/03/2025;KHG-C025;Grossiste;Lessive 1kg x10;16,0;9500
+15/03/2025;KHG-C008;Maquis;Lessive 1kg x10;1,0;9500
+15/03/2025;KHG-C005;Maquis;Soda cola 33cl x24;4,0;9600
+16/03/2025;KHG-C036;Maquis;Malt sans alcool 33cl x24;3,0;10800
+16/03/2025;KHG-C010;Boutique;Soda cola 33cl x24;2,0;9600
+16/03/2025;KHG-C049;Boutique;Spaghetti 500g x20;4,0;8000
+16/03/2025;KHG-C021;Boutique;Soda cola 33cl x24;2,0;9600
+17/03/2025;KHG-C006;Boutique;Jus d'ananas 1L x12;2,0;13200
+17/03/2025;KHG-C027;Boutique;Soda cola 33cl x24;3,0;9600
+18/03/2025;KHG-C010;Boutique;Tomate concentree 400g x24;5,0;12000
+18/03/2025;KHG-C043;Maquis;Lessive 1kg x10;4,0;9500
+18/03/2025;KHG-C016;Boutique;Soda cola 33cl x24;2,0;9600
+18/03/2025;KHG-C050;Boutique;Malt sans alcool 33cl x24;3,0;10800
+19/03/2025;KHG-C054;Maquis;Cafe soluble 200g x12;5,0;21600
+19/03/2025;KHG-C053;Supermarche;Lait concentre sucre x48;3,0;19200
+19/03/2025;KHG-C022;Boutique;Lait concentre sucre x48;-1,0;19200
+20/03/2025;KHG-C051;Maquis;Savon de menage x72;1,0;14400
+20/03/2025;KHG-C045;Hotel;Riz parfume 25kg;2,0;17500
+20/03/2025;KHG-C010;Boutique;Tomate concentree 400g x24;5,0;12000
+21/03/2025;KHG-C006;Boutique;Lait concentre sucre x48;5,0;19200
+21/03/2025;KHG-C002;Boutique;Biere blonde 65cl x12;5,0;7800
+22/03/2025;KHG-C010;Boutique;Biere blonde 65cl x12;4,0;7800
+22/03/2025;KHG-C039;Maquis;Jus d'ananas 1L x12;4,0;13200
+22/03/2025;KHG-C007;Boutique;Cafe soluble 200g x12;4,0;21600
+22/03/2025;KHG-C038;Boutique;Tomate concentree 400g x24;2,0;12000
+22/03/2025;KHG-C051;Maquis;Soda cola 33cl x24;2,0;9600
+22/03/2025;KHG-C026;Boutique;Lait concentre sucre x48;4,0;19200
+23/03/2025;KHG-C024;Supermarche;Lessive 1kg x10;9,0;9500
+23/03/2025;KHG-C056;Maquis;Biere blonde 65cl x12;1,0;7800
+23/03/2025;KHG-C025;Grossiste;Huile vegetale 5L;32,0;6900
+23/03/2025;KHG-C046;Grossiste;Spaghetti 500g x20;32,0;8000
+23/03/2025;KHG-C002;Boutique;Huile vegetale 5L;5,0;6900
+23/03/2025;KHG-C055;Boutique;Sucre en poudre 1kg x10;3,0;7000
+23/03/2025;KHG-C002;Boutique;Lait concentre sucre x48;1,0;19200
+23/03/2025;KHG-C024;Supermarche;Biere blonde 65cl x12;15,0;7800
+24/03/2025;KHG-C055;Boutique;Savon de menage x72;4,0;14400
+24/03/2025;KHG-C039;Maquis;Spaghetti 500g x20;5,0;8000
+25/03/2025;KHG-C054;Maquis;Biere blonde 65cl x12;3,0;7800
+25/03/2025;KHG-C020;Boutique;Spaghetti 500g x20;4,0;8000
+25/03/2025;KHG-C003;Boutique;Sucre en poudre 1kg x10;4,0;7000
+25/03/2025;KHG-C049;Boutique;Spaghetti 500g x20;1,0;8000
+25/03/2025;KHG-C005;Maquis;Lessive 1kg x10;2,0;9500
+25/03/2025;KHG-C019;Boutique;Lessive 1kg x10;4,0;9500
+25/03/2025;KHG-C059;Maquis;Spaghetti 500g x20;5,0;8000
+26/03/2025;KHG-C057;Boutique;Tomate concentree 400g x24;1,0;12000
+26/03/2025;KHG-C040;Boutique;Jus d'ananas 1L x12;3,0;13200
+26/03/2025;KHG-C005;Maquis;Huile vegetale 5L;4,0;6900
+26/03/2025;KHG-C030;Boutique;Soda cola 33cl x24;5,0;9600
+26/03/2025;KHG-C030;Boutique;Huile vegetale 5L;3,0;6900
+27/03/2025;KHG-C048;Boutique;Savon de menage x72;2,0;14400
+28/03/2025;KHG-C030;Boutique;Savon de menage x72;3,0;14400
+28/03/2025;KHG-C039;Maquis;Huile vegetale 5L;3,0;6900
+28/03/2025;KHG-C010;Boutique;Eau minerale 1,5L x6;-1,0;2400
+28/03/2025;KHG-C055;Boutique;Savon de menage x72;3,0;14400
+28/03/2025;KHG-C015;Hotel;Soda cola 33cl x24;1,0;9600
+29/03/2025;KHG-C051;Maquis;Lessive 1kg x10;3,0;9500
+29/03/2025;KHG-C020;Boutique;Spaghetti 500g x20;3,0;8000
+29/03/2025;KHG-C010;Boutique;Jus d'ananas 1L x12;1,0;13200
+30/03/2025;KHG-C015;Hotel;Tomate concentree 400g x24;4,0;12000
+30/03/2025;KHG-C059;Maquis;Malt sans alcool 33cl x24;2,0;10800
+30/03/2025;KHG-C044;Grossiste;Savon de menage x72;32,0;14400
+31/03/2025;KHG-C012;Supermarche;Spaghetti 500g x20;9,0;8000
+31/03/2025;KHG-C039;Maquis;Tomate concentree 400g x24;5,0;12000

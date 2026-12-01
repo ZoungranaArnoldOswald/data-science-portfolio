@@ -1,0 +1,10 @@
+depot,month,issue,rows
+BKE,2025-01,unknown_product,2
+YAM,2025-01,duplicate,7
+SPE,2025-01,missing_price,5
+BKE,2025-02,unknown_product,2
+YAM,2025-02,duplicate,7
+SPE,2025-02,missing_price,5
+BKE,2025-03,unknown_product,2
+YAM,2025-03,duplicate,8
+SPE,2025-03,missing_price,8

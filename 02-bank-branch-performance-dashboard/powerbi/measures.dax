@@ -1,0 +1,92 @@
+// =====================================================================
+// DAX measures - Power BI version of the same 8 KPIs
+// Model: Performance (fact, one row per RM per month) related to
+//        Managers[manager_id], Branches[branch_code] and a 'Date' table
+//        marked as date table (Date[Date] related to Performance[month]).
+// Stocks (balances) are semi-additive: read at the last month that has
+// data in the selected period (LASTNONBLANK), never summed over time.
+// Flows (income, new accounts) are summed over the period.
+// =====================================================================
+
+// ---------- 1. Customer deposits
+Deposits =
+CALCULATE ( SUM ( Performance[deposits] ), LASTNONBLANK ( 'Date'[Date], CALCULATE ( COUNTROWS ( Performance ) ) ) )
+
+// ---------- 2. Loans outstanding
+Loans =
+CALCULATE ( SUM ( Performance[loans] ), LASTNONBLANK ( 'Date'[Date], CALCULATE ( COUNTROWS ( Performance ) ) ) )
+
+// ---------- 3. Net banking income
+Net Banking Income = SUM ( Performance[net_banking_income] )
+
+// ---------- 4. New accounts opened
+New Accounts = SUM ( Performance[new_accounts] )
+
+// ---------- 5. Active customer rate
+Active Customer Rate =
+DIVIDE (
+    CALCULATE ( SUM ( Performance[active_customers] ), LASTNONBLANK ( 'Date'[Date], CALCULATE ( COUNTROWS ( Performance ) ) ) ),
+    CALCULATE ( SUM ( Performance[customers] ), LASTNONBLANK ( 'Date'[Date], CALCULATE ( COUNTROWS ( Performance ) ) ) )
+)
+
+// ---------- 6. NPL ratio
+NPL Amount =
+CALCULATE ( SUM ( Performance[npl_amount] ), LASTNONBLANK ( 'Date'[Date], CALCULATE ( COUNTROWS ( Performance ) ) ) )
+
+NPL Ratio = DIVIDE ( [NPL Amount], [Loans] )
+
+// ---------- 7. Cross-sell ratio
+Cross-sell Ratio =
+DIVIDE (
+    CALCULATE ( SUM ( Performance[products_held] ), LASTNONBLANK ( 'Date'[Date], CALCULATE ( COUNTROWS ( Performance ) ) ) ),
+    CALCULATE ( SUM ( Performance[customers] ), LASTNONBLANK ( 'Date'[Date], CALCULATE ( COUNTROWS ( Performance ) ) ) )
+)
+
+// ---------- 8. Target achievement (average of 4 objectives, each capped at 150%)
+Achievement Deposits =
+MIN ( DIVIDE ( [Deposits], CALCULATE ( SUM ( Performance[target_deposits] ), LASTNONBLANK ( 'Date'[Date], CALCULATE ( COUNTROWS ( Performance ) ) ) ) ), 1.5 )
+
+Achievement Loans =
+MIN ( DIVIDE ( [Loans], CALCULATE ( SUM ( Performance[target_loans] ), LASTNONBLANK ( 'Date'[Date], CALCULATE ( COUNTROWS ( Performance ) ) ) ) ), 1.5 )
+
+Achievement NBI =
+MIN ( DIVIDE ( [Net Banking Income], SUM ( Performance[target_net_banking_income] ) ), 1.5 )
+
+Achievement New Accounts =
+MIN ( DIVIDE ( [New Accounts], SUM ( Performance[target_new_accounts] ) ), 1.5 )
+
+Target Achievement =
+AVERAGEX (
+    { [Achievement Deposits], [Achievement Loans], [Achievement NBI], [Achievement New Accounts] },
+    [Value]
+)
+
+// ---------- comparisons used on the KPI cards
+NBI Last Year =
+CALCULATE ( [Net Banking Income], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+
+NBI vs Last Year % = DIVIDE ( [Net Banking Income] - [NBI Last Year], [NBI Last Year] )
+
+NPL Ratio Last Year =
+CALCULATE ( [NPL Ratio], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+
+NPL Change (pts) = ( [NPL Ratio] - [NPL Ratio Last Year] ) * 100
+
+// ---------- ranking an RM against peers of the same segment
+NBI Rank In Segment =
+RANKX (
+    FILTER ( ALLSELECTED ( Managers ), Managers[segment] = SELECTEDVALUE ( Managers[segment] ) ),
+    [Net Banking Income],
+    ,
+    DESC,
+    DENSE
+)
+
+// ---------- conditional formatting: traffic light for NPL (use with an icon, never colour alone)
+NPL Status =
+SWITCH (
+    TRUE (),
+    [NPL Ratio] <= 0.05, "On track",
+    [NPL Ratio] <= 0.08, "Watch",
+    "Action needed"
+)

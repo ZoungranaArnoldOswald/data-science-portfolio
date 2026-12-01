@@ -1,0 +1,230 @@
+Date;Type;Client;Canal;Produit;Quantite;PU
+01/03/2025;VENTE;SPE-C001;Boutique;Huile vegetale 5L;2;6900
+01/03/2025;VENTE;SPE-C026;Grossiste;Soda orange 33cl x24;24;9600
+01/03/2025;VENTE;SPE-C012;Grossiste;Biere blonde 65cl x12;24;7800
+01/03/2025;VENTE;SPE-C032;Maquis;Lessive 1kg x10;3;9500
+01/03/2025;VENTE;SPE-C037;Grossiste;Soda cola 33cl x24;16;9600
+02/03/2025;VENTE;SPE-C041;Grossiste;Cafe soluble 200g x12;8;21600
+02/03/2025;VENTE;SPE-C006;Boutique;Jus d'ananas 1L x12;2;13200
+02/03/2025;VENTE;SPE-C053;Grossiste;Eau minerale 1,5L x6;8;2400
+02/03/2025;VENTE;SPE-C005;Boutique;Lessive 1kg x10;4;9500
+02/03/2025;VENTE;SPE-C050;Maquis;Jus d'ananas 1L x12;3;13200
+02/03/2025;VENTE;SPE-C013;Boutique;Huile vegetale 5L;2;6900
+02/03/2025;VENTE;SPE-C023;Boutique;Malt sans alcool 33cl x24;5;10800
+02/03/2025;VENTE;SPE-C046;Boutique;Lessive 1kg x10;1;9500
+02/03/2025;VENTE;SPE-C001;Boutique;Cafe soluble 200g x12;3;21600
+02/03/2025;VENTE;SPE-C022;Boutique;Tomate concentree 400g x24;2;12000
+02/03/2025;VENTE;SPE-C030;Boutique;Tomate concentree 400g x24;4;12000
+02/03/2025;VENTE;SPE-C029;Boutique;Farine de ble 50kg;4;24000
+03/03/2025;VENTE;SPE-C018;Boutique;Soda orange 33cl x24;5;9600
+03/03/2025;VENTE;SPE-C015;Boutique;Huile vegetale 5L;4;6900
+03/03/2025;VENTE;SPE-C000;Boutique;Soda orange 33cl x24;3;9600
+03/03/2025;VENTE;SPE-C054;Grossiste;Farine de ble 50kg;16;24000
+03/03/2025;VENTE;SPE-C055;Hotel;Soda cola 33cl x24;4;9600
+03/03/2025;VENTE;SPE-C059;Boutique;Spaghetti 500g x20;2;8000
+03/03/2025;VENTE;SPE-C037;Grossiste;Malt sans alcool 33cl x24;40;
+03/03/2025;VENTE;SPE-C031;Boutique;Malt sans alcool 33cl x24;5;10800
+03/03/2025;VENTE;SPE-C035;Supermarche;Savon de menage x72;9;14400
+03/03/2025;VENTE;SPE-C023;Boutique;Sucre en poudre 1kg x10;3;
+04/03/2025;VENTE;SPE-C030;Boutique;Cafe soluble 200g x12;5;21600
+04/03/2025;VENTE;SPE-C044;Boutique;Lessive 1kg x10;4;9500
+04/03/2025;VENTE;SPE-C030;Boutique;Tomate concentree 400g x24;1;12000
+04/03/2025;VENTE;SPE-C021;Grossiste;Lait concentre sucre x48;40;19200
+05/03/2025;VENTE;SPE-C058;Boutique;Soda cola 33cl x24;2;9600
+05/03/2025;VENTE;SPE-C009;Grossiste;Farine de ble 50kg;16;24000
+05/03/2025;VENTE;SPE-C030;Boutique;Sucre en poudre 1kg x10;1;7000
+05/03/2025;VENTE;SPE-C039;Supermarche;Lait concentre sucre x48;15;19200
+05/03/2025;VENTE;SPE-C055;Hotel;Soda orange 33cl x24;2;9600
+05/03/2025;VENTE;SPE-C031;Boutique;Lessive 1kg x10;1;9500
+05/03/2025;VENTE;SPE-C027;Maquis;Eau minerale 1,5L x6;1;2400
+06/03/2025;VENTE;SPE-C045;Maquis;Jus d'ananas 1L x12;2;13200
+06/03/2025;VENTE;SPE-C044;Boutique;Riz parfume 25kg;2;17500
+06/03/2025;VENTE;SPE-C015;Boutique;Soda cola 33cl x24;4;9600
+06/03/2025;VENTE;SPE-C038;Boutique;Spaghetti 500g x20;5;8000
+06/03/2025;VENTE;SPE-C032;Maquis;Lessive 1kg x10;4;9500
+06/03/2025;VENTE;SPE-C028;Maquis;Lessive 1kg x10;5;9500
+06/03/2025;VENTE;SPE-C014;Maquis;Jus d'ananas 1L x12;1;13200
+07/03/2025;VENTE;SPE-C005;Boutique;Cafe soluble 200g x12;3;21600
+07/03/2025;VENTE;SPE-C012;Grossiste;Savon de menage x72;16;14400
+07/03/2025;VENTE;SPE-C040;Boutique;Savon de menage x72;2;14400
+08/03/2025;VENTE;SPE-C057;Supermarche;Spaghetti 500g x20;3;8000
+08/03/2025;VENTE;SPE-C005;Boutique;Tomate concentree 400g x24;3;12000
+08/03/2025;VENTE;SPE-C001;Boutique;Lessive 1kg x10;4;9500
+08/03/2025;VENTE;SPE-C033;Boutique;Lait concentre sucre x48;5;19200
+08/03/2025;VENTE;SPE-C010;Boutique;Farine de ble 50kg;5;24000
+08/03/2025;VENTE;SPE-C053;Grossiste;Spaghetti 500g x20;24;8000
+08/03/2025;VENTE;SPE-C048;Boutique;Biere blonde 65cl x12;1;7800
+09/03/2025;VENTE;SPE-C042;Supermarche;Soda cola 33cl x24;9;9600
+09/03/2025;VENTE;SPE-C050;Maquis;Malt sans alcool 33cl x24;5;10800
+09/03/2025;VENTE;SPE-C041;Grossiste;Huile vegetale 5L;32;6900
+09/03/2025;VENTE;SPE-C052;Grossiste;Jus d'ananas 1L x12;32;13200
+09/03/2025;VENTE;SPE-C012;Grossiste;Tomate concentree 400g x24;16;12000
+09/03/2025;VENTE;SPE-C056;Supermarche;Cafe soluble 200g x12;6;21600
+09/03/2025;VENTE;SPE-C057;Supermarche;Biere blonde 65cl x12;9;7800
+09/03/2025;VENTE;SPE-C056;Supermarche;Jus d'ananas 1L x12;6;13200
+09/03/2025;VENTE;SPE-C020;Hotel;Biere blonde 65cl x12;4;7800
+10/03/2025;VENTE;SPE-C056;Supermarche;Biere blonde 65cl x12;6;7800
+10/03/2025;VENTE;SPE-C013;Boutique;Malt sans alcool 33cl x24;4;10800
+10/03/2025;VENTE;SPE-C046;Boutique;Riz parfume 25kg;5;17500
+10/03/2025;VENTE;SPE-C056;Supermarche;Savon de menage x72;15;14400
+10/03/2025;VENTE;SPE-C044;Boutique;Sucre en poudre 1kg x10;3;7000
+10/03/2025;VENTE;SPE-C003;Maquis;Biere blonde 65cl x12;5;7800
+10/03/2025;VENTE;SPE-C051;Supermarche;Biere blonde 65cl x12;6;7800
+10/03/2025;VENTE;SPE-C020;Hotel;Spaghetti 500g x20;3;8000
+11/03/2025;VENTE;SPE-C015;Boutique;Riz parfume 25kg;3;17500
+11/03/2025;VENTE;SPE-C014;Maquis;Lessive 1kg x10;5;9500
+11/03/2025;VENTE;SPE-C041;Grossiste;Jus d'ananas 1L x12;24;
+11/03/2025;VENTE;SPE-C031;Boutique;Riz parfume 25kg;4;17500
+11/03/2025;VENTE;SPE-C030;Boutique;Riz parfume 25kg;3;17500
+11/03/2025;VENTE;SPE-C014;Maquis;Jus d'ananas 1L x12;1;13200
+11/03/2025;VENTE;SPE-C045;Maquis;Soda cola 33cl x24;1;9600
+11/03/2025;VENTE;SPE-C057;Supermarche;Lait concentre sucre x48;9;19200
+12/03/2025;VENTE;SPE-C012;Grossiste;Biere blonde 65cl x12;32;7800
+12/03/2025;VENTE;SPE-C034;Maquis;Riz parfume 25kg;4;17500
+12/03/2025;VENTE;SPE-C041;Grossiste;Cafe soluble 200g x12;16;21600
+12/03/2025;VENTE;SPE-C042;Supermarche;Spaghetti 500g x20;3;8000
+13/03/2025;VENTE;SPE-C000;Boutique;Soda orange 33cl x24;1;9600
+13/03/2025;VENTE;SPE-C042;Supermarche;Biere blonde 65cl x12;6;7800
+13/03/2025;VENTE;SPE-C012;Grossiste;Sucre en poudre 1kg x10;40;7000
+13/03/2025;VENTE;SPE-C036;Boutique;Sucre en poudre 1kg x10;1;7000
+13/03/2025;VENTE;SPE-C037;Grossiste;Lessive 1kg x10;16;9500
+13/03/2025;VENTE;SPE-C049;Boutique;Lessive 1kg x10;1;9500
+14/03/2025;VENTE;SPE-C035;Supermarche;Jus d'ananas 1L x12;6;13200
+14/03/2025;VENTE;SPE-C033;Boutique;Farine de ble 50kg;4;24000
+14/03/2025;VENTE;SPE-C023;Boutique;Malt sans alcool 33cl x24;4;10800
+14/03/2025;VENTE;SPE-C003;Maquis;Eau minerale 1,5L x6;5;2400
+14/03/2025;VENTE;SPE-C028;Maquis;Riz parfume 25kg;2;17500
+14/03/2025;VENTE;SPE-C053;Grossiste;Tomate concentree 400g x24;16;12000
+14/03/2025;VENTE;SPE-C038;Boutique;Savon de menage x72;5;14400
+14/03/2025;VENTE;SPE-C025;Grossiste;Soda orange 33cl x24;16;9600
+14/03/2025;VENTE;SPE-C027;Maquis;Lessive 1kg x10;4;9500
+14/03/2025;VENTE;SPE-C022;Boutique;Riz parfume 25kg;2;17500
+15/03/2025;VENTE;SPE-C056;Supermarche;Sucre en poudre 1kg x10;9;7000
+15/03/2025;VENTE;SPE-C058;Boutique;Farine de ble 50kg;5;24000
+15/03/2025;VENTE;SPE-C006;Boutique;Lessive 1kg x10;2;9500
+15/03/2025;VENTE;SPE-C052;Grossiste;Cafe soluble 200g x12;24;21600
+15/03/2025;VENTE;SPE-C045;Maquis;Lessive 1kg x10;2;9500
+15/03/2025;VENTE;SPE-C021;Grossiste;Biere blonde 65cl x12;8;7800
+15/03/2025;VENTE;SPE-C028;Maquis;Soda orange 33cl x24;5;9600
+15/03/2025;VENTE;SPE-C010;Boutique;Soda orange 33cl x24;3;9600
+16/03/2025;VENTE;SPE-C025;Grossiste;Huile vegetale 5L;8;6900
+16/03/2025;VENTE;SPE-C034;Maquis;Savon de menage x72;3;14400
+16/03/2025;VENTE;SPE-C036;Boutique;Eau minerale 1,5L x6;3;2400
+16/03/2025;VENTE;SPE-C014;Maquis;Jus d'ananas 1L x12;3;13200
+16/03/2025;VENTE;SPE-C028;Maquis;Soda cola 33cl x24;5;9600
+16/03/2025;VENTE;SPE-C027;Maquis;Biere blonde 65cl x12;4;7800
+16/03/2025;VENTE;SPE-C050;Maquis;Malt sans alcool 33cl x24;3;10800
+16/03/2025;VENTE;SPE-C006;Boutique;Huile vegetale 5L;4;6900
+16/03/2025;VENTE;SPE-C046;Boutique;Lessive 1kg x10;4;9500
+17/03/2025;VENTE;SPE-C032;Maquis;Spaghetti 500g x20;1;8000
+17/03/2025;VENTE;SPE-C026;Grossiste;Sucre en poudre 1kg x10;24;7000
+17/03/2025;VENTE;SPE-C025;Grossiste;Eau minerale 1,5L x6;16;2400
+17/03/2025;VENTE;SPE-C034;Maquis;Lait concentre sucre x48;5;19200
+17/03/2025;VENTE;SPE-C056;Supermarche;Farine de ble 50kg;15;
+17/03/2025;VENTE;SPE-C002;Boutique;Lessive 1kg x10;1;9500
+17/03/2025;VENTE;SPE-C008;Grossiste;Jus d'ananas 1L x12;16;13200
+17/03/2025;VENTE;SPE-C002;Boutique;Farine de ble 50kg;1;24000
+18/03/2025;VENTE;SPE-C039;Supermarche;Spaghetti 500g x20;15;8000
+18/03/2025;VENTE;SPE-C049;Boutique;Eau minerale 1,5L x6;1;2400
+18/03/2025;VENTE;SPE-C005;Boutique;Eau minerale 1,5L x6;2;2400
+18/03/2025;VENTE;SPE-C010;Boutique;Spaghetti 500g x20;5;8000
+18/03/2025;VENTE;SPE-C033;Boutique;Tomate concentree 400g x24;2;12000
+18/03/2025;VENTE;SPE-C050;Maquis;Malt sans alcool 33cl x24;3;10800
+18/03/2025;VENTE;SPE-C002;Boutique;Huile vegetale 5L;3;6900
+18/03/2025;RETOUR;SPE-C046;Boutique;Sucre en poudre 1kg x10;1;7000
+18/03/2025;VENTE;SPE-C045;Maquis;Riz parfume 25kg;2;17500
+18/03/2025;VENTE;SPE-C023;Boutique;Lessive 1kg x10;5;9500
+19/03/2025;VENTE;SPE-C030;Boutique;Huile vegetale 5L;3;
+19/03/2025;VENTE;SPE-C023;Boutique;Soda cola 33cl x24;3;9600
+19/03/2025;VENTE;SPE-C021;Grossiste;Spaghetti 500g x20;40;8000
+19/03/2025;VENTE;SPE-C038;Boutique;Spaghetti 500g x20;5;8000
+19/03/2025;RETOUR;SPE-C019;Maquis;Soda cola 33cl x24;1;9600
+19/03/2025;VENTE;SPE-C053;Grossiste;Huile vegetale 5L;8;6900
+20/03/2025;VENTE;SPE-C002;Boutique;Eau minerale 1,5L x6;1;2400
+20/03/2025;VENTE;SPE-C043;Boutique;Savon de menage x72;3;14400
+20/03/2025;VENTE;SPE-C001;Boutique;Spaghetti 500g x20;5;8000
+20/03/2025;VENTE;SPE-C052;Grossiste;Lait concentre sucre x48;24;19200
+20/03/2025;VENTE;SPE-C037;Grossiste;Malt sans alcool 33cl x24;40;10800
+20/03/2025;VENTE;SPE-C056;Supermarche;Eau minerale 1,5L x6;6;2400
+20/03/2025;VENTE;SPE-C037;Grossiste;Savon de menage x72;32;14400
+20/03/2025;VENTE;SPE-C005;Boutique;Malt sans alcool 33cl x24;2;10800
+20/03/2025;VENTE;SPE-C043;Boutique;Lait concentre sucre x48;1;19200
+20/03/2025;VENTE;SPE-C043;Boutique;Spaghetti 500g x20;1;8000
+20/03/2025;VENTE;SPE-C045;Maquis;Spaghetti 500g x20;5;8000
+21/03/2025;VENTE;SPE-C022;Boutique;Malt sans alcool 33cl x24;4;10800
+21/03/2025;VENTE;SPE-C004;Maquis;Tomate concentree 400g x24;3;12000
+21/03/2025;VENTE;SPE-C011;Grossiste;Soda orange 33cl x24;8;9600
+21/03/2025;VENTE;SPE-C013;Boutique;Sucre en poudre 1kg x10;5;7000
+21/03/2025;VENTE;SPE-C004;Maquis;Spaghetti 500g x20;2;8000
+21/03/2025;VENTE;SPE-C004;Maquis;Huile vegetale 5L;5;
+21/03/2025;VENTE;SPE-C009;Grossiste;Sucre en poudre 1kg x10;32;7000
+22/03/2025;VENTE;SPE-C056;Supermarche;Biere blonde 65cl x12;3;7800
+22/03/2025;VENTE;SPE-C013;Boutique;Huile vegetale 5L;1;6900
+22/03/2025;VENTE;SPE-C051;Supermarche;Lessive 1kg x10;15;
+22/03/2025;VENTE;SPE-C003;Maquis;Soda orange 33cl x24;1;9600
+22/03/2025;VENTE;SPE-C033;Boutique;Spaghetti 500g x20;3;8000
+22/03/2025;VENTE;SPE-C046;Boutique;Savon de menage x72;1;14400
+22/03/2025;VENTE;SPE-C003;Maquis;Riz parfume 25kg;2;17500
+23/03/2025;VENTE;SPE-C012;Grossiste;Farine de ble 50kg;8;24000
+23/03/2025;VENTE;SPE-C019;Maquis;Lait concentre sucre x48;2;19200
+23/03/2025;VENTE;SPE-C035;Supermarche;Lait concentre sucre x48;3;19200
+23/03/2025;VENTE;SPE-C019;Maquis;Tomate concentree 400g x24;4;12000
+23/03/2025;VENTE;SPE-C042;Supermarche;Farine de ble 50kg;15;24000
+24/03/2025;VENTE;SPE-C029;Boutique;Cafe soluble 200g x12;5;21600
+24/03/2025;VENTE;SPE-C020;Hotel;Jus d'ananas 1L x12;2;13200
+24/03/2025;VENTE;SPE-C036;Boutique;Cafe soluble 200g x12;5;21600
+24/03/2025;VENTE;SPE-C005;Boutique;Jus d'ananas 1L x12;5;13200
+25/03/2025;VENTE;SPE-C023;Boutique;Cafe soluble 200g x12;2;21600
+25/03/2025;VENTE;SPE-C023;Boutique;Lessive 1kg x10;1;9500
+25/03/2025;VENTE;SPE-C012;Grossiste;Biere blonde 65cl x12;24;7800
+25/03/2025;VENTE;SPE-C017;Maquis;Biere blonde 65cl x12;4;7800
+25/03/2025;VENTE;SPE-C000;Boutique;Soda cola 33cl x24;2;9600
+25/03/2025;VENTE;SPE-C014;Maquis;Sucre en poudre 1kg x10;4;7000
+26/03/2025;VENTE;SPE-C052;Grossiste;Tomate concentree 400g x24;32;12000
+26/03/2025;VENTE;SPE-C012;Grossiste;Malt sans alcool 33cl x24;32;10800
+26/03/2025;VENTE;SPE-C034;Maquis;Tomate concentree 400g x24;4;12000
+26/03/2025;VENTE;SPE-C036;Boutique;Tomate concentree 400g x24;2;12000
+26/03/2025;VENTE;SPE-C033;Boutique;Riz parfume 25kg;1;17500
+26/03/2025;VENTE;SPE-C042;Supermarche;Jus d'ananas 1L x12;9;13200
+26/03/2025;VENTE;SPE-C031;Boutique;Jus d'ananas 1L x12;4;13200
+26/03/2025;RETOUR;SPE-C010;Boutique;Farine de ble 50kg;2;24000
+26/03/2025;VENTE;SPE-C054;Grossiste;Soda orange 33cl x24;8;9600
+26/03/2025;VENTE;SPE-C008;Grossiste;Eau minerale 1,5L x6;40;2400
+26/03/2025;VENTE;SPE-C042;Supermarche;Lessive 1kg x10;6;
+27/03/2025;VENTE;SPE-C003;Maquis;Malt sans alcool 33cl x24;5;10800
+27/03/2025;VENTE;SPE-C032;Maquis;Lessive 1kg x10;1;9500
+27/03/2025;VENTE;SPE-C041;Grossiste;Soda orange 33cl x24;16;9600
+27/03/2025;VENTE;SPE-C043;Boutique;Eau minerale 1,5L x6;1;2400
+27/03/2025;VENTE;SPE-C050;Maquis;Tomate concentree 400g x24;3;12000
+27/03/2025;VENTE;SPE-C048;Boutique;Eau minerale 1,5L x6;3;2400
+28/03/2025;VENTE;SPE-C002;Boutique;Soda orange 33cl x24;3;9600
+28/03/2025;VENTE;SPE-C016;Boutique;Savon de menage x72;2;14400
+28/03/2025;VENTE;SPE-C046;Boutique;Lait concentre sucre x48;4;19200
+28/03/2025;VENTE;SPE-C025;Grossiste;Lessive 1kg x10;32;9500
+28/03/2025;VENTE;SPE-C017;Maquis;Eau minerale 1,5L x6;4;2400
+28/03/2025;VENTE;SPE-C036;Boutique;Riz parfume 25kg;2;17500
+28/03/2025;VENTE;SPE-C041;Grossiste;Tomate concentree 400g x24;24;12000
+29/03/2025;VENTE;SPE-C019;Maquis;Lait concentre sucre x48;4;19200
+29/03/2025;VENTE;SPE-C026;Grossiste;Eau minerale 1,5L x6;32;2400
+29/03/2025;VENTE;SPE-C059;Boutique;Soda orange 33cl x24;5;9600
+29/03/2025;VENTE;SPE-C026;Grossiste;Farine de ble 50kg;32;24000
+29/03/2025;VENTE;SPE-C038;Boutique;Lait concentre sucre x48;3;19200
+29/03/2025;RETOUR;SPE-C021;Grossiste;Eau minerale 1,5L x6;8;2400
+30/03/2025;VENTE;SPE-C041;Grossiste;Jus d'ananas 1L x12;32;13200
+30/03/2025;VENTE;SPE-C011;Grossiste;Lessive 1kg x10;24;9500
+30/03/2025;VENTE;SPE-C048;Boutique;Malt sans alcool 33cl x24;4;10800
+30/03/2025;VENTE;SPE-C006;Boutique;Soda orange 33cl x24;3;9600
+30/03/2025;VENTE;SPE-C043;Boutique;Spaghetti 500g x20;1;8000
+30/03/2025;VENTE;SPE-C040;Boutique;Huile vegetale 5L;3;6900
+30/03/2025;VENTE;SPE-C027;Maquis;Biere blonde 65cl x12;3;7800
+30/03/2025;VENTE;SPE-C046;Boutique;Spaghetti 500g x20;1;8000
+30/03/2025;VENTE;SPE-C046;Boutique;Savon de menage x72;2;14400
+30/03/2025;VENTE;SPE-C050;Maquis;Spaghetti 500g x20;3;8000
+30/03/2025;VENTE;SPE-C039;Supermarche;Farine de ble 50kg;6;24000
+30/03/2025;VENTE;SPE-C055;Hotel;Spaghetti 500g x20;4;8000
+31/03/2025;VENTE;SPE-C039;Supermarche;Malt sans alcool 33cl x24;9;10800
+31/03/2025;VENTE;SPE-C015;Boutique;Lessive 1kg x10;1;9500
+31/03/2025;VENTE;SPE-C017;Maquis;Farine de ble 50kg;3;24000
+31/03/2025;VENTE;SPE-C025;Grossiste;Spaghetti 500g x20;16;8000
+31/03/2025;VENTE;SPE-C003;Maquis;Jus d'ananas 1L x12;4;13200
+31/03/2025;VENTE;SPE-C021;Grossiste;Savon de menage x72;16;14400

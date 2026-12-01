@@ -1,0 +1,61 @@
+manager_id,manager_name,branch_code,segment,tenure_months
+RM001,Pape Gueye,DKP,Retail,56
+RM002,Ndeye Ndour,DKP,Retail,39
+RM003,Ibrahima Ba,DKP,Retail,38
+RM004,Mariama Cisse,DKP,Professionals & SME,60
+RM005,Ibrahima Niang,DKP,Professionals & SME,16
+RM006,Cheikh Diop,DKP,Corporate,9
+RM007,Pape Camara,DKP,Corporate,62
+RM008,Khady Gueye,DKP,Corporate,54
+RM009,Rokhaya Gueye,DKA,Retail,62
+RM010,Coumba Sow,DKA,Retail,28
+RM011,Modou Ndour,DKA,Retail,51
+RM012,Mamadou Sarr,DKA,Professionals & SME,59
+RM013,Babacar Cisse,DKA,Professionals & SME,61
+RM014,Mamadou Sow,DKA,Corporate,19
+RM015,Khady Cisse,DKM,Retail,88
+RM016,Bineta Sow,DKM,Retail,32
+RM017,Pape Ndiaye,DKM,Retail,20
+RM018,Moussa Sy,DKM,Professionals & SME,117
+RM019,Pape Ndour,DKM,Professionals & SME,7
+RM020,Aminata Fall,DKM,Corporate,89
+RM021,Moussa Sow,DKG,Retail,144
+RM022,Awa Faye,DKG,Retail,51
+RM023,Bineta Toure,DKG,Retail,39
+RM024,Ousmane Seck,DKG,Professionals & SME,88
+RM025,Modou Fall,DKG,Professionals & SME,83
+RM026,Awa Sarr,DKG,Corporate,7
+RM027,Aminata Thiam,RUF,Retail,207
+RM028,Astou Camara,RUF,Retail,78
+RM029,Mariama Seck,RUF,Retail,80
+RM030,Pape Ndour,RUF,Professionals & SME,22
+RM031,Bineta Sarr,RUF,Professionals & SME,64
+RM032,Modou Faye,RUF,Corporate,7
+RM033,Rokhaya Cisse,THS,Retail,98
+RM034,Mamadou Diallo,THS,Retail,94
+RM035,Rokhaya Toure,THS,Retail,138
+RM036,Modou Toure,THS,Professionals & SME,24
+RM037,Mamadou Diallo,MBR,Retail,29
+RM038,Astou Ndour,MBR,Retail,49
+RM039,Aminata Sy,MBR,Retail,43
+RM040,Ndeye Gueye,MBR,Professionals & SME,44
+RM041,Modou Mbaye,TBA,Retail,32
+RM042,Cheikh Niang,TBA,Retail,15
+RM043,Awa Sow,TBA,Retail,91
+RM044,Coumba Ndour,TBA,Professionals & SME,76
+RM045,Coumba Ndour,KLK,Retail,19
+RM046,Aminata Diop,KLK,Retail,54
+RM047,Serigne Gueye,KLK,Retail,44
+RM048,Ibrahima Cisse,KLK,Professionals & SME,88
+RM049,Ndeye Sy,STL,Retail,104
+RM050,Ousmane Thiam,STL,Retail,94
+RM051,Khady Diop,STL,Retail,143
+RM052,Moussa Ndiaye,STL,Professionals & SME,99
+RM053,Ibrahima Kane,ZIG,Retail,11
+RM054,Ousmane Seck,ZIG,Retail,97
+RM055,Ndeye Sow,ZIG,Retail,57
+RM056,Astou Ndiaye,ZIG,Professionals & SME,14
+RM057,Coumba Ndour,TMB,Retail,79
+RM058,Ndeye Toure,TMB,Retail,33
+RM059,Coumba Gueye,TMB,Retail,29
+RM060,Fatou Ba,TMB,Professionals & SME,16
