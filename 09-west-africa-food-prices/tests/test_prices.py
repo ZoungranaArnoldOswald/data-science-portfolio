@@ -32,7 +32,8 @@ def test_commodity_names_are_harmonised():
     assert set(a.COMMODITY.values()) == {"Millet", "Maize", "Sorghum", "Imported rice"}
 
 
-@pytest.mark.skipif(not (ROOT / "data" / "raw").exists(), reason="raw WFP files not downloaded")
+@pytest.mark.skipif(not (ROOT / "data" / "raw" / "wfp_food_prices_bfa.csv").exists(),
+                    reason="raw WFP files not downloaded (run src/download_wfp.py)")
 def test_national_series_is_the_median_of_markets():
     d = a.load()
     x = d[(d.country == "Burkina Faso") & (d["item"] == "Millet") & (d.month == "2025-01-01")]
