@@ -1,0 +1,21 @@
+variable,dimension,question,scale
+NET1,NET,The network is available wherever I need it,1-5 Likert
+NET2,NET,Calls rarely drop,1-5 Likert
+NET3,NET,Mobile data is fast enough for my needs,1-5 Likert
+NET4,NET,Coverage is good when I travel,1-5 Likert
+VAL1,VAL,Bundles are good value for money,1-5 Likert
+VAL2,VAL,"Prices are clear, with no hidden charges",1-5 Likert
+VAL3,VAL,Promotions are worth it,1-5 Likert
+SER1,SER,Customer care solves my problems,1-5 Likert
+SER2,SER,Staff in shops are helpful,1-5 Likert
+SER3,SER,Complaints are handled quickly,1-5 Likert
+SER4,SER,I often have to call several times for the same problem,1-5 Likert (reverse-coded)
+MOM1,MOM,Mobile money transfers are reliable,1-5 Likert
+MOM2,MOM,Mobile money fees are fair,1-5 Likert
+MOM3,MOM,Agents are easy to find,1-5 Likert
+APP1,APP,The self-care app is easy to use,1-5 Likert
+APP2,APP,I can buy bundles easily in the app,1-5 Likert
+APP3,APP,The app rarely crashes,1-5 Likert
+overall_satisfaction,Outcome,"Overall, how satisfied are you with your operator?",1-10
+recommend_0_10,Outcome,How likely are you to recommend your operator to a friend?,0-10
+intends_to_switch,Outcome,Do you intend to change operator in the next 6 months?,Yes/No

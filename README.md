@@ -13,6 +13,8 @@ Data analyst and BI developer from Burkina Faso, studying for an **MSc in Big Da
 | 01 | [**Microfinance data warehouse**](01-microfinance-data-warehouse) | Star schema, SCD2, monthly portfolio snapshot, PAR30 and vintage analysis, 32 data-quality tests | SQL, DuckDB, Python, pytest |
 | 02 | [**Bank branch performance dashboard**](02-bank-branch-performance-dashboard) | Streamlit dashboard, 8 banking KPIs, peer-based RM scorecard, uni/bi/trivariate analysis, DAX measures | Streamlit, Plotly, pandas, Power BI (DAX) |
 | 03 | [**Excel report automation**](03-excel-report-automation) | 18 messy depot exports in 6 formats cleaned into one Excel report with live formulas, charts and a data-quality log | Python, openpyxl, pandas |
+| 04 | [**Survey statistical analysis**](04-survey-statistical-analysis) | Reliability, factor analysis, Welch tests, OLS and logistic regression, NPS and key-driver analysis, interpreted in plain language | statsmodels, SciPy, scikit-learn |
+| 05 | [**Sales forecasting with moving holidays**](05-sales-forecasting) | 5 models in rolling backtests, Ramadan/Tabaski regressors, Q1 2026 forecast with intervals and safety stock | SARIMAX, Holt-Winters, gradient boosting |
 
 Every project folder has its own README with the business question, results, charts, method and a one-command way to rerun it. Projects marked *synthetic* use generated data that is labelled as such; no client data is published here.
 
