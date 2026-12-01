@@ -21,6 +21,9 @@ CUTOFF = "2025-12-31"
 
 @pytest.fixture(scope="session")
 def con(tmp_path_factory):
+    if not (SOURCE / "loans.csv").exists():          # fresh clone: create the source export first
+        import subprocess
+        subprocess.run([sys.executable, str(ROOT / "src" / "generate_source_data.py")], check=True)
     db = tmp_path_factory.mktemp("dw") / "test.duckdb"
     c = build(db)
     yield c
