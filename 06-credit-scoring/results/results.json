@@ -1,0 +1,61 @@
+{
+  "n_train": 6003,
+  "n_test": 2997,
+  "dr_train": 0.05830418124271198,
+  "dr_test": 0.07507507507507508,
+  "features_used": [
+    "prev_max_days_late",
+    "debt_service_ratio",
+    "mm_inflow_volatility",
+    "mm_months_active",
+    "mm_months_with_overdraft_fee",
+    "sector",
+    "mm_avg_inflow_ratio"
+  ],
+  "oot_scorecard_AUC": 0.7354088504088504,
+  "oot_gbm_AUC": 0.7482170915504249,
+  "oot_scorecard_Gini": 0.4708177008177008,
+  "oot_gbm_Gini": 0.49643418310084986,
+  "oot_scorecard_KS": 0.37721500721500717,
+  "oot_gbm_KS": 0.39593073593073586,
+  "oot_scorecard_Brier": 0.0657485767575351,
+  "oot_gbm_Brier": 0.065295940254502,
+  "train_scorecard_AUC": 0.733427257334917,
+  "auc_diff_gbm_minus_sc_ci": [
+    -0.009616838794239071,
+    0.035765469283052694
+  ],
+  "oot_pred_dr": 0.0607776302279692,
+  "oot_actual_dr": 0.07507507507507508,
+  "uplift": {
+    "all_without": 0.7068021484688152,
+    "all_with": 0.7354088504088504,
+    "first_without": 0.7147012913296438,
+    "first_with": 0.7263610992857481
+  },
+  "cutoff": 554.0,
+  "profit_best": 137324100.0,
+  "profit_all": 112605800.0,
+  "approval_best": 0.8001334668001334,
+  "dr_approved_best": 0.04628857381150959,
+  "defaults_avoided": 114,
+  "goods_declined": 485,
+  "approval_ratio_F_over_M": 1.0002797985450476,
+  "reason_codes": {
+    "A06013": [
+      "mm_inflow_volatility = (0.71, inf] (-37 pts)",
+      "debt_service_ratio = (0.362, inf] (-32 pts)",
+      "mm_months_active = (13.0, 24.0] (-27 pts)"
+    ],
+    "A06015": [
+      "mm_months_active = (13.0, 24.0] (-27 pts)",
+      "prev_max_days_late = (5.0, 20.0] (-26 pts)",
+      "mm_months_with_overdraft_fee = (1.0, inf] (-21 pts)"
+    ],
+    "A06016": [
+      "prev_max_days_late = (20.0, inf] (-40 pts)",
+      "mm_months_active = (13.0, 24.0] (-27 pts)",
+      "mm_months_with_overdraft_fee = (1.0, inf] (-21 pts)"
+    ]
+  }
+}

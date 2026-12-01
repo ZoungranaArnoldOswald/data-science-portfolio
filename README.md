@@ -15,6 +15,8 @@ Data analyst and BI developer from Burkina Faso, studying for an **MSc in Big Da
 | 03 | [**Excel report automation**](03-excel-report-automation) | 18 messy depot exports in 6 formats cleaned into one Excel report with live formulas, charts and a data-quality log | Python, openpyxl, pandas |
 | 04 | [**Survey statistical analysis**](04-survey-statistical-analysis) | Reliability, factor analysis, Welch tests, OLS and logistic regression, NPS and key-driver analysis, interpreted in plain language | statsmodels, SciPy, scikit-learn |
 | 05 | [**Sales forecasting with moving holidays**](05-sales-forecasting) | 5 models in rolling backtests, Ramadan/Tabaski regressors, Q1 2026 forecast with intervals and safety stock | SARIMAX, Holt-Winters, gradient boosting |
+| 06 | [**Explainable credit scoring for microfinance**](06-credit-scoring) | WoE scorecard vs gradient boosting, out-of-time validation, mobile-money data, profit-based cut-off, fairness audit, reason codes | statsmodels, scikit-learn |
+| 07 | [**Mobile money analytics and fraud detection**](07-mobile-money-analytics) | 520k transactions: growth, cohort retention, fraud alerting under a fixed budget (rules + isolation forest), agent liquidity | pandas, scikit-learn |
 
 Every project folder has its own README with the business question, results, charts, method and a one-command way to rerun it. Projects marked *synthetic* use generated data that is labelled as such; no client data is published here.
 
